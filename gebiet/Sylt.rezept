@@ -1,0 +1,104 @@
+# Rezept der Aufbereitung für Sylt 2 (Sylt Werkbuch 2, Abschnitt 6 und 9, U2; F8 A, F19–F24 alle A, 09.12.2026)
+# Muster: HalligHooge\gebiet\Hooge.rezept. G0, G1 und G2 tragen Hooges Zahlen (F8 A, F19 A: neu gebacken, nicht kopiert);
+# neu sind G3 um den Weststrand und G4 am hohen Kliff (F20 A, F21 A).
+# Ausführen im Renderer (U2a: Gelände und Gitterkette):
+#   java -Xmx8g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung ..\Sylt\gebiet\Sylt.rezept --schritte gelaende,bauwerke,rauheit,grob,schliessen,backen
+# Pfade sind relativ zu 'daten', wenn sie nicht absolut sind. [G] heißt gesetzt.
+# Die Rohdaten liegen in zwei Ordnern: D:\Daten\Sylt (Land, Luftbild, Häuser, OpenStreetMap der Szene) und
+# D:\Daten\HalligHooge (Grund, grobe Tiefen, Tide, Wetter – dieselben Quellen wie Hooge). Die App liest keinen davon.
+
+name            = Sylt
+daten           = D:\Daten
+ziel            = D:\Daten\Sylt\gebiet
+
+# Grund: TrilaWatt 2021 (10 m) über G2 wie bei Hooge. Die Datei reicht von O 312 995 bis 528 005 und bis N 6 113 005, deckt also Sylt.
+grund.datei     = HalligHooge\bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+grund.gebiet    = 428000 6011000 502000 6097000
+grund.stufe     = 10m
+
+# Land: DGM1 2024 (1 m) über G3. Wasser und nasser Strand tragen wie bei Hooge den Füllwert 1,30 m (geprüft an den Kacheln
+# 456/6089 und 455/6088 am 09.12.2026); die Kacheln von 2005 enthalten nur See und bleiben weg (wie in v1.0).
+land.ordner     = Sylt\DGM1
+land.jahre      = 2024
+land.gebiet     = 448000 6080000 462000 6097000
+land.stufe      = 1m
+land.fuellwert  = 1.30      # m NHN
+land.toleranz   = 0.002     # m [G]
+land.flaeche    = 100       # m², kleinste Fläche des Füllwerts [G]
+naht.saum       = 10        # m, kleinste Breite des Saums [G]
+naht.saum.max   = 40        # m, größte Breite [G]
+naht.steigung   = 0.2       # m je m, Neigung der Rampe im Saum [G]
+
+# Gitterkette. G0 bis G2 wie Hooge.
+g0.gebiet       = -15 43 13 64       # Grad: West Süd Ost Nord
+g0.zelle        = 12 18              # Teiler: Zellen zu 1/12° × 1/18°
+g0.teilung      = 3
+g1.gebiet       = 6.0 53.2 9.1 55.8  # Grad; G1 ist die UTM-Hülle auf vollen km
+g1.zelle        = 1000
+g1.fein         = 10                 # Feinpixel je Zellseite: 100 m
+g2.gebiet       = 428000 6011000 502000 6097000
+g2.zelle        = 200
+g2.fein         = 20                 # 10 m
+g3.gebiet       = 448000 6080000 462000 6097000   # F20 A: 14 × 17 km, 700 × 850 Zellen; Nordrand = Nordrand von G2 (Risiko im Werkbuch, Abschnitt 9, U2)
+g3.zelle        = 20
+g3.fein         = 20                 # 1 m
+g4.suedwest     = 455600 6088800     # F21 A: 1000² Zellen zu 2 m am hohen Kliff bei Kampen (höchste Kante 38,77 m bei N 6 089 978)
+g4.zelle        = 2
+g4.zellen       = 1000
+g4.fein         = 2
+
+# Stufe 100 m und Höhenbezug, wie Hooge
+grob.stufe      = 100m
+grob.emodnet    = HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+grob.gebco      = HalligHooge\bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+grob.unter      = -0.5      # m NHN [G]
+grob.feld       = 10000     # m [G]
+grob.punkte     = 100       # [G]
+natural_earth   = HalligHooge\vektor\natural_earth\ne_10m_admin_0_countries.zip
+
+# Schließen: Land hinter Deichen, wie Hooge
+schliessen.hoehe  = 4.0     # m NHN, ab hier Wand [G]
+schliessen.luecke = 60      # m [G]
+schliessen.auf    = 10.0    # m NHN [G]
+zu.SyltOst      = 460100 6081300     # Mitte der Marsch östlich von Westerland (Sonde aus Hooges Rezept)
+offen.Strand    = 456640 6089500     # Strand vor dem Kliff zwischen Wasserlinie und Fuß
+
+# Bauwerke: Deiche und Siele als Kanten von G3, aus OpenStreetMap der Szene (Kartenwerkzeug in Sylt\tools\kartenmaterial:
+#   python tools\kartenmaterial\kartenmaterial.py laden --quellen osm_szene --gebiet sylt_szene --ziel D:\Daten\Sylt)
+bauwerke.osm        = Sylt\vektor\osm_szene\osm_szene.json
+bauwerke.deiche     = man_made=dyke|embankment; embankment=yes
+bauwerke.ohne       = historic=*
+bauwerke.korridor   = 5       # m [G]
+bauwerke.luecke     = 60      # m [G]
+siel.punkte         = waterway=lock_gate|sluice_gate
+siel.wege           = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+siel.bruecke        = bridge=yes
+siel.abstand        = 20      # m [G]
+siel.rinne          = 0.5     # m [G]
+siel.umgebung       = 50      # m [G]
+siel.a              = 1.0     # m² [G]
+siel.mu             = 0.6     # [G]
+
+# Rauheit: Klassen 1 m und 10 m. Ohne DTK5 (F24 A): aus OpenStreetMap, gemessenem Land und Höhe. Die acht Klassen sind die
+# von Hooge (Watt Sand Fenne Salzwiese Deich Warft Wasser Deckwerk); Düne, Heide und Kliff kommen in U2b.
+rauheit.osm         = Sylt\vektor\osm_szene\osm_szene.json; HalligHooge\vektor\osm_kueste\osm_kueste.json
+rauheit.n           = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035   # [G]
+rauheit.wasser.unter = -2.0   # m NHN [G]
+rauheit.sand.ueber   = 1.0    # m NHN [G]
+rauheit.deich.breite = 8      # m [G]
+rauheit.grob         = 0.030
+rauheit.grob.cd     = 0.0025
+rauheit.grob.tiefe  = 1
+
+# Inventar (gebiet.txt): Lizenz und Stand je Gruppe
+lizenz.grund    = TrilaWatt (BAW), CC BY 4.0
+lizenz.land     = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+lizenz.osm      = OpenStreetMap-Mitwirkende, ODbL 1.0
+lizenz.emodnet  = EMODnet Bathymetry Consortium, frei mit Namensnennung
+lizenz.gebco    = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+lizenz.natural_earth = Natural Earth, gemeinfrei
+stand.grund     = TrilaWatt Topographie 2021
+stand.emodnet   = EMODnet DTM über WCS, geladen 11.11.2026
+stand.gebco     = GEBCO 2025
+
+# Tide, Pegel, Antrieb, Wind, Seegang, Luft, Sediment, Häuser, Gehölz, Luftbild, Brandung: folgen mit U2b und U2c.

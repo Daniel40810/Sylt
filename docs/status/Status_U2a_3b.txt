@@ -1,0 +1,29 @@
+Status_U2a_3b: U2Profile bei Claude, 09.12.2026, auf Kopien der gebackenen Dateien aus D:\Daten\Sylt\gebiet\gelaende
+(1 m: alle 81 Kacheln; 10 m: die sechs Kacheln O 437995-467995, N 6077005-6097005; 100 m: alle neun; Stand der Dateien 09.12.2026 17:48-17:49).
+Grund: auf dem Ryzen startete Schritt 3 nicht (java ohne Modul jdk.compiler, siehe Status_U2a_3.txt). Kante: Sylt\daten\kliff\kante.csv.
+
+U2Profile – Sylt 2, U2a: Gelände von D:\Daten\Sylt\gebiet (Kopie)
+  Stapel: 1m: Zelle 1 m, 14 × 17 Kacheln zu 1000 ab O 448000, N 6080000 · 10m: Zelle 10 m, 8 × 9 Kacheln zu 1000 ab O 427995, N 6007005 · 100m: Zelle 100 m, 3 × 3 Kacheln zu 1000 ab O 299000, N 5888000
+1 Stapel
+  ok     Stufen 1 m, 10 m und 100 m: [1m, 10m, 100m]  [alle drei]
+  ok     Höhen an den vier Ecken und in der Mitte von G3 (m NHN): -13,99 1,48 -14,88 3,49 -10,46  [endlich, −60 … 80 m]
+2 Kante des Kliffs (v1.0, kante.csv)
+  ok     Kante: Stufe 1 m gegen h_kante an 3074 Stellen: 100,00 % innerhalb 0,05 m, größte Abweichung 0,00 m  [≥ 99 % [G]]
+  ok     Fuß: Stufe 1 m gegen h_fuss an 3074 Stellen: 100,00 % innerhalb 0,05 m, größte Abweichung 0,00 m  [≥ 99 % [G]]
+  info   höchste Kante: 38,77 m NHN bei N 6089978,5; im Stapel dort 38,77 m
+3 Querprofile gegen v1.0 (Küstenhöhen der BAW 2015–2021)
+  ok     N 6088000: Wasserlinie (0 m NHN, von See): O 455972, v1.0 O 456000, Unterschied -28 m  [± 150 m [G]]
+  ok     N 6088000: Tiefe 8 km vor der Wasserlinie von v1.0: -14,28 m NHN, v1.0 -13,2 m  [± 1,5 m [G]]
+  info   N 6088000: höchster Punkt bis 400 m landwärts: 19,11 m NHN bei O 456298
+  ok     N 6089500: Wasserlinie (0 m NHN, von See): O 456615, v1.0 O 456650, Unterschied -35 m  [± 150 m [G]]
+  ok     N 6089500: Tiefe 8 km vor der Wasserlinie von v1.0: -13,74 m NHN, v1.0 -13,3 m  [± 1,5 m [G]]
+  info   N 6089500: höchster Punkt bis 400 m landwärts: 29,28 m NHN bei O 456769
+  ok     N 6091000: Wasserlinie (0 m NHN, von See): O 457232, v1.0 O 457200, Unterschied +32 m  [± 150 m [G]]
+  ok     N 6091000: Tiefe 8 km vor der Wasserlinie von v1.0: -14,09 m NHN, v1.0 -13,7 m  [± 1,5 m [G]]
+  info   N 6091000: höchster Punkt bis 400 m landwärts: 12,84 m NHN bei O 457342
+4 Naht zwischen Land (1 m) und Grund (10 m) vor dem Kliff
+  ok     N 6088000: größter Sprung je Meter von 300 m vor der Wasserlinie bis 20 m vor dem Fuß (O 456087): 0,32 m bei O 456032  [≤ 0,5 m [G]]
+  ok     N 6089500: größter Sprung je Meter von 300 m vor der Wasserlinie bis 20 m vor dem Fuß (O 456658): 0,15 m bei O 456622  [≤ 0,5 m [G]]
+  ok     N 6091000: größter Sprung je Meter von 300 m vor der Wasserlinie bis 20 m vor dem Fuß (O 457246): 0,24 m bei O 457192  [≤ 0,5 m [G]]
+  info   Bild: docs\status\Status_U2a.png
+13 Prüfsteine. Alles in Ordnung.

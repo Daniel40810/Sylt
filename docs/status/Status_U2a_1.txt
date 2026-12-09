@@ -1,0 +1,27 @@
+Status_U2a_1
+
+>python tools\kartenmaterial\kartenmaterial.py laden --quellen osm_szene --gebiet sylt_szene --ziel D:\Daten\Sylt
+osm_szene              sylt_szene        1 Dateien       0 kB (+1 ohne Größe)  [0 s]
+    Teil 2/9: lz4.overpass-api.de: HTTP 502
+    Teil 2/9: overpass-api.de: IncompleteRead: IncompleteRead(0 bytes read)
+    Teil 2/9: overpass.private.coffee: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+    Teil 2/9: neue Runde in 15 s
+    Teil 2/9: lz4.overpass-api.de: HTTP 502
+    Teil 2/9: overpass-api.de: HTTP 502
+    Teil 2/9: overpass.private.coffee: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+    Teil 2/9: neue Runde in 45 s
+    Teil 2/9: lz4.overpass-api.de: HTTP 502
+    Teil 2/9: overpass-api.de: HTTP 502
+    Teil 2/9: overpass.private.coffee: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+    Overpass-Abruf fehlgeschlagen; verwende lokalen Geofabrik-PBF-Fallback
+    Overpass nicht erreichbar: lade Geofabrik-Auszug Schleswig-Holstein für den lokalen Zuschnitt
+    URLError, setze in 2 s fort: schleswig-holstein-latest.osm.pbf
+    URLError, setze in 4 s fort: schleswig-holstein-latest.osm.pbf
+    URLError, setze in 8 s fort: schleswig-holstein-latest.osm.pbf
+    URLError, setze in 16 s fort: schleswig-holstein-latest.osm.pbf
+    URLError, setze in 32 s fort: schleswig-holstein-latest.osm.pbf
+    URLError, setze in 60 s fort: schleswig-holstein-latest.osm.pbf
+  [1/1] lokaler Geofabrik-PBF-Ausschnitt (26566 Objekte) osm_szene.json  
+
+Summe der bekannten Größen: 0 kB
+Inventar: 2 Dateien, 172.8 MB -> D:\Daten\Sylt\INVENTAR.md

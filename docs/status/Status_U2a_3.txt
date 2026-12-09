@@ -1,0 +1,7 @@
+Status_U2a_3
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Djava.awt.headless=true -Xmx4g -cp "C:\Users\Dan40810\Documents\NetBeansProjects\Renderer\dist\Renderer.jar" tools\U2Profile.java D:\Daten\Sylt\gebiet daten\kliff\kante.csv docs\status\Status_U2a.png
+Error: A JNI error has occurred, please check your installation and try again
+Exception in thread "main" java.lang.InternalError: Module jdk.compiler not in boot Layer
+	at java.base/sun.launcher.LauncherHelper.loadModuleMainClass(Unknown Source)
+	at java.base/sun.launcher.LauncherHelper.checkAndLoadMain(Unknown Source)

@@ -1,0 +1,22 @@
+Lauf U1b (Sylt 2: Nachlauf zu U1, Proben mit 60 s), gestartet 09.12.2026 16:02:05,28
+[09.12.2026 16:02:05,29] Start  4 HalligHooge wie bisher, 60 s, Menueprobe
+[09.12.2026 16:03:10,02] Ende   4 HalligHooge wie bisher, 60 s, Menueprobe  - Exit 0
+[09.12.2026 16:03:10,08] Start  5 Probe-Manifest, erster Start: Menueleiste zu, HUD aus
+[09.12.2026 16:04:16,20] Ende   5 Probe-Manifest, erster Start: Menueleiste zu, HUD aus  - Exit 0
+[09.12.2026 16:04:16,45] Start  6 Probe-Manifest, zweiter Start: HUD wieder aus, Auswahl bleibt; Menueprobe
+[09.12.2026 16:05:22,56] Ende   6 Probe-Manifest, zweiter Start: HUD wieder aus, Auswahl bleibt; Menueprobe  - Exit 0
+
+Exit: 4 Hooge wie bisher 0, 5 erster Start 0, 6 zweiter Start 0
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_4.txt:  ok     Prüfstein 4: Ruhiger Tag, 30.10.2026, Bild 1115 × 702: 55,5 Bilder/s, 43,4 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_4.txt:         Einblendungen: [UHR, KOMPASS, MASSSTAB, MINIKARTE, ORTE, LEGENDE], zuletzt 6 Kacheln im Bild, 50 Ortsnamen; Maßstab [5.0, 126.88432086559155, 0.6666666666666666, 0.5, 26.96275550137412]; Wasser der Minikarte 0.6084385702054794
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_4.txt:  ok     Prüfstein U1-3: Menüleiste klappt über Befehl (F10), Griff, Alt und Kinoblick; danach offen wie vorher  [neun Schritte, alle wie erwartet]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_4.txt:  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=ruhig, ansicht=westspitze, thema=nautik, arbeitsbereich=steuern, links=true, rechts=true, unten=true, rechts.mass=320, menue=true, einblendung.alle=true, einblendung.teile=uhr+kompass+massstab+minikarte+orte+legende, einblendung.wirksam=uhr+kompass+massstab+minikarte+orte+legende, kacheln=6}  [wie erwartet: {menue=true, einblendung.alle=true, einblendung.wirksam=uhr+kompass+massstab+minikarte+orte+legende}]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_5.txt:  ok     Prüfstein 4: Ruhiger Tag, 30.10.2026, Bild 1115 × 725: 54,6 Bilder/s, 44,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_5.txt:         Einblendungen: [], zuletzt 0 Kacheln im Bild, 50 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_5.txt:  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=ruhig, ansicht=westspitze, thema=nautik, arbeitsbereich=steuern, links=true, rechts=true, unten=true, rechts.mass=320, menue=false, einblendung.alle=false, einblendung.teile=uhr+kompass+massstab+minikarte+orte+legende, einblendung.wirksam=, kacheln=0}  [wie erwartet: {menue=false, einblendung.alle=false, kacheln=0, einblendung.wirksam=}]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_6.txt:  ok     Prüfstein 4: Ruhiger Tag, 30.10.2026, Bild 1115 × 725: 54,4 Bilder/s, 43,9 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_6.txt:         Einblendungen: [], zuletzt 0 Kacheln im Bild, 50 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_6.txt:  ok     Prüfstein U1-3: Menüleiste klappt über Befehl (F10), Griff, Alt und Kinoblick; danach eingeklappt wie vorher  [neun Schritte, alle wie erwartet]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1b_6.txt:  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=ruhig, ansicht=westspitze, thema=nautik, arbeitsbereich=steuern, links=true, rechts=true, unten=true, rechts.mass=320, menue=false, einblendung.alle=false, einblendung.teile=uhr+kompass, einblendung.wirksam=, kacheln=0}  [wie erwartet: {menue=false, einblendung.alle=false, kacheln=0, einblendung.wirksam=, einblendung.teile=uhr+kompass}]
+
+ENDE 09.12.2026 16:05:22,62

@@ -1,0 +1,64 @@
+Status_U1b_6
+Einstellungen vor dem zweiten Start:
+arbeitsbereich=steuern
+menue.offen=false
+einblendung.alle=true
+einblendung.steuern=uhr,kompass
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -jar dist\HalligHooge.jar --szenen src\szenen\Hooge.szenen --manifest src\szenen\U1_Probe.steuerhaus --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U1b_probe.properties" --szenario ruhig --sekunden 60 --menueprobe --erwarte menue=false,einblendung.alle=false,kacheln=0,einblendung.wirksam=,einblendung.teile=uhr+kompass
+Steuerhaus: Prüfstein 1: Startbild nach 0,87 s (seit Start der JVM)
+Steuerhaus: Prüfstein 7: 193 Befehle, keine Taste doppelt oder bei der Kamera
+HalligHooge: Bühne offen nach 2,7 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Einblendungen, Maß 1.25; Ortsnamen: 50 von 90 aus C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\daten\gebiet\orte.txt
+Steuerhaus: Regie: 8 Regiebücher [Ein Tag auf Hooge, Landunter an der Hanswarft, Xaver, 5./6. Dezember 2013, Strömung, Was das Wasser trägt, Luft über dem Watt, Hooge, Seegang], 12 Fahrten, 9 Lesezeichen
+Steuerhaus: Ton: Wind 0,0 m/s von 0°, Brandung 0,00, nah 0,00, Tag 0,00, Möwen 0,00, Plätschern 0,00, Rufe bisher 0
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Steuerhaus: Ton: Wind 0,0 m/s von 0°, Brandung 0,00, nah 0,00, Tag 0,00, Möwen 0,00, Plätschern 0,00, Rufe bisher 0
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Steuerhaus: Ton: Wind 0,0 m/s von 0°, Brandung 0,00, nah 0,00, Tag 0,00, Möwen 0,00, Plätschern 0,00, Rufe bisher 0
+         Kein Szenario · 0 Bilder in 2 s
+Flotte: Netz trawler.netz – 32692 Dreiecke, Atlas 3072 × 3072
+Flotte: trawler fischt (t 199800 s)
+         Kein Szenario · 0 Bilder in 2 s
+Bühne: langes Bild 2,87 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,035 s, zu 0,084 s (Stände 0,057 s, Rest 0,027 s), Auflagen 0,000 s, Karte 2,753 s; Speicherbereinigung im Bild 0,07 s
+Flotte: trawler fischt (t 199875 s)
+Steuerhaus: Prüfstein 1: erstes Bild des Szenarios 29,01 s nach dem Start der App, 29,80 s seit Start der JVM
+         30.10.2026 08:30:00 MEZ · Pegel Hooge -1,08 m NHN · Wind 2,7 m/s · Zeitraffer 300 · 0,0 Bilder/s · Archiv archiv_ruhig · 1 Bilder in 2 s
+Bühne:   langes Bild 2,87 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,035 s, zu 0,084 s (Stände 0,057 s, Rest 0,027 s), Auflagen 0,000 s, Karte 2,753 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Himmel, Ansicht 23,82 ms, Gelände 3,06 ms, Himmel, Ansicht, Gruppe 1,76 ms, Häuser, Schatten 1,34 ms
+         30.10.2026 08:41:22 MEZ · Pegel Hooge -1,18 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 51,0 Bilder/s · Archiv archiv_ruhig · 84 Bilder in 2 s
+         30.10.2026 08:51:32 MEZ · Pegel Hooge -1,27 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 59,7 Bilder/s · Archiv archiv_ruhig · 104 Bilder in 2 s
+Steuerhaus: Ton: Wind 2,6 m/s von 339°, Brandung 0,00, nah 0,00, Tag 1,00, Möwen 0,40, Plätschern 0,00, Rufe bisher 0
+         30.10.2026 09:01:28 MEZ · Pegel Hooge -1,35 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 46,9 Bilder/s · Archiv archiv_ruhig · 107 Bilder in 2 s
+         30.10.2026 09:11:29 MEZ · Pegel Hooge -1,43 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 57,7 Bilder/s · Archiv archiv_ruhig · 114 Bilder in 2 s
+         30.10.2026 09:21:30 MEZ · Pegel Hooge -1,50 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 52,7 Bilder/s · Archiv archiv_ruhig · 111 Bilder in 2 s
+         30.10.2026 09:31:31 MEZ · Pegel Hooge -1,57 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 57,9 Bilder/s · Archiv archiv_ruhig · 114 Bilder in 2 s
+         30.10.2026 09:41:27 MEZ · Pegel Hooge -1,62 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 51,0 Bilder/s · Archiv archiv_ruhig · 112 Bilder in 2 s
+Steuerhaus: Ton: Wind 2,6 m/s von 343°, Brandung 0,00, nah 0,00, Tag 1,00, Möwen 0,40, Plätschern 0,00, Rufe bisher 3
+         30.10.2026 09:51:30 MEZ · Pegel Hooge -1,67 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 55,9 Bilder/s · Archiv archiv_ruhig · 115 Bilder in 2 s
+         30.10.2026 10:01:29 MEZ · Pegel Hooge -1,71 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 57,6 Bilder/s · Archiv archiv_ruhig · 116 Bilder in 2 s
+         30.10.2026 10:11:35 MEZ · Pegel Hooge -1,72 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 57,9 Bilder/s · Archiv archiv_ruhig · 117 Bilder in 2 s
+         30.10.2026 10:21:27 MEZ · Pegel Hooge -1,72 m NHN · Wind 2,7 m/s · Zeitraffer 300 · 50,0 Bilder/s · Archiv archiv_ruhig · 110 Bilder in 2 s
+         30.10.2026 10:31:30 MEZ · Pegel Hooge -1,69 m NHN · Wind 2,7 m/s · Zeitraffer 300 · 53,6 Bilder/s · Archiv archiv_ruhig · 114 Bilder in 2 s
+Steuerhaus: Ton: Wind 2,8 m/s von 348°, Brandung 0,00, nah 0,00, Tag 1,00, Möwen 0,40, Plätschern 0,00, Rufe bisher 3
+         30.10.2026 10:41:32 MEZ · Pegel Hooge -1,65 m NHN · Wind 2,8 m/s · Zeitraffer 300 · 47,4 Bilder/s · Archiv archiv_ruhig · 113 Bilder in 2 s
+         30.10.2026 10:51:27 MEZ · Pegel Hooge -1,59 m NHN · Wind 2,8 m/s · Zeitraffer 300 · 53,8 Bilder/s · Archiv archiv_ruhig · 116 Bilder in 2 s
+         30.10.2026 11:01:34 MEZ · Pegel Hooge -1,50 m NHN · Wind 2,9 m/s · Zeitraffer 300 · 57,8 Bilder/s · Archiv archiv_ruhig · 118 Bilder in 2 s
+         30.10.2026 11:11:34 MEZ · Pegel Hooge -1,39 m NHN · Wind 2,9 m/s · Zeitraffer 300 · 57,4 Bilder/s · Archiv archiv_ruhig · 115 Bilder in 2 s
+         30.10.2026 11:21:35 MEZ · Pegel Hooge -1,27 m NHN · Wind 2,9 m/s · Zeitraffer 300 · 57,9 Bilder/s · Archiv archiv_ruhig · 117 Bilder in 2 s
+  ok     Prüfstein 4: Ruhiger Tag, 30.10.2026, Bild 1115 × 725: 54,4 Bilder/s, 43,9 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Daten: die Uhr wartete 0-mal auf Stände, zusammen 0,00 s
+         Einblendungen: [], zuletzt 0 Kacheln im Bild, 50 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+         Längstes Bild der Bildschleife: 2,87 s; langes Bild 2,87 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,035 s, zu 0,084 s (Stände 0,057 s, Rest 0,027 s), Auflagen 0,000 s, Karte 2,753 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Himmel, Ansicht 23,82 ms, Gelände 3,06 ms, Himmel, Ansicht, Gruppe 1,76 ms, Häuser, Schatten 1,34 ms
+  ok     Prüfstein U1-3: Menüleiste klappt über Befehl (F10), Griff, Alt und Kinoblick; danach eingeklappt wie vorher  [neun Schritte, alle wie erwartet]
+  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=ruhig, ansicht=westspitze, thema=nautik, arbeitsbereich=steuern, links=true, rechts=true, unten=true, rechts.mass=320, menue=false, einblendung.alle=false, einblendung.teile=uhr+kompass, einblendung.wirksam=, kacheln=0}  [wie erwartet: {menue=false, einblendung.alle=false, kacheln=0, einblendung.wirksam=, einblendung.teile=uhr+kompass}]
+Steuerhaus: Ton: Wind 2,9 m/s von 353°, Brandung 0,00, nah 0,00, Tag 1,00, Möwen 0,56, Plätschern 0,00, Rufe bisher 3
+Steuerhaus: Einstellungen gespeichert in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U1b_probe.properties

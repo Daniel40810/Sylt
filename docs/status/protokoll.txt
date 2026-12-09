@@ -25,3 +25,18 @@
 2026-12-09 15:36:55.518  Szenario  Ruhiger Tag, 30.10.2026
 2026-12-09 15:36:55.612  Ton  an, Lautstärke 0.7
 2026-12-09 15:37:20.169  Bild  langes Bild 2,97 s bei 2026-10-30T07:30:00.000030041Z: vorher 0,038 s, zu 0,058 s (Stände 0,038 s, Rest 0,020 s), Auflagen 0,000 s, Karte 2,873 s; Speicherbereinigung im Bild 0,06 s
+2026-12-09 16:02:05.978  App  HalligHooge 2.22 startet; Szenendatei C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\src\szenen\Hooge.szenen
+2026-12-09 16:02:08.652  Szenario  Ruhiger Tag, 30.10.2026
+2026-12-09 16:02:08.713  Ton  an, Lautstärke 0.7
+2026-12-09 16:02:31.689  Bild  langes Bild 2,89 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,036 s, zu 0,061 s (Stände 0,044 s, Rest 0,016 s), Auflagen 0,000 s, Karte 2,789 s; Speicherbereinigung im Bild 0,07 s
+2026-12-09 16:02:32.042  Bild  langes Bild 2,89 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,036 s, zu 0,061 s (Stände 0,044 s, Rest 0,016 s), Auflagen 0,000 s, Karte 2,789 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Wasser, grobe Tiefe löschen 28,46 ms, Wetter, Werte 13,59 ms, Wetter, Wolken 11,37 ms, Gelände, Sicht der Sonne 10,63 ms
+2026-12-09 16:03:11.800  App  HalligHooge 2.22 startet; Szenendatei C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\src\szenen\Hooge.szenen
+2026-12-09 16:03:14.982  Szenario  Ruhiger Tag, 30.10.2026
+2026-12-09 16:03:15.072  Ton  an, Lautstärke 0.7
+2026-12-09 16:03:41.888  Bild  langes Bild 2,96 s bei 2026-10-30T07:30:00.000030041Z: vorher 0,032 s, zu 0,066 s (Stände 0,048 s, Rest 0,018 s), Auflagen 0,000 s, Karte 2,856 s; Speicherbereinigung im Bild 0,07 s
+2026-12-09 16:03:42.070  Bild  langes Bild 2,96 s bei 2026-10-30T07:30:00.000030041Z: vorher 0,032 s, zu 0,066 s (Stände 0,048 s, Rest 0,018 s), Auflagen 0,000 s, Karte 2,856 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Wasser, grobe Tiefe 32,40 ms, Häuser, Kopf 13,59 ms, Gelände, Gestalt 10,63 ms, Wetter, Himmel vorher 5,46 ms
+2026-12-09 16:04:18.113  App  HalligHooge 2.22 startet; Szenendatei C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\src\szenen\Hooge.szenen
+2026-12-09 16:04:21.243  Szenario  Ruhiger Tag, 30.10.2026
+2026-12-09 16:04:21.339  Ton  an, Lautstärke 0.7
+2026-12-09 16:04:47.474  Bild  langes Bild 2,87 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,035 s, zu 0,084 s (Stände 0,057 s, Rest 0,027 s), Auflagen 0,000 s, Karte 2,753 s; Speicherbereinigung im Bild 0,07 s
+2026-12-09 16:04:47.699  Bild  langes Bild 2,87 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,035 s, zu 0,084 s (Stände 0,057 s, Rest 0,027 s), Auflagen 0,000 s, Karte 2,753 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Himmel, Ansicht 23,82 ms, Gelände 3,06 ms, Himmel, Ansicht, Gruppe 1,76 ms, Häuser, Schatten 1,34 ms
