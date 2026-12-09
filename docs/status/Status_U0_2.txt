@@ -1,0 +1,8 @@
+Status_U0_2
+
+>call "ant" -q -f build.xml pruefung
+
+BUILD FAILED
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\build.xml:93: Java returned: 1
+
+Total time: 6 minutes 26 seconds

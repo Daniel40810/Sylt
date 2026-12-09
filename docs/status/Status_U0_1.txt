@@ -1,0 +1,8 @@
+Status_U0_1
+
+>call "ant" -q -f build.xml clean jar
+    [javac] Hinweis: C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\src\com\dan\sylt\ui\ControlPanel.java verwendet nicht gepr?fte oder unsichere Vorg?nge.
+    [javac] Hinweis: Wiederholen Sie die Kompilierung mit -Xlint:unchecked, um Details zu erhalten.
+
+BUILD SUCCESSFUL
+Total time: 7 seconds

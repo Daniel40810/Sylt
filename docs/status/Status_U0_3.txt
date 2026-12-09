@@ -1,0 +1,184 @@
+Status_U0_3
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -cp dist\Renderer.jar com.dan.core.demo.CoreCheck --ohne-attest
+CoreCheck – com.dan.core 0.1 (Werkbuch HalligHooge Teil A, P1)
+
+1 Raum
+  ok     UTM 32 gegen PROJ, 5 Orte: 7,09e-05 m  [≤ 0,00100 m]
+  ok     UTM hin und zurück: 2,65e-10 °  [≤ 1,00e-09 °]
+  ok     Meridiankonvergenz gegen PROJ: 9,84e-10 °  [≤ 1,00e-06 °]
+  ok     Maßstab gegen PROJ: 6,18e-11  [≤ 1,00e-08]
+  ok     Hanswarft O 470 779, N 6 047 148 → 8,548005° O, 54,570997° N: 3,56e-10 °  [≤ 1,00e-07 °]
+  ok     Coriolis-Parameter bei Hooge: 1,1884·10⁻⁴ 1/s  [1,19·10⁻⁴ ± 0,005·10⁻⁴]
+  ok     Normalschwere bei 45° gegen GRS80 (9,806199 m/s²): -5,13e-10 m/s²  [≤ 1,00e-06 m/s²]
+  ok     Oberfläche des Ellipsoids gegen GRS80 (510 065 621,7 km²), relativ: -1,08e-11  [≤ 1,00e-09]
+  ok     Erdfest hin und zurück: 7,89e-10 m  [≤ 1,00e-06 m]
+  ok     Absenkung in 10 km gegen clipmap (r²/2R′ = 6,8278 m): 0,00 m  [≤ 1,00e-09 m]
+         Kimm für ein Auge 2 m über dem Wasser: 5412 m
+         Maßstab und Konvergenz an der Hanswarft: 0,999610, -0,3683° (24 km im Gitter sind 9,4 m kürzer als in der Natur)
+  ok     Lage relativ zum Auge als float: Fehler 0,0e+00 m (Nord als float allein: 0,25 m)  [< 1·10⁻⁴ m]
+
+2 Zeit und Himmelsmechanik
+  ok     TT − UTC: 2026: 69,184 s, 1999: 64,184 s  [69,184 s und 64,184 s]
+  ok     Julianisches Datum 2000-01-01 12:00 UTC = 2 451 545,0: 0,00 d  [≤ 1,00e-09 d]
+  ok     Sonne, Meeus 25.b (α 198,378121°, δ −7,783817°): 5,72e-05 °  [≤ 0,00100 °]
+  ok     Mond, Meeus 47.a (α 134,688470°, δ 13,768368°): 1,61e-06 °  [≤ 0,000500 °]
+  ok     Mond, Meeus 47.a, Abstand 368 409,7 km: -0,0152 km  [≤ 1,00 km]
+  ok     Sonnenstand über Hooge gegen astropy, 3 Zeiten: 0,000459 °  [≤ 0,0200 °]
+  ok     Abstand der Sonne vom Ort gegen astropy: 7,16e-07 AE  [≤ 1,00e-05 AE]
+  ok     Mondstand über Hooge gegen astropy, mit Parallaxe: 0,000368 °  [≤ 0,0500 °]
+  ok     Abstand des Monds vom Ort gegen astropy: 37,5 km  [≤ 100 km]
+  ok     sun.E im Perihel gegen Aphel: 1407,6 und 1316,8 W/m², Verhältnis 1,0690  [1,069 ± 0,002]
+  ok     Szenenzeit = Start + Zeitraffer · Laufzeit, auch rückwärts: 2026-03-20T06:42:00Z  [2026-03-20T06:42:00Z]
+
+3 Gezeitenpotential und Partialtiden
+  ok     Winkelgeschwindigkeit von 21 Partialtiden gegen das Package tide und Doodson: 8,00e-08 °/h  [≤ 2,00e-07 °/h]
+  ok     Partialtiden von EOT20: [2N2, J1, K1, K2, M2, M4, MF, MM, N2, O1, P1, Q1, S1, S2, SA, SSA, T2]  [17]
+  ok     Knotenfaktor f von M2 und O1 gegen Schureman, relativ: 0,00163  [≤ 0,00500]
+         Mondknoten Mitte 2026: N = 332,6°, f(M2) = 0,967, u(M2) = 0,97°, f(K1) = 1,103, f(O1) = 1,166
+  ok     Rayleigh über 369 Tage: 15 Tiden getrennt, ausgelassen []  [alle 15 trennbar]
+         Gleichgewichtstide aus Sonne und Mond: M2 0,2432 m (-0,4 %), +0,06°; S2 0,1133 m (-0,2 %), -0,02°; N2 0,0467 m (-0,0 %), +0,23°; K1 0,1421 m (+0,1 %), -0,02°; O1 0,1015 m (+0,6 %), -0,02°;
+  ok     Amplitude von M2, S2, N2, K1, O1 gegen die Gleichgewichtstide (Cartwright), relativ [G]: 0,00624  [≤ 0,0200]
+  ok     Phase von M2, S2, N2, K1, O1 gegen das astronomische Argument [G]: 0,228 °  [≤ 1,00 °]
+         Rest der Analyse (Äquator, 45° N): 9,8 mm, 9,3 mm bei Hub 0,87 m
+  ok     Faktor der festen Erde 1 + k₂ − h₂: 0,693  [0,69 ± 0,005]
+
+4 Felder und Katalog
+  ok     Katalog der Grundstufe (Werkbuch 5.3, mit den vier Beiträgen aus F18, tide.eq aus P5c, air.taux, air.tauy aus P5e, bed.fluff aus P9c, air.sw, air.lw, water.sst aus P10b; waves.sea, .swell, .dwc, .dbr, .dbf aus Seegang S1): 53 Felder in 11 Gruppen [aeol, air, bed, ground, sed, sun, surf, tide, veg, water, waves]  [53 Felder, 11 Gruppen]
+  ok     Länge nach Ort, Schichten und Komponenten: Zelle 35, Kante 82, Rand 48, Säule 2240, 3 Komponenten 105, global 3, Spektrum 35280  [35, 82, 48, 2240, 105, 3, 35 280]
+  ok     Referenz in double, Betrieb in float; Kanten erst quer zu x, dann quer zu y: ja
+  ok     ground.hyps ist kein Feld; air.n hat 64 Schichten und keine andere Zahl: beides abgelehnt
+  ok     Abgleich mit der Karte ist ausdrücklich (hoch, herunter); ohne Karte geschieht nichts: je ein Ruf
+  ok     Ein Schreiber je Feld (F18 A): bed.dz und surf.z0 bildet der Kern aus Beiträgen: bed.dz.sediment, bed.dz.aeolian, surf.z0.sediment, surf.z0.vegetation  [kein Feld mit zwei Schreibern]
+
+5 Gitter
+  ok     G0 Schelf, 15° W–13° O, 43–64° N: 336 × 378  [336 × 378]
+  ok     G1 Deutsche Bucht, Hülle in UTM 32 auf volle km: G1 UTM 32, O 299000–507000, N 5894000–6188000, Zelle 1000 m, 208 × 294  [rund 200 × 290]
+  ok     G2 Nordfriesland, 200 m (seit P5b nach F30 A bis O 502 km, N 6 097 km): 370 × 430  [370 × 430]
+  ok     G3 Szene Hooge, 20 m: 1200 × 1600  [1200 × 1600]
+  ok     Schachteln: G3 in G2 im Verhältnis 10, G2 in G1 im Verhältnis 5, G4 (1000² Zellen zu 2 m, F19 A) in G3 im Verhältnis 10: G3/G2 10, G4/G3 10, G2/G1 5  [10, 10, 5]
+  ok     Fläche von G0 gegen den Streifen des Ellipsoids, relativ: 2,22e-16  [≤ 1,00e-12]
+         Zellen: G0 127.008 · G1 61.152 · G2 159.100 · G3 1.920.000 · G4 1.000.000
+         Zelle von G0 im Süden und im Norden: 6,8 × 6,2 km und 4,1 × 6,2 km
+  ok     Punkt von G0 nach G2 (über Länge und Breite): 2,66e-05 m  [≤ 0,00100 m]
+
+6 Subgrid
+  ok     Volumen an den Stufen gegen die Summe über die Pixel, relativ: 7,79e-15  [≤ 1,00e-12]
+  ok     Volumen unter der tiefsten und über der höchsten Stufe, relativ: 8,44e-15  [≤ 1,00e-12]
+  ok     Volumen zwischen den Stufen an jeder Pixelhöhe, Anteil der Schranke A·Spanne/(4·11²): 0,958  [≤ 1,00]
+  ok     Umkehrung η(V(η)): 4,44e-16 m  [≤ 1,00e-09 m]
+  ok     Volumen des Gebiets bei ebenem Spiegel, 41 Stände: Fehler als mittlere Tiefe [G]: 6,43e-05 m  [≤ 0,00100 m]
+         Volumen des Gebiets (Abweichung der Tabelle): η -2,50 m: 0 m³ (+0,000 %); η -1,25 m: 1.320 m³ (+0,401 %); η +0,00 m: 5.052 m³ (+0,196 %); η +0,25 m: 7.093 m³ (+0,069 %); η +1,25 m: 139.323 m³ (+0,000 %); η +2,50 m: 325.965 m³ (+0,000 %);
+  ok     Prüfstück: der Priel (7 m breit, Sohle −2,0 m) ist schmaler als eine Zelle – bei η = −1,0 m liegt keine Zelle im Mittel unter Wasser: 0 Zellen mit mittlerer Höhe unter η  [0]
+  ok     Der Priel führt bei η = −1,0 m Wasser von West nach Ost: durchgehend, 38 Kanten mit Leitwert  [durchgehend]
+  ok     Leitwert der Kanten gegen die Summe über die Pixel ab 1 cm wirksamer Tiefe, relativ [G]: 0,0334  [≤ 0,0500]
+  ok     Wirksame Tiefe der Kanten im Film unter 1 cm [G]: 0,000151 m  [≤ 0,000500 m]
+         Leitwert der Kanten: im Mittel 0,23 % daneben über 158.174 Proben; im Film unter 1 cm bis 16 % (16 von 1.826 Proben über 5 %)
+  ok     Querschnitt der Kanten (mittlere benetzte Tiefe h_A) an den Stufen gegen die Summe über die Pixel (P4, F25): 0,00 m  [≤ 1,00e-12 m]
+  ok     Querschnitt der Kanten zwischen den Stufen ab 1 cm mittlerer Tiefe, relativ [G] (157.790 Proben): 0,0240  [≤ 0,0500]
+  ok     Querschnitt der Kanten im Film unter 1 cm [G]: 0,000155 m  [≤ 0,00500 m]
+  ok     Neu gebacken, wo sich der Boden geändert hat (6 × 4 Zellen): gleich dem Neubau: bitgleich  [bitgleich]
+  ok     Volumen aus der Packung (float16) gegen die Tabelle in double, relativ zu Zellfläche · Spanne [G]: 0,000483  [≤ 0,00200]
+  ok     Querschnitt und wirksame Tiefe der Kanten aus der Packung (float16) gegen double, relativ zur Spanne [G]: 0,000471  [≤ 0,00200]
+         Größe der Packung: 244 Byte je Zelle (mit Randkanten); G3 mit 1,92 Mio. Zellen: 432 MB
+         Backen: 384 Zellen mit 400 Pixeln und 808 Kanten in 0,04 s; größte Spanne in einer Zelle 3,03 m
+  » Die Subgrid-Tabellen von G3 brauchen auf der Karte 432 MB (Zelle: Stufen, V, A; zwei Kanten: Stufen, wirksame Tiefe, Querschnitt – Version 2 seit P4), nicht 160 MB wie in Abschnitt 11 geschätzt. Das Budget von 1,5 GB hält.
+
+7 Umrechnung zwischen Gittern
+  ok     Menge bleibt erhalten: Schachtel fein → grob und grob → fein, relativ: 1,11e-16  [≤ 1,00e-12]
+  ok     Anteil außerhalb des Ziels: fein → grob 0,000, grob → fein 0,968  [0 und 0,968]
+  ok     Menge und Flächenintegral bleiben erhalten: geographisch → UTM, relativ: 9,77e-15  [≤ 1,00e-12]
+  ok     Zustand bilinear: eine Ebene im groben Gitter bleibt im feinen dieselbe: 6,82e-13 m  [≤ 1,00e-09 m]
+  ok     Zustand geographisch → UTM: linear in Länge und Breite; außerhalb bleibt das Ziel unberührt: 3,55e-15  [≤ 1,00e-09]
+         Zellen des UTM-Gitters in der geographischen Quelle: 3028 von 20800
+
+8 Bus
+  ok     Mängel der Verdrahtung, jeder für sich: es startet nichts: 7 von 7 erkannt  [alle]
+  ok     Alle Mängel in einer Meldung: 7 Mängel  [≥ 6]
+  ok     Der Bus hält drei Stände; gelesen wird dazwischen: Stände bei 1200, 2400, 3600 s  [3 Stände, kein Lesen außerhalb]
+  ok     Zustand zur Zeit t zwischen zwei Ständen (linear in der Zeit): 1,82e-12 m  [≤ 1,00e-09 m]
+  ok     Derselbe Zustand auf einem gröberen Gitter (bilinear): 3,64e-12 m  [≤ 1,00e-09 m]
+  ok     Lesen vor dem ältesten Stand: gilt der älteste, und es wird gezählt: Zeit 1200.0 s, gezählt 1
+  ok     Leser, die das Werkbuch nennt, geben keinen Hinweis: []  [kein Hinweis]
+  ok     Ein Modul liest nur, was es angemeldet hat: abgelehnt  [abgelehnt]
+  ok     Verbund am Bus: bed.dz als Summe, surf.z0 als Maximum der Beiträge: bed.dz 0,4320 m (Beiträge zur Zeit 540 s), surf.z0 0,030 m  [0,4320 m und 0,030 m]
+  ok     bed.dz schreibt nur der Kern; ein Feld ohne Verbund lässt sich nicht zusammensetzen: beides abgelehnt  [abgelehnt]
+
+9 Takt
+  ok     Reihenfolge und Zahl der Schritte in 30 min (Tide 60 s, Hydro 20 s, Atmos 300 s): 126 Schritte, Beginn: [tide 0.0 60.0, hydro 0.0 20.0, atmos 0.0 300.0, hydro 20.0 40.0]  [126 Schritte; tide, hydro, atmos, hydro]
+  ok     Jedes Modul findet die Felder der anderen zu seiner Startzeit zwischen zwei Ständen: 0 Lesungen außerhalb  [0]
+  ok     Hinweis auf einen Leser, den das Werkbuch nicht nennt: [render.water liest surf.wet: im Werkbuch nicht als Leser genannt (aeolian, render.terrain, archiv)]  [1 Hinweis]
+  ok     Fluss als Zeitmittel über das Kopplungsintervall: Σ q̄·Δt gegen ∫ q dt über 10 min, relativ: 0,00  [≤ 1,00e-12]
+  ok     Reproduzierbar: gleicher seed, gleiche Reihenfolge, gleiches Ergebnis – nacheinander und im eigenen Faden: Protokoll und Prüfsumme gleich; anderer seed, andere Prüfsumme  [bitgleich]
+  ok     Bild liest im eigenen Faden, während die Physik rechnet: 72 Bilder bis 1509 s: zerrissen 0, Uhr vor der Physik 0, außerhalb gelesen 0  [nichts davon]
+         Zeitraffer im Faden: Ziel 20 000, gehalten 20000; die Physik könnte 4,4e+05
+  ok     Physik zu langsam (2 ms je 20 s): der Zeitraffer sinkt auf das Erreichbare, die Uhr bleibt hinter der Physik: Ziel 50 000, gehalten 8923 (erreichbar 9915), 483-mal angehalten, außerhalb gelesen 0  [gesenkt, ≤ erreichbar, nie voraus]
+  ok     Die Physik holt auf: der Zeitraffer steigt wieder auf das Ziel: 50000 nach 0,9 s  [50 000 innerhalb von 4,8 s]
+
+10 Archiv
+  ok     Kopf, Stände und Größe eines Laufs nach dem Wiederöffnen: 13 Stände zu 2304 Byte, Kopf gleich  [13 Stände zu 2304 Byte]
+  ok     Stände gelesen wie geschrieben (float32 genau, float16 auf den nächsten Wert): 0,00  [≤ 0,00]
+  ok     Abspielen vorwärts, rückwärts und gesprungen: linear zwischen zwei Ständen: 0,00  [≤ 0,00]
+  ok     Vor dem ersten und nach dem letzten Stand gilt dieser: 0 s und 3600 s
+  ok     Einzelne Werte (Archiv.wert) gleich den Sätzen; die gehaltenen Sätze bleiben: 0,00  [≤ 0,00]
+  ok     Vorlesen eines Stands (W5c): alle Spuren, nur einmal, die gehaltenen Sätze bleiben: 2304 Byte für Stand 7  [2304 Byte]
+         Messung des Lesens (dieser Faden): Lesen 0,00 s (115 Sätze, 0,1 MB, langsamster water.eta Stand 0 0,00 s), Warten auf die Sperre 0,00 s
+         Größe eines Stands von G3 (h, u, v, c als float16): 15,4 MB; eine Tide in 5-min-Schritten (149 Stände): 2,29 GB
+         Auflösung von float16: bei 1 m 0,98 mm, bei 3 m 2,0 mm, bei 30 m 16 mm
+
+10b Archiv gepackt (D1)
+  ok     Packer: Dateien .f16z/.f32z, Kopf mit ;Z, Lauf erst nach der Prüfung fertig; weggelassene Spur fehlt im Kopf: Dateien wie erwartet, 9 Stände, 2,90× in 0,15 s; ohne water.h: 2 Spuren
+  ok     Gepackt gelesen = ungepackt gelesen, Bit für Bit (Stände, Zwischenzeiten, einzelne Zellen): 0,00 3.781.647 Werte verglichen  [≤ 0,00 3.781.647 Werte verglichen]
+  ok     Vorlesen gepackt: entpackt in den Vorrat, gleich dem Original; Platz voraus nach Größe: Stand 5: 206.488 Byte gelesen (ungepackt 600.000), Platz 335 Stände  [weniger als ungepackt]
+  ok     Vorrat hält höchstens seinen Platz, das Fernste geht; was fehlt, liest das Bild selbst: 4 von 9 Ständen bei Platz 4 (die nächsten 0–3: ja); Platz nach Größe 335
+  ok     Prüfung: jeder Stand gegen die Prüfsumme des Originals; ein gekipptes Bit fällt auf: 9 Stände in Ordnung; beschädigt: C:\Users\Dan40810\AppData\Local\Temp\corecheck-packung4692443400163930633\kaputt\water.h.f32z: Block nicht lesbar: incorrect data check
+  ok     Ein fertiger Lauf wird beim zweiten Durchgang übersprungen: corecheck-packung4692443400163930633/roh schon gepackt und geprüft (packung.txt), übersprungen
+         Packen im Prüflauf: 5.400.000 → 1.862.983 Byte (2,90×), 0,15 s
+
+11 Bilanzen
+  ok     Geschlossene Bilanz über 2000 Schritte: Rest relativ zum Bezug: 7,77e-16  [≤ 1,00e-12]
+  ok     Zeile für bilanzen.csv: Volumen G3;40000.0;4.24058723862696E8;4.119295546356512E8;-3.8807044536434853E8;49614.59139414055;150000.0;2.2646065644948976E-7;2.830052056012635E-16  [9 Spalten]
+  ok     Ein Leck von 30 m³ je Schritt bei 4·10⁸ m³ und Grenze 1·10⁻⁵: Fehler, keine Warnung: Fehler im Schritt 134: Bilanz Volumen G3 zur Zeit 2680.0 s: Rest -4020.00 m³, erlaubt 4000.23 (1.0e-05 des Bezugs 4.00023e+08)  [Fehler im Schritt 134 (Rest über 4000 m³)]
+
+12 Prüfrahmen
+  ok     Harmonische Analyse eines Pegels aus 10 Partialtiden, 369 Tage: Amplitude: 2,00e-15 m  [≤ 1,00e-09 m]
+  ok     Harmonische Analyse: Phase: 1,14e-13 °  [≤ 1,00e-06 °]
+  ok     Harmonische Analyse: Mittel und Rest: 1,82e-15 m  [≤ 1,00e-09 m]
+  ok     Vorhersage aus dem Ergebnis für 2031: 3,11e-15 m  [≤ 1,00e-08 m]
+  ok     Rayleigh-Kriterium bei 15 Tagen: getrennt [M2, K1, S2, O1, M4, MS4], ausgelassen [P1, N2, K2]  [M2, S2, K1, O1, M4, MS4; ohne N2, K2, P1]
+  ok     30 Tage mit 5 cm Rauschen: Amplitude von M2 [G]: -0,00785 m  [≤ 0,0100 m]
+         30 Tage mit Rauschen: M2 1,4921 m, 200,12°; Rest 5,0 cm
+  ok     Sammler (P5d): drei Orte, 30 Tage, gegen je eine Analyse: Mittel und Amplitude (m), Phase (° · 10⁻³): 4,44e-16  [≤ 1,00e-10]
+  ok     Sammler aus parallelen Aufrufen: 4000 Orte, acht Runden, jede Tide: 0 Ausnahmen, Abweichung bis 0,0e+00  [keine Ausnahme, ≤ 1e-12]
+  ok     RMSE, Bias, Skill nach Willmott, Korrelation an einem Handbeispiel: RMSE 0,5, Bias 0,5, Skill 0,952381  [0,5; 0,5; 0,952381]
+  ok     Vergleich zweier Felder: größte Abweichung in float-Schritten, NaN zählt: 1,9e-06 m = 2 Schritte in Zelle 100, 1 NaN  [2 Schritte, 1 NaN]
+  ok     ΔE₀₀ gegen drei Prüfpaare von Sharma u. a.: 4,03e-05  [≤ 0,000100]
+  ok     Bildvergleich: ein Viertel der Bildpunkte verfärbt (Rot und Grün +12 von 255): ΔE₀₀ im Mittel 1,13, größter 4,50, 25 % über 1  [25 % über 1]
+
+13 Feingelände (Kachelstapel, P3)
+  ok     Ablage: STUFE.txt und Kacheln float32 Little Endian, Zeilen von Nord; fehlende Kachel ohne Werte: gleich  [gleich]
+  ok     Regel: Abtastung 1 m an einer Pixelmitte genau die Kachel; leeres Pixel und Kachel ohne Datei aus der 10-m-Stufe (bilinear, Ebene); Abtastung 10 m aus der 10-m-Stufe: 5,0300, 54,4950, 55,5150, 54,7050  [5,0300, 54,4950, 55,5150, 54,7050]
+  ok     Feingelände unter einem Gitter 20 m mit 20 Pixeln je Zelle: Pixel gleich der Kachel (Süd nach Nord), Rand aus der 10-m-Stufe, Subgrid ohne Lücke: 9999 von 9999 Pixeln gleich, Volumen bei η = 6 m 9519,30 von 9519,30 m³  [gleich]
+  ok     Mindesthöhe im Stapel (P6e): Abtastung 1 m gegen Gelaende.mindestens beim Backen; Abtastung 10 m unverändert: 10000 von 10000 Pixeln gleich, 50 gehoben; 10 m gleich  [alle gleich, gehoben > 0]
+
+14 Gebiet (Gitterkette, Packung, Bauwerke, P3d)
+  ok     gebiet.txt: Gitterkette (geographisch und UTM) hin und zurück: 2 Gitter, gleich  [gleich]
+  ok     subgrid.bin: Packung von 600 Zellen und 1250 Kanten (145600 Byte) hin und zurück, Volumen an 21 Wasserständen: bitgleich, Volumen gleich (0,0e+00)  [bitgleich]
+  ok     ground.z.f32 und nass.f32 hin und zurück: gleich  [bitgleich]
+  ok     bauwerke.txt: Ringe (mit Namen, ohne Krone), Siel, Kanten mit Profil und nan: 2 Ringe, 1 Siele, 2 Kanten  [gelesen wie geschrieben]
+  ok     Stufe.Leser: Pixel und Pixel am Ort gegen Stufe.wert, 2000 Stichproben über vier Kacheln (eine fehlt): 0 falsch  [0]
+
+15 Felder auf Gradrastern und Pegel (P5b)
+  ok     Gradraster: bilinear an 1 000 Orten gegen eine lineare Funktion: 3,55e-15  [≤ 1,00e-05]
+  ok     Gradraster: ein Punkt NaN – drei Gewichte mit Summe 1; alle vier NaN – der nächste gültige im Umkreis von 2 Punkten, weiter weg keiner; außerhalb keiner: 3 Gewichte (Summe 1,000000000000), nächster 69, weit null
+  ok     Tidenfeld: geschrieben und gelesen bitgleich (NaN an Land eingeschlossen); Wasserstand aus den Faktoren gegen Σ Partialtide.wert, 200 Zeiten: bitgleich, |Δη| bis 1,2e-15 m  [bitgleich, < 1e-9 m]
+  ok     Wetterfeld: geschrieben, abgebildet gelesen; nach 1,5 h zwischen den Punkten gegen die lineare Funktion; nach dem Ende NaN: |Δ| bis 4,9e-12  [< 2e-3 (float)]
+  ok     Pegel: Reihe, Kennwerte und Analyse geschrieben und gelesen; Vorhersage aus den abgelegten Tiden (auf 0,1 mm abgelegt), Wert zwischen zwei Schritten, NaN bleibt NaN: M2 1,3000 m 350,00°, |Δ Vorhersage| 8,2e-10 m, |Δ Wert| 3,0e-08 m  [< 1e-4 m]
+
+16 Bus: ein Feld auf mehreren Gittern, Antrieb im Intervall (P5c)
+  ok     Rand nach Ort.RAND (seit P5c in Gitter): Süd, Ost, Nord, West gegen den Uhrzeigersinn, je Randkante eine Zelle, Geisterzelle eine Zelle weiter außen: 0 von 16 falsch; Folge 0,0 1,0 2,0 3,0 4,0 4,0 4,1 4,2 4,2 …  [0]
+  ok     Ein Feld auf zwei Gittern eines Schreibers (seit P5c): Leser auf jedem und auf einem dritten (bilinear aus dem feinsten, das es deckt); ohne Gitter kein Schreibfeld: |Δ| bis 2,7e-15 m, 2 Leitungen, Hinweise [], Schreibfeld ohne Gitter abgelehnt  [< 1e-9 m, 2, keine, abgelehnt]
+  ok     Mängel mehrerer Gitter und der Antriebe: zweimal auf demselben Gitter, ein Leser außerhalb aller Gitter des Schreibers, Antrieb im Kreis: 3 von 3 erkannt  [alle]
+  ok     Antrieb im Intervall (seit P5c): hydro (300 s) liest tide.bc (60 s) zu neun Zeiten in jedem Intervall; tide, später angemeldet, rechnet vorher bis zum Ende des Intervalls: Beginn [tide 0.0 60.0, tide 60.0 120.0, tide 120.0 180.0, tide 180.0 240.0, tide 240.0 300.0, hydro 0.0 300.0]; 54 Lesungen, |Δ| bis 4,4e-16, außerhalb 0, Leitung mit 7 Ständen  [fünfmal tide, dann hydro; genau; 0; 7 Stände]
+
+125 Prüfsteine. Alles in Ordnung.

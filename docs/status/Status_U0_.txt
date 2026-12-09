@@ -1,0 +1,57 @@
+Lauf U0 (Sylt 2: Bestand und Bau), gestartet 09.12.2026 12:55:06,31
+Renderer.jar  84475941 Bytes  07.12.2026 01:49
+Steuerhaus.jar  3123373 Bytes  07.12.2026 00:34
+[09.12.2026 12:55:06,33] Start  1 Sylt klassisch bauen (clean jar)
+[09.12.2026 12:55:13,83] Ende   1 Sylt klassisch bauen (clean jar)  - Exit 0
+[09.12.2026 12:55:13,83] Start  2 ant pruefung
+[09.12.2026 13:01:43,57] Ende   2 ant pruefung  - Exit 1
+[09.12.2026 13:01:43,58] Start  3 CoreCheck
+[09.12.2026 13:01:48,68] Ende   3 CoreCheck  - Exit 0
+[09.12.2026 13:01:48,68] Start  4 GpuCheck
+[09.12.2026 13:01:50,16] Ende   4 GpuCheck  - Exit 0
+[09.12.2026 13:01:50,16] Start  5 v1.0 AmKliff
+[09.12.2026 13:02:11,73] Ende   5 v1.0 AmKliff  - Exit 0
+[09.12.2026 13:02:11,74] Start  5 v1.0 Treppe
+[09.12.2026 13:02:27,54] Ende   5 v1.0 Treppe  - Exit 0
+[09.12.2026 13:02:27,55] Start  5 v1.0 Kliffkante
+[09.12.2026 13:02:44,81] Ende   5 v1.0 Kliffkante  - Exit 0
+[09.12.2026 13:02:44,83] Start  5 v1.0 Spuelsaum
+[09.12.2026 13:03:00,83] Ende   5 v1.0 Spuelsaum  - Exit 0
+[09.12.2026 13:03:00,85] Start  5 v1.0 Quermarkenfeuer
+[09.12.2026 13:03:16,90] Ende   5 v1.0 Quermarkenfeuer  - Exit 0
+[09.12.2026 13:03:16,92] Start  5 v1.0 KampenerLeuchtturm
+[09.12.2026 13:03:31,62] Ende   5 v1.0 KampenerLeuchtturm  - Exit 0
+[09.12.2026 13:03:31,62] Start  5 v1.0 UweDuene
+[09.12.2026 13:03:49,22] Ende   5 v1.0 UweDuene  - Exit 0
+[09.12.2026 13:03:49,23] Start  5 v1.0 Bohlenweg
+[09.12.2026 13:04:05,85] Ende   5 v1.0 Bohlenweg  - Exit 0
+[09.12.2026 13:04:05,86] Start  5 v1.0 Vogelauge
+[09.12.2026 13:04:21,17] Ende   5 v1.0 Vogelauge  - Exit 0
+[09.12.2026 13:04:21,18] Start  5 v1.0 Sturmflut
+[09.12.2026 13:04:41,20] Ende   5 v1.0 Sturmflut  - Exit 0
+[09.12.2026 13:04:41,22] Start  6 HalligHooge ruhig, 30 s
+[09.12.2026 13:05:17,90] Ende   6 HalligHooge ruhig, 30 s  - Exit 0
+[09.12.2026 13:05:17,91] Start  6 HalligHooge seegang, 30 s
+[09.12.2026 13:05:53,69] Ende   6 HalligHooge seegang, 30 s  - Exit 2
+[09.12.2026 13:05:53,70] Start  6 HalligHooge xaver, 30 s
+[09.12.2026 13:06:29,50] Ende   6 HalligHooge xaver, 30 s  - Exit 2
+
+Exit: 1 Bau 0, 2 Pruefung 1, 3 CoreCheck 0, 4 GpuCheck 0, 5 Bilder 0, 6 HalligHooge 1
+--- 2 Pruefung
+--- 3 CoreCheck / 4 GpuCheck
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U0_3.txt:125 Prüfsteine. Alles in Ordnung.
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U0_4.txt:38 Prüfsteine. Alles in Ordnung.
+--- 6 HalligHooge
+         30.10.2026 08:39:36 MEZ · Pegel Hooge -1,16 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 58,9 Bilder/s · Archiv archiv_ruhig · 76 Bilder in 2 s
+         30.10.2026 08:49:36 MEZ · Pegel Hooge -1,25 m NHN · Wind 2,6 m/s · Zeitraffer 300 · 58,1 Bilder/s · Archiv archiv_ruhig · 103 Bilder in 2 s
+  ok     Prüfstein 4: Ruhiger Tag, 30.10.2026, Bild 1115 × 702: 58,5 Bilder/s, 45,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 30 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         25.10.2026 11:07:07 MEZ · Pegel Hooge +1,61 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 27,9 Bilder/s · Archiv archiv · 26 Bilder in 2 s
+         25.10.2026 11:17:12 MEZ · Pegel Hooge +1,68 m NHN · Wind 15,4 m/s · Zeitraffer 300 · 26,3 Bilder/s · Archiv archiv · 58 Bilder in 2 s
+         25.10.2026 11:27:09 MEZ · Pegel Hooge +1,74 m NHN · Wind 15,6 m/s · Zeitraffer 300 · 32,5 Bilder/s · Archiv archiv · 62 Bilder in 2 s
+  FEHLT  Prüfstein 4: Sturmflut mit Seegang, 25.10.2026, Bild 1115 × 702: 28,9 Bilder/s, 22,6 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 30 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         05.12.2013 13:38:12 MEZ · Pegel Hooge +2,82 m NHN · Wind 20,9 m/s · Zeitraffer 300 · 5,3 Bilder/s · Archiv archiv_xaver · 19 Bilder in 2 s
+         05.12.2013 13:48:27 MEZ · Pegel Hooge +2,94 m NHN · Wind 21,2 m/s · Zeitraffer 300 · 27,1 Bilder/s · Archiv archiv_xaver · 56 Bilder in 2 s
+         05.12.2013 13:58:18 MEZ · Pegel Hooge +3,04 m NHN · Wind 21,5 m/s · Zeitraffer 300 · 27,1 Bilder/s · Archiv archiv_xaver · 55 Bilder in 2 s
+  FEHLT  Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1115 × 702: 19,9 Bilder/s, 15,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 30 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+
+ENDE 09.12.2026 13:06:29,62

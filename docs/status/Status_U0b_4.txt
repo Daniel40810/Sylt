@@ -1,0 +1,441 @@
+Status_U0b_4
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx6g -Dhud=aus -Dansicht=AmKliff -Dlage=Sturm -Dpegel=2.6 -cp "build\classes;_transfer\Renderer_v1.0_2026-10-28.jar;lib\FStyle.jar;lib\gluegen-rt-natives-windows-amd64.jar;lib\gluegen-rt.jar;lib\jogl-all-natives-windows-amd64.jar;lib\jogl-all.jar;lib\ojdbc11.jar;lib\sdoapi.jar;lib\sdogr.jar;lib\sdoutl.jar" com.dan.sylt.tools.Tempo 2 1920 1080 docs\status\U0b_Sturmflut_Hoch_alt.png HOCH 13 2013-12-05
+Sylt: ATI Technologies Inc. · AMD Radeon(TM) Graphics · 4.6.0 Core Profile Context 26.11.2.261112
+Sylt: Compute 4.3: in Ordnung (64×64, 0,037 ms, bis 1024 Fäden, 64 KiB geteilt)
+Sylt: Gelände DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+Sylt: Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren
+Sylt: Wolken Rauschen 128³ + 32³, Karte 512², Schatten 256² über 24 km
+Sylt: Meer 
+Sylt: Bauten 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 88 ms · 495.558 Dreiecke, 30 MB
+Sylt: Unwetter · Regen bereit · Nebel bereit · Blitze bereit
+Sylt: Kliff Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m · Wandkarte 2048² zu 2 m · Wand 0,2 %, Geröll 0,5 %, Absatz 0,3 % · 0 Fälle · Schichtkarte 1773 × 4029 zu 1,0 m · Oberkante bis 50,8 m · untere Grenze -3,0 bis 7,0 m · Decke im Mittel 1,9 m · Hohlkehle bis 0,0 m · Grasnarbe 17 Stücke, 0,2 km · 0 Findlinge in Sicht · 1109 ms
+Sylt: Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19 · Arten im Kern zu 1 m
+AMD Radeon(TM) Graphics · OpenGL 4.6
+Compute 4.3: in Ordnung (64×64, 0,037 ms, bis 1024 Fäden, 64 KiB geteilt)
+1920×1080 Hoch, 5.12.2013 13:00 MEZ: bestes Bild 44,26 ms, Mittel 64,77 ms (15 Bilder/s)
+Durchgänge (ms): Himmel 0,52 · Gelände 1,64 · Boden 0,00 · Meer 0,47 · Wolken 2,39 · Nachbearbeitung 0,03 · HUD 0,02
+  9 Bilder/s   Grafikkarte 5,07 ms   Prozessor 23,01 ms   Budget 33,0 ms
+  Himmel 0,52 · Gelände 1,64 · Boden 0,00 · Meer 0,47 · Wolken 2,39 · Nachbearbeitung 0,03 · HUD 0,02
+  Compute 4.3: in Ordnung (64×64, 0,037 ms, bis 1024 Fäden, 64 KiB geteilt)
+  5.12.2013 13:00 MEZ · Sonne 12,1° / 190° · Belichtung 6,12 (Auge, im Bild gemessen)
+  Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren · Sonne 12,2° · Mond 9 % · Sicht 8 km · Grafikkarte = Prozessor: Himmel ± 0,1 %, Durchlässigkeit ± 0,15 %, Mehrfachstreuung ± 0,0 %
+  Wolken Stratocumulus 8/8 · Basis 700 m · Gipfel bis 1500 m · Zug 35 m/s aus 275° · Niederschlag 55 % · Sonne am Auge 0 % · Grafikkarte = Prozessor: Wolkenschatten Median ± 0,000, 0 von 64 Randpunkten über 0,05 (mittleres Licht 0,02)
+  Wetter (Lage Sturm): 8/8 Stratocumulus, hoher Schleier 0 %, Sicht 8 km, Wind 22 m/s aus 255° (Bft 9, Böe 26 m/s), Regen 5,0 mm/h, 10 °C
+  See (ocean) FFT 4 × 256², Ringgitter 51.201 Ecken · Wind 22,0 m/s aus 255° · Dünung 3,4 m, 10 s aus 265° · Pegel +2,60 m · Grafikkarte = Prozessor: größte Abweichung 1,8 mm (Höhen bis 2,96 m)
+  Boden (ground, Biom Sylt · Düne und Heide): Bodendecke: aus
+  Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19
+  Kliff (cliff, Lockergestein): Kante 3,1 km, Wand bis 35 m · Grasnarbe 0,2 km · 74 Findlinge in Sicht · Grafikkarte = Prozessor: Farbe ± 0,78 %, Relief ± 3,5 mm
+  Brandung: See H_s 3,4 m, T_p 10 s aus 265° · Pegel +2,60 m NHN (von Hand) · bricht hier (76 % der Wellen): H_s 1,27 m in 1,2 m Wasser, Schwallbrecher, Set-up +0,17 m
+  Tide: Westerland [G] Flut, Hochwasser 14:18 +1,02 m · Niedrigwasser 20:43 -0,99 m · Windstau +0,10 m
+  Brandung: Textur 835² (Version 2) · nah: Netz 168 Reihen auf 640 m, Wasserlinie 490 m vom Rand zur See · 3 Wellen · R_2% -0,04 m (Stockdon 0,99 m) · Rechnen 7,5 ms, Netz 3,0 ms
+  Flugsand: Wind hier 21 m/s aus 252° (Feld aus wind, 1,7 s) · u* 0,67 m/s, Schwelle 99,00 m/s · nass, liegt · 0 Körner (0,4 ms)
+  Sturmflut: aus · Kliff: Kehle bis 0,0 m · 0 Abbrüche · Kegel 0 m³, Abtrag 0 m³ · Bilanz 0 = 0 steht + 0 Blöcke + 0 zerfallen + 0 ausgespült
+  Regen (rain): 5,0 mm/h unter den Vorhängen, hier 4,0 mm/h · Sicht im Regen 6,6 km · 32.000 Streifen (31 % leben hier), Vorhang 32 Schritte, Ringkarte 256²
+  Seenebel (fog): keiner
+  Gewitter (lightning): keins
+  20 Möwen: 20 fliegen, 0 stehen im Aufwind, 0 sitzen, 0 schwimmen, 0 weg · 0 Rufe · Am Spülsaum: alle fort (kein Strand oder Sturm)
+  Spuren im nassen Sand: 0 (0 gelöscht vom Schwall) · ein Seehund vor dem Strand: Seehunde 1: 0 liegen, 1 im Wasser (0 tauchen) · Bank 0 % trocken · Tiere: Möwen 12 Netze (7 Arten), 9526 Dreiecke, je Vogel eine Instanz · Spülsaum 32 Netze, 17.600 Dreiecke · 0 Vögel gezeichnet · Seehund 1 Netz, 1568 Dreiecke · 1 Tiere, 0 Schatten · Grafikkarte = Prozessor: Flügelspitze ± 0,00 mm (Median), größte 0,00 mm, 20 Möwen
+  Licht: Meeresleuchten keine Blüte (Juni bis September, Wasser über 14 °C) · grünes Leuchten nur die Brechung (heute keine Spiegelung)
+  Klang aus · am Ohr 0 dB · Ohr +0 dB · Wellen: 0 Schwallbrecher, 0 Sturzbrecher, 0 Schwälle · Rufe: 0 Möwen, 0 Sanderlinge, 0 Austernfischer, 0 Seehund, 0 Kuh
+  Regie: kein Regiebuch
+  Serie: ruhig · 0 Serien aus 3 Wellen, größte 0
+  Vorspülung: keine · Spur der Eiszeit: noch kein Abbruch
+  Bauten: 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 88 ms
+  Leuchtfeuer (beacon): Kampen Iso WR 7s aus · Quermarkenfeuer dunkel (seit 1975) · Licht am Turm 4.890 lx
+  0 von 132 Strandkörben (Sturmwarnung, weggeräumt), Öffnung nach 075° · 14 Galloways, 13 grasen, Mitte 158 m vom Turm
+  Physik 1/120 s · 1 Aufgaben · 0,01 ms je Schritt · Faden 0 % belegt
+  Gelände: DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+  Gelände 141 Knoten, 398.157 Punkte · fein bis 4 m, im Kern 1 m · Grund hier 1,2 m über NHN · See
+  Frei · Auge 4,3 m über NHN, 1,7 m über Grund · Blick 018° · Kern · 222 m bis Strand am Kliff
+  UTM 32 N  E 456548  N 6089300 · 54°56′56″ N · 8°19′18″ E · Kimm 5,0 km
+  Renderer.jar: 40 Packages in Renderer_v1.0_2026-10-28.jar, alle 23 gebrauchten da, dazu surf, dune, beacon
+  Neu für Sylt: surf ✓ · dune ✓ · beacon ✓
+  Hoch · 1920×1080 · umgekehrte Tiefe
+  AMD Radeon(TM) Graphics · OpenGL 4.6
+Bild: docs\status\U0b_Sturmflut_Hoch_alt.png
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx6g -Dhud=aus -Dansicht=AmKliff -Dlage=Sommerabend -cp "build\classes;_transfer\Renderer_v1.0_2026-10-28.jar;lib\FStyle.jar;lib\gluegen-rt-natives-windows-amd64.jar;lib\gluegen-rt.jar;lib\jogl-all-natives-windows-amd64.jar;lib\jogl-all.jar;lib\ojdbc11.jar;lib\sdoapi.jar;lib\sdogr.jar;lib\sdoutl.jar" com.dan.sylt.tools.Tempo 120 1920 1080 docs\status\U0b_AmKliff_alt.png MITTEL 20.5 2026-07-20
+Sylt: ATI Technologies Inc. · AMD Radeon(TM) Graphics · 4.6.0 Core Profile Context 26.11.2.261112
+Sylt: Compute 4.3: in Ordnung (64×64, 0,028 ms, bis 1024 Fäden, 64 KiB geteilt)
+Sylt: Gelände DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+Sylt: Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren
+Sylt: Wolken Rauschen 128³ + 32³, Karte 512², Schatten 256² über 24 km
+Sylt: Meer 
+Sylt: Bauten 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 113 ms · 495.558 Dreiecke, 30 MB
+Sylt: Unwetter · Regen bereit · Nebel bereit · Blitze bereit
+Sylt: Kliff Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m · Wandkarte 2048² zu 2 m · Wand 0,2 %, Geröll 0,5 %, Absatz 0,3 % · 0 Fälle · Schichtkarte 1773 × 4029 zu 1,0 m · Oberkante bis 50,8 m · untere Grenze -3,0 bis 7,0 m · Decke im Mittel 1,9 m · Hohlkehle bis 0,0 m · Grasnarbe 17 Stücke, 0,2 km · 0 Findlinge in Sicht · 1055 ms
+Sylt: Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19 · Arten im Kern zu 1 m
+AMD Radeon(TM) Graphics · OpenGL 4.6
+Compute 4.3: in Ordnung (64×64, 0,028 ms, bis 1024 Fäden, 64 KiB geteilt)
+1920×1080 Mittel, 20.7.2026 20:30 MESZ: bestes Bild 13,02 ms, Mittel 14,28 ms (70 Bilder/s)
+Durchgänge (ms): Himmel 2,80 · Gelände 3,40 · Boden 0,00 · Meer 1,10 · Wolken 0,87 · Nachbearbeitung 0,15 · HUD 0,09
+  69 Bilder/s   Grafikkarte 8,42 ms   Prozessor 1,75 ms   Budget 16,5 ms
+  Himmel 2,80 · Gelände 3,40 · Boden 0,00 · Meer 1,10 · Wolken 0,87 · Nachbearbeitung 0,15 · HUD 0,09
+  Compute 4.3: in Ordnung (64×64, 0,028 ms, bis 1024 Fäden, 64 KiB geteilt)
+  20.7.2026 20:30 MESZ · Sonne 8,9° / 293° · Belichtung 3,70 (Auge, im Bild gemessen)
+  Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren · Sonne 9,0° · Mond 43 % · Sicht 40 km · Grafikkarte = Prozessor: Himmel ± 0,0 %, Durchlässigkeit ± 0,12 %, Mehrfachstreuung ± 0,0 %
+  Wolken Cumulus 3/8 · Basis 900 m · Gipfel bis 2500 m · Zug 10 m/s aus 290° · hoher Schleier 35 % · Sonne am Auge 0 % · Grafikkarte = Prozessor: Wolkenschatten Median ± 0,000, 0 von 64 Randpunkten über 0,05 (mittleres Licht 0,05)
+  Wetter (Lage Sommerabend): 3/8 Cumulus, hoher Schleier 35 %, Sicht 40 km, Wind 6 m/s aus 270° (Bft 4, Böe 6 m/s), 18 °C
+  See (ocean) FFT 3 × 256², Ringgitter 51.201 Ecken · Wind 6,0 m/s aus 270° · Dünung 1,0 m, 8 s aus 285° · Pegel +0,68 m · Grafikkarte = Prozessor: größte Abweichung 0,3 mm (Höhen bis 0,54 m)
+  Boden (ground, Biom Sylt · Düne und Heide): Bodendecke: aus
+  Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19
+  Kliff (cliff, Lockergestein): Kante 3,1 km, Wand bis 35 m · Grasnarbe 0,2 km · 59 Findlinge in Sicht · Grafikkarte = Prozessor: Farbe ± 0,78 %, Relief ± 3,5 mm
+  Brandung: See H_s 1,0 m, T_p 8 s aus 285° · Pegel +0,68 m NHN (Tide) · an Land
+  Tide: Westerland [G] Ebbe, Hochwasser 6:09 +0,80 m · Niedrigwasser 0:34 -0,97 m · Windstau +0,10 m
+  Brandung: Textur 835² (Version 1) · nah: Netz 120 Reihen auf 640 m, Wasserlinie 60 m vom Rand zur See · 1 Wellen · R_2% 0,11 m (Stockdon 0,50 m) · Rechnen 1,3 ms, Netz 0,9 ms
+  Flugsand: Wind hier 6 m/s aus 267° (Feld aus wind, 1,4 s) · u* 0,17 m/s, Schwelle 99,00 m/s · liegt (unter der Schwelle) · 0 Körner (0,2 ms)
+  Sturmflut: aus · Kliff: Kehle bis 0,0 m · 0 Abbrüche · Kegel 0 m³, Abtrag 0 m³ · Bilanz 0 = 0 steht + 0 Blöcke + 0 zerfallen + 0 ausgespült
+  Regen (rain): trocken
+  Seenebel (fog): keiner
+  Gewitter (lightning): keins
+  14 Möwen: 12 fliegen, 2 stehen im Aufwind, 0 sitzen, 0 schwimmen, 0 weg · 0 Rufe · Am Spülsaum 25 Vögel: 14 Sanderlinge, 5 Austernfischer, 6 Silbermöwen · 2 Hüpfer vor dem Schwall, 1 Fluchten, 740 Tritte
+  Spuren im nassen Sand: 0 (0 gelöscht vom Schwall) · ein Seehund vor dem Strand: Seehunde 1: 0 liegen, 1 im Wasser (0 tauchen) · Bank 0 % trocken · Tiere: Möwen 12 Netze (7 Arten), 9526 Dreiecke, je Vogel eine Instanz · Spülsaum 32 Netze, 17.600 Dreiecke · 25 Vögel gezeichnet · Seehund 1 Netz, 1568 Dreiecke · 1 Tiere, 0 Schatten · Grafikkarte = Prozessor: Flügelspitze ± 0,00 mm (Median), größte 0,00 mm, 14 Möwen
+  Licht: Meeresleuchten Blüte 0,56, im stürzenden Kamm 0,0e+00 cd/m² · grünes Leuchten nur die Brechung (heute keine Spiegelung)
+  Klang aus · am Ohr 0 dB · Ohr +0 dB · Wellen: 0 Schwallbrecher, 0 Sturzbrecher, 3 Schwälle · Rufe: 1 Möwen, 1 Sanderlinge, 1 Austernfischer, 0 Seehund, 0 Kuh
+  Regie: kein Regiebuch
+  Serie: ruhig · 0 Serien aus 2 Wellen, größte 0
+  Vorspülung: keine · Spur der Eiszeit: noch kein Abbruch
+  Bauten: 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 113 ms
+  Leuchtfeuer (beacon): Kampen Iso WR 7s aus · Quermarkenfeuer dunkel (seit 1975) · Licht am Turm 6.684 lx
+  132 von 132 Strandkörben (Saison), Öffnung nach 090° · 14 Galloways, 12 grasen, Mitte 158 m vom Turm
+  Physik 1/120 s · 1 Aufgaben · 0,00 ms je Schritt · Faden 0 % belegt
+  Gelände: DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+  Gelände 111 Knoten, 315.311 Punkte · fein bis 8 m, im Kern 2 m · Grund hier 1,2 m über NHN · See
+  Frei · Auge 2,9 m über NHN, 1,7 m über Grund · Blick 018° · Kern · 222 m bis Strand am Kliff
+  UTM 32 N  E 456548  N 6089300 · 54°56′56″ N · 8°19′18″ E · Kimm 5,8 km
+  Renderer.jar: 40 Packages in Renderer_v1.0_2026-10-28.jar, alle 23 gebrauchten da, dazu surf, dune, beacon
+  Neu für Sylt: surf ✓ · dune ✓ · beacon ✓
+  Mittel · 1498×842 · umgekehrte Tiefe
+  AMD Radeon(TM) Graphics · OpenGL 4.6
+Bild: docs\status\U0b_AmKliff_alt.png
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx6g -Dhud=aus -Dansicht=Kliffkante -Dlage=Sommerabend -cp "build\classes;_transfer\Renderer_v1.0_2026-10-28.jar;lib\FStyle.jar;lib\gluegen-rt-natives-windows-amd64.jar;lib\gluegen-rt.jar;lib\jogl-all-natives-windows-amd64.jar;lib\jogl-all.jar;lib\ojdbc11.jar;lib\sdoapi.jar;lib\sdogr.jar;lib\sdoutl.jar" com.dan.sylt.tools.Tempo 120 1920 1080 docs\status\U0b_Kliffkante_alt.png MITTEL 20.5 2026-07-20
+Sylt: ATI Technologies Inc. · AMD Radeon(TM) Graphics · 4.6.0 Core Profile Context 26.11.2.261112
+Sylt: Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+Sylt: Gelände DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+Sylt: Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren
+Sylt: Wolken Rauschen 128³ + 32³, Karte 512², Schatten 256² über 24 km
+Sylt: Meer 
+Sylt: Bauten 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 96 ms · 495.558 Dreiecke, 30 MB
+Sylt: Unwetter · Regen bereit · Nebel bereit · Blitze bereit
+Sylt: Kliff Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m · Wandkarte 2048² zu 2 m · Wand 0,2 %, Geröll 0,5 %, Absatz 0,3 % · 0 Fälle · Schichtkarte 1773 × 4029 zu 1,0 m · Oberkante bis 50,8 m · untere Grenze -3,0 bis 7,0 m · Decke im Mittel 1,9 m · Hohlkehle bis 0,0 m · Grasnarbe 17 Stücke, 0,2 km · 0 Findlinge in Sicht · 1061 ms
+Sylt: Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19 · Arten im Kern zu 1 m
+AMD Radeon(TM) Graphics · OpenGL 4.6
+Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+1920×1080 Mittel, 20.7.2026 20:30 MESZ: bestes Bild 16,70 ms, Mittel 21,00 ms (48 Bilder/s)
+Durchgänge (ms): Himmel 2,34 · Gelände 4,83 · Boden 0,06 · Meer 1,71 · Wolken 0,65 · Nachbearbeitung 0,14 · HUD 0,07
+  55 Bilder/s   Grafikkarte 9,81 ms   Prozessor 2,33 ms   Budget 16,5 ms
+  Himmel 2,34 · Gelände 4,83 · Boden 0,06 · Meer 1,71 · Wolken 0,65 · Nachbearbeitung 0,14 · HUD 0,07
+  Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+  20.7.2026 20:30 MESZ · Sonne 8,9° / 293° · Belichtung 4,25 (Auge, im Bild gemessen)
+  Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren · Sonne 9,0° · Mond 43 % · Sicht 40 km · Grafikkarte = Prozessor: Himmel ± 0,0 %, Durchlässigkeit ± 0,12 %, Mehrfachstreuung ± 0,0 %
+  Wolken Cumulus 3/8 · Basis 900 m · Gipfel bis 2500 m · Zug 10 m/s aus 290° · hoher Schleier 35 % · Sonne am Auge 0 % · Grafikkarte = Prozessor: Wolkenschatten Median ± 0,000, 0 von 64 Randpunkten über 0,05 (mittleres Licht 0,06)
+  Wetter (Lage Sommerabend): 3/8 Cumulus, hoher Schleier 35 %, Sicht 40 km, Wind 6 m/s aus 270° (Bft 4, Böe 6 m/s), 18 °C
+  See (ocean) FFT 3 × 256², Ringgitter 51.201 Ecken · Wind 6,0 m/s aus 270° · Dünung 1,0 m, 8 s aus 285° · Pegel +0,68 m · Grafikkarte = Prozessor: größte Abweichung 0,3 mm (Höhen bis 0,54 m)
+  Boden (ground, Biom Sylt · Düne und Heide): Bodendecke: 28.568 Dreiecke, 0,9 ms auf dem Prozessor
+  Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19
+  Kliff (cliff, Lockergestein): Kante 3,1 km, Wand bis 35 m · Grasnarbe 0,2 km · 55 Findlinge in Sicht · Grafikkarte = Prozessor: Farbe ± 0,78 %, Relief ± 3,5 mm
+  Brandung: See H_s 1,0 m, T_p 8 s aus 285° · Pegel +0,68 m NHN (Tide) · an Land
+  Tide: Westerland [G] Ebbe, Hochwasser 6:09 +0,80 m · Niedrigwasser 0:34 -0,97 m · Windstau +0,10 m
+  Brandung: Textur 835² (Version 1) · nah: Netz 120 Reihen auf 640 m, Wasserlinie 60 m vom Rand zur See · 3 Wellen · R_2% noch keine Spitze (Stockdon 0,50 m) · Rechnen 1,2 ms, Netz 1,5 ms
+  Flugsand: Wind hier 7 m/s aus 271° (Feld aus wind, 1,5 s) · u* 0,37 m/s, Schwelle 0,39 m/s · liegt (unter der Schwelle) · 4421 Körner (2,1 ms)
+  Sturmflut: aus · Kliff: Kehle bis 0,0 m · 0 Abbrüche · Kegel 0 m³, Abtrag 0 m³ · Bilanz 0 = 0 steht + 0 Blöcke + 0 zerfallen + 0 ausgespült
+  Regen (rain): trocken
+  Seenebel (fog): keiner
+  Gewitter (lightning): keins
+  14 Möwen: 12 fliegen, 2 stehen im Aufwind, 0 sitzen, 0 schwimmen, 0 weg · 0 Rufe · Am Spülsaum 25 Vögel: 14 Sanderlinge, 5 Austernfischer, 6 Silbermöwen · 2 Hüpfer vor dem Schwall, 0 Fluchten, 446 Tritte
+  Spuren im nassen Sand: 0 (0 gelöscht vom Schwall) · ein Seehund vor dem Strand: Seehunde 1: 0 liegen, 1 im Wasser (0 tauchen) · Bank 0 % trocken · Tiere: Möwen 12 Netze (7 Arten), 9526 Dreiecke, je Vogel eine Instanz · Spülsaum 32 Netze, 17.600 Dreiecke · 25 Vögel gezeichnet · Seehund 1 Netz, 1568 Dreiecke · 1 Tiere, 0 Schatten · Grafikkarte = Prozessor: Flügelspitze ± 0,00 mm (Median), größte 0,00 mm, 14 Möwen
+  Licht: Meeresleuchten Blüte 0,56, im stürzenden Kamm 0,0e+00 cd/m² · grünes Leuchten nur die Brechung (heute keine Spiegelung)
+  Klang aus · am Ohr 0 dB · Ohr +0 dB · Wellen: 0 Schwallbrecher, 3 Sturzbrecher, 6 Schwälle · Rufe: 1 Möwen, 0 Sanderlinge, 1 Austernfischer, 0 Seehund, 0 Kuh
+  Regie: kein Regiebuch
+  Serie: ruhig · 0 Serien aus 3 Wellen, größte 0
+  Vorspülung: keine · Spur der Eiszeit: noch kein Abbruch
+  Bauten: 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 96 ms
+  Leuchtfeuer (beacon): Kampen Iso WR 7s aus · Quermarkenfeuer dunkel (seit 1975) · Licht am Turm 6.698 lx
+  132 von 132 Strandkörben (Saison), Öffnung nach 090° · 14 Galloways, 12 grasen, Mitte 158 m vom Turm
+  Physik 1/120 s · 1 Aufgaben · 0,00 ms je Schritt · Faden 0 % belegt
+  Gelände: DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+  Gelände 109 Knoten, 297.453 Punkte · fein bis 8 m, im Kern 2 m · Grund hier 26,6 m über NHN · Düne
+  Frei · Auge 28,3 m über NHN, 1,7 m über Grund · Blick 258° · Kern · 3 m bis Kliffkante
+  UTM 32 N  E 456748  N 6089500 · 54°57′02″ N · 8°19′29″ E · Kimm 20,1 km
+  Renderer.jar: 40 Packages in Renderer_v1.0_2026-10-28.jar, alle 23 gebrauchten da, dazu surf, dune, beacon
+  Neu für Sylt: surf ✓ · dune ✓ · beacon ✓
+  Mittel · 1498×842 · umgekehrte Tiefe
+  AMD Radeon(TM) Graphics · OpenGL 4.6
+Bild: docs\status\U0b_Kliffkante_alt.png
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx6g -Dhud=aus -Dansicht=AmKliff -Dlage=Sturm -Dpegel=2.6 -cp "build\classes;_transfer\Renderer_v1.0_2026-10-28.jar;lib\FStyle.jar;lib\gluegen-rt-natives-windows-amd64.jar;lib\gluegen-rt.jar;lib\jogl-all-natives-windows-amd64.jar;lib\jogl-all.jar;lib\ojdbc11.jar;lib\sdoapi.jar;lib\sdogr.jar;lib\sdoutl.jar" com.dan.sylt.tools.Tempo 120 1920 1080 docs\status\U0b_Sturmflut_Mittel_alt.png MITTEL 13 2013-12-05
+Sylt: ATI Technologies Inc. · AMD Radeon(TM) Graphics · 4.6.0 Core Profile Context 26.11.2.261112
+Sylt: Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+Sylt: Gelände DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+Sylt: Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren
+Sylt: Wolken Rauschen 128³ + 32³, Karte 512², Schatten 256² über 24 km
+Sylt: Meer 
+Sylt: Bauten 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 91 ms · 495.558 Dreiecke, 30 MB
+Sylt: Unwetter · Regen bereit · Nebel bereit · Blitze bereit
+Sylt: Kliff Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m · Wandkarte 2048² zu 2 m · Wand 0,2 %, Geröll 0,5 %, Absatz 0,3 % · 0 Fälle · Schichtkarte 1773 × 4029 zu 1,0 m · Oberkante bis 50,8 m · untere Grenze -3,0 bis 7,0 m · Decke im Mittel 1,9 m · Hohlkehle bis 0,0 m · Grasnarbe 17 Stücke, 0,2 km · 0 Findlinge in Sicht · 1112 ms
+Sylt: Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19 · Arten im Kern zu 1 m
+AMD Radeon(TM) Graphics · OpenGL 4.6
+Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+1920×1080 Mittel, 5.12.2013 13:00 MEZ: bestes Bild 19,78 ms, Mittel 23,04 ms (43 Bilder/s)
+Durchgänge (ms): Himmel 3,53 · Gelände 4,01 · Boden 0,00 · Meer 1,34 · Wolken 4,86 · Nachbearbeitung 0,14 · HUD 0,24
+  47 Bilder/s   Grafikkarte 14,11 ms   Prozessor 2,20 ms   Budget 16,5 ms
+  Himmel 3,53 · Gelände 4,01 · Boden 0,00 · Meer 1,34 · Wolken 4,86 · Nachbearbeitung 0,14 · HUD 0,24
+  Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+  5.12.2013 13:00 MEZ · Sonne 12,1° / 190° · Belichtung 6,06 (Auge, im Bild gemessen)
+  Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren · Sonne 12,2° · Mond 9 % · Sicht 8 km · Grafikkarte = Prozessor: Himmel ± 0,1 %, Durchlässigkeit ± 0,15 %, Mehrfachstreuung ± 0,0 %
+  Wolken Stratocumulus 8/8 · Basis 700 m · Gipfel bis 1500 m · Zug 35 m/s aus 275° · Niederschlag 55 % · Sonne am Auge 0 % · Grafikkarte = Prozessor: Wolkenschatten Median ± 0,000, 0 von 64 Randpunkten über 0,05 (mittleres Licht 0,02)
+  Wetter (Lage Sturm): 8/8 Stratocumulus, hoher Schleier 0 %, Sicht 8 km, Wind 22 m/s aus 255° (Bft 9, Böe 20 m/s), Regen 5,0 mm/h, 10 °C
+  See (ocean) FFT 3 × 256², Ringgitter 51.201 Ecken · Wind 22,0 m/s aus 255° · Dünung 3,4 m, 10 s aus 265° · Pegel +2,60 m · Grafikkarte = Prozessor: größte Abweichung 1,8 mm (Höhen bis 2,96 m)
+  Boden (ground, Biom Sylt · Düne und Heide): Bodendecke: aus
+  Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19
+  Kliff (cliff, Lockergestein): Kante 3,1 km, Wand bis 35 m · Grasnarbe 0,2 km · 59 Findlinge in Sicht · Grafikkarte = Prozessor: Farbe ± 0,78 %, Relief ± 3,5 mm
+  Brandung: See H_s 3,4 m, T_p 10 s aus 265° · Pegel +2,60 m NHN (von Hand) · bricht hier (76 % der Wellen): H_s 1,27 m in 1,2 m Wasser, Schwallbrecher, Set-up +0,17 m
+  Tide: Westerland [G] Flut, Hochwasser 14:18 +1,02 m · Niedrigwasser 20:43 -0,99 m · Windstau +0,10 m
+  Brandung: Textur 835² (Version 1) · nah: Netz 120 Reihen auf 640 m, Wasserlinie 490 m vom Rand zur See · 4 Wellen · R_2% -0,04 m (Stockdon 0,99 m) · Rechnen 3,6 ms, Netz 2,9 ms
+  Flugsand: Wind hier 21 m/s aus 252° (Feld aus wind, 1,3 s) · u* 0,67 m/s, Schwelle 99,00 m/s · nass, liegt · 0 Körner (0,2 ms)
+  Sturmflut: aus · Kliff: Kehle bis 0,0 m · 0 Abbrüche · Kegel 0 m³, Abtrag 0 m³ · Bilanz 0 = 0 steht + 0 Blöcke + 0 zerfallen + 0 ausgespült
+  Regen (rain): 5,0 mm/h unter den Vorhängen, hier 4,2 mm/h · Sicht im Regen 6,4 km · 16.000 Streifen (32 % leben hier), Vorhang 24 Schritte, Ringkarte 256² · Grafikkarte = Prozessor: Regentropfen ± 0,0 mm (Median), größte 0,1 mm, 1221 Proben, 0 am Rand
+  Seenebel (fog): keiner
+  Gewitter (lightning): keins
+  14 Möwen: 14 fliegen, 0 stehen im Aufwind, 0 sitzen, 0 schwimmen, 0 weg · 0 Rufe · Am Spülsaum: alle fort (kein Strand oder Sturm)
+  Spuren im nassen Sand: 0 (0 gelöscht vom Schwall) · ein Seehund vor dem Strand: Seehunde 1: 0 liegen, 1 im Wasser (0 tauchen) · Bank 0 % trocken · Tiere: Möwen 12 Netze (7 Arten), 9526 Dreiecke, je Vogel eine Instanz · Spülsaum 32 Netze, 17.600 Dreiecke · 0 Vögel gezeichnet · Seehund 1 Netz, 1568 Dreiecke · 1 Tiere, 0 Schatten · Grafikkarte = Prozessor: Flügelspitze ± 0,00 mm (Median), größte 0,00 mm, 14 Möwen
+  Licht: Meeresleuchten keine Blüte (Juni bis September, Wasser über 14 °C) · grünes Leuchten nur die Brechung (heute keine Spiegelung)
+  Klang aus · am Ohr 0 dB · Ohr +0 dB · Wellen: 0 Schwallbrecher, 0 Sturzbrecher, 0 Schwälle · Rufe: 0 Möwen, 0 Sanderlinge, 0 Austernfischer, 0 Seehund, 0 Kuh
+  Regie: kein Regiebuch
+  Serie: ruhig · 0 Serien aus 4 Wellen, größte 0
+  Vorspülung: keine · Spur der Eiszeit: noch kein Abbruch
+  Bauten: 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 91 ms
+  Leuchtfeuer (beacon): Kampen Iso WR 7s aus · Quermarkenfeuer dunkel (seit 1975) · Licht am Turm 4.890 lx
+  0 von 132 Strandkörben (Sturmwarnung, weggeräumt), Öffnung nach 075° · 14 Galloways, 12 grasen, Mitte 158 m vom Turm
+  Physik 1/120 s · 1 Aufgaben · 0,00 ms je Schritt · Faden 0 % belegt
+  Gelände: DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+  Gelände 111 Knoten, 315.311 Punkte · fein bis 8 m, im Kern 2 m · Grund hier 1,2 m über NHN · See
+  Frei · Auge 4,3 m über NHN, 1,7 m über Grund · Blick 018° · Kern · 222 m bis Strand am Kliff
+  UTM 32 N  E 456548  N 6089300 · 54°56′56″ N · 8°19′18″ E · Kimm 5,0 km
+  Renderer.jar: 40 Packages in Renderer_v1.0_2026-10-28.jar, alle 23 gebrauchten da, dazu surf, dune, beacon
+  Neu für Sylt: surf ✓ · dune ✓ · beacon ✓
+  Mittel · 1498×842 · umgekehrte Tiefe
+  AMD Radeon(TM) Graphics · OpenGL 4.6
+Bild: docs\status\U0b_Sturmflut_Mittel_alt.png
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx6g -Dhud=aus -Dansicht=AmKliff -Dlage=Sturm -Dpegel=2.6 -cp "build\classes;lib\Renderer.jar;lib\FStyle.jar;lib\gluegen-rt-natives-windows-amd64.jar;lib\gluegen-rt.jar;lib\jogl-all-natives-windows-amd64.jar;lib\jogl-all.jar;lib\ojdbc11.jar;lib\sdoapi.jar;lib\sdogr.jar;lib\sdoutl.jar" com.dan.sylt.tools.Tempo 2 1920 1080 docs\status\U0b_Sturmflut_Hoch_neu.png HOCH 13 2013-12-05
+Sylt: ATI Technologies Inc. · AMD Radeon(TM) Graphics · 4.6.0 Core Profile Context 26.11.2.261112
+Sylt: Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+Sylt: Gelände DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+Sylt: Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren
+Sylt: Wolken Rauschen 128³ + 32³, Karte 512², Schatten 256² über 24 km
+Sylt: Meer 
+Sylt: Bauten 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 90 ms · 495.558 Dreiecke, 30 MB
+Sylt: Unwetter · Regen bereit · Nebel bereit · Blitze bereit
+Sylt: Kliff Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m · Wandkarte 2048² zu 2 m · Wand 0,2 %, Geröll 0,5 %, Absatz 0,3 % · 0 Fälle · Schichtkarte 1773 × 4029 zu 1,0 m · Oberkante bis 50,8 m · untere Grenze -3,0 bis 7,0 m · Decke im Mittel 1,9 m · Hohlkehle bis 0,0 m · Grasnarbe 17 Stücke, 0,2 km · 0 Findlinge in Sicht · 1118 ms
+Sylt: Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19 · Arten im Kern zu 1 m
+AMD Radeon(TM) Graphics · OpenGL 4.6
+Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+1920×1080 Hoch, 5.12.2013 13:00 MEZ: bestes Bild 42,66 ms, Mittel 44,05 ms (23 Bilder/s)
+Durchgänge (ms): Himmel 0,55 · Gelände 1,50 · Boden 0,00 · Meer 0,46 · Wolken 1,78 · Nachbearbeitung 0,04 · HUD 0,07
+  25 Bilder/s   Grafikkarte 4,40 ms   Prozessor 28,99 ms   Budget 33,0 ms
+  Himmel 0,55 · Gelände 1,50 · Boden 0,00 · Meer 0,46 · Wolken 1,78 · Nachbearbeitung 0,04 · HUD 0,07
+  Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+  5.12.2013 13:00 MEZ · Sonne 12,1° / 190° · Belichtung 6,12 (Auge, im Bild gemessen)
+  Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren · Sonne 12,2° · Mond 9 % · Sicht 8 km · Grafikkarte = Prozessor: Himmel ± 0,1 %, Durchlässigkeit ± 0,15 %, Mehrfachstreuung ± 0,0 %
+  Wolken Stratocumulus 8/8 · Basis 700 m · Gipfel bis 1500 m · Zug 35 m/s aus 275° · Niederschlag 55 % · Sonne am Auge 0 % · Grafikkarte = Prozessor: Wolkenschatten Median ± 0,000, 0 von 64 Randpunkten über 0,05 (mittleres Licht 0,02)
+  Wetter (Lage Sturm): 8/8 Stratocumulus, hoher Schleier 0 %, Sicht 8 km, Wind 22 m/s aus 255° (Bft 9, Böe 26 m/s), Regen 5,0 mm/h, 10 °C
+  See (ocean) FFT 4 × 256², Ringgitter 51.201 Ecken · Wind 22,0 m/s aus 255° · Dünung 3,4 m, 10 s aus 265° · Pegel +2,60 m · Grafikkarte = Prozessor: größte Abweichung 1,8 mm (Höhen bis 2,96 m)
+  Boden (ground, Biom Sylt · Düne und Heide): Bodendecke: aus
+  Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19
+  Kliff (cliff, Lockergestein): Kante 3,1 km, Wand bis 35 m · Grasnarbe 0,2 km · 74 Findlinge in Sicht · Grafikkarte = Prozessor: Farbe ± 0,78 %, Relief ± 3,5 mm
+  Brandung: See H_s 3,4 m, T_p 10 s aus 265° · Pegel +2,60 m NHN (von Hand) · bricht hier (76 % der Wellen): H_s 1,27 m in 1,2 m Wasser, Schwallbrecher, Set-up +0,17 m
+  Tide: Westerland [G] Flut, Hochwasser 14:18 +1,02 m · Niedrigwasser 20:43 -0,99 m · Windstau +0,10 m
+  Brandung: Textur 835² (Version 1) · nah: Netz 168 Reihen auf 640 m, Wasserlinie 490 m vom Rand zur See · 3 Wellen · R_2% -0,04 m (Stockdon 0,99 m) · Rechnen 6,5 ms, Netz 2,7 ms
+  Flugsand: Wind hier 21 m/s aus 252° (Feld aus wind, 1,7 s) · u* 0,67 m/s, Schwelle 99,00 m/s · nass, liegt · 0 Körner (0,4 ms)
+  Sturmflut: aus · Kliff: Kehle bis 0,0 m · 0 Abbrüche · Kegel 0 m³, Abtrag 0 m³ · Bilanz 0 = 0 steht + 0 Blöcke + 0 zerfallen + 0 ausgespült
+  Regen (rain): 5,0 mm/h unter den Vorhängen, hier 4,0 mm/h · Sicht im Regen 6,6 km · 32.000 Streifen (31 % leben hier), Vorhang 32 Schritte, Ringkarte 256²
+  Seenebel (fog): keiner
+  Gewitter (lightning): keins
+  20 Möwen: 20 fliegen, 0 stehen im Aufwind, 0 sitzen, 0 schwimmen, 0 weg · 0 Rufe · Am Spülsaum: alle fort (kein Strand oder Sturm)
+  Spuren im nassen Sand: 0 (0 gelöscht vom Schwall) · ein Seehund vor dem Strand: Seehunde 1: 0 liegen, 1 im Wasser (0 tauchen) · Bank 0 % trocken · Tiere: Möwen 12 Netze (7 Arten), 9526 Dreiecke, je Vogel eine Instanz · Spülsaum 32 Netze, 17.600 Dreiecke · 0 Vögel gezeichnet · Seehund 1 Netz, 1568 Dreiecke · 1 Tiere, 0 Schatten · Grafikkarte = Prozessor: Flügelspitze ± 0,00 mm (Median), größte 0,00 mm, 20 Möwen
+  Licht: Meeresleuchten keine Blüte (Juni bis September, Wasser über 14 °C) · grünes Leuchten nur die Brechung (heute keine Spiegelung)
+  Klang aus · am Ohr 0 dB · Ohr +0 dB · Wellen: 0 Schwallbrecher, 0 Sturzbrecher, 0 Schwälle · Rufe: 0 Möwen, 0 Sanderlinge, 0 Austernfischer, 0 Seehund, 0 Kuh
+  Regie: kein Regiebuch
+  Serie: ruhig · 0 Serien aus 3 Wellen, größte 0
+  Vorspülung: keine · Spur der Eiszeit: noch kein Abbruch
+  Bauten: 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 90 ms
+  Leuchtfeuer (beacon): Kampen Iso WR 7s aus · Quermarkenfeuer dunkel (seit 1975) · Licht am Turm 4.890 lx
+  0 von 132 Strandkörben (Sturmwarnung, weggeräumt), Öffnung nach 075° · 14 Galloways, 13 grasen, Mitte 158 m vom Turm
+  Physik 1/120 s · 1 Aufgaben · 0,00 ms je Schritt · Faden 0 % belegt
+  Gelände: DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+  Gelände 141 Knoten, 398.157 Punkte · fein bis 4 m, im Kern 1 m · Grund hier 1,2 m über NHN · See
+  Frei · Auge 4,3 m über NHN, 1,7 m über Grund · Blick 018° · Kern · 222 m bis Strand am Kliff
+  UTM 32 N  E 456548  N 6089300 · 54°56′56″ N · 8°19′18″ E · Kimm 5,0 km
+  Renderer.jar: 82 Packages in Renderer.jar, alle 23 gebrauchten da, dazu surf, dune, beacon
+  Neu für Sylt: surf ✓ · dune ✓ · beacon ✓
+  Hoch · 1920×1080 · umgekehrte Tiefe
+  AMD Radeon(TM) Graphics · OpenGL 4.6
+Bild: docs\status\U0b_Sturmflut_Hoch_neu.png
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx6g -Dhud=aus -Dansicht=AmKliff -Dlage=Sommerabend -cp "build\classes;lib\Renderer.jar;lib\FStyle.jar;lib\gluegen-rt-natives-windows-amd64.jar;lib\gluegen-rt.jar;lib\jogl-all-natives-windows-amd64.jar;lib\jogl-all.jar;lib\ojdbc11.jar;lib\sdoapi.jar;lib\sdogr.jar;lib\sdoutl.jar" com.dan.sylt.tools.Tempo 120 1920 1080 docs\status\U0b_AmKliff_neu.png MITTEL 20.5 2026-07-20
+Sylt: ATI Technologies Inc. · AMD Radeon(TM) Graphics · 4.6.0 Core Profile Context 26.11.2.261112
+Sylt: Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+Sylt: Gelände DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+Sylt: Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren
+Sylt: Wolken Rauschen 128³ + 32³, Karte 512², Schatten 256² über 24 km
+Sylt: Meer 
+Sylt: Bauten 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 90 ms · 495.558 Dreiecke, 30 MB
+Sylt: Unwetter · Regen bereit · Nebel bereit · Blitze bereit
+Sylt: Kliff Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m · Wandkarte 2048² zu 2 m · Wand 0,2 %, Geröll 0,5 %, Absatz 0,3 % · 0 Fälle · Schichtkarte 1773 × 4029 zu 1,0 m · Oberkante bis 50,8 m · untere Grenze -3,0 bis 7,0 m · Decke im Mittel 1,9 m · Hohlkehle bis 0,0 m · Grasnarbe 17 Stücke, 0,2 km · 0 Findlinge in Sicht · 1192 ms
+Sylt: Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19 · Arten im Kern zu 1 m
+AMD Radeon(TM) Graphics · OpenGL 4.6
+Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+1920×1080 Mittel, 20.7.2026 20:30 MESZ: bestes Bild 12,91 ms, Mittel 14,56 ms (69 Bilder/s)
+Durchgänge (ms): Himmel 2,87 · Gelände 3,43 · Boden 0,00 · Meer 1,11 · Wolken 0,87 · Nachbearbeitung 0,15 · HUD 0,15
+  64 Bilder/s   Grafikkarte 8,59 ms   Prozessor 1,77 ms   Budget 16,5 ms
+  Himmel 2,87 · Gelände 3,43 · Boden 0,00 · Meer 1,11 · Wolken 0,87 · Nachbearbeitung 0,15 · HUD 0,15
+  Compute 4.3: in Ordnung (64×64, 0,029 ms, bis 1024 Fäden, 64 KiB geteilt)
+  20.7.2026 20:30 MESZ · Sonne 8,9° / 293° · Belichtung 3,70 (Auge, im Bild gemessen)
+  Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren · Sonne 9,0° · Mond 43 % · Sicht 40 km · Grafikkarte = Prozessor: Himmel ± 0,0 %, Durchlässigkeit ± 0,12 %, Mehrfachstreuung ± 0,0 %
+  Wolken Cumulus 3/8 · Basis 900 m · Gipfel bis 2500 m · Zug 10 m/s aus 290° · hoher Schleier 35 % · Sonne am Auge 0 % · Grafikkarte = Prozessor: Wolkenschatten Median ± 0,000, 0 von 64 Randpunkten über 0,05 (mittleres Licht 0,05)
+  Wetter (Lage Sommerabend): 3/8 Cumulus, hoher Schleier 35 %, Sicht 40 km, Wind 6 m/s aus 270° (Bft 4, Böe 6 m/s), 18 °C
+  See (ocean) FFT 3 × 256², Ringgitter 51.201 Ecken · Wind 6,0 m/s aus 270° · Dünung 1,0 m, 8 s aus 285° · Pegel +0,68 m · Grafikkarte = Prozessor: größte Abweichung 0,3 mm (Höhen bis 0,54 m)
+  Boden (ground, Biom Sylt · Düne und Heide): Bodendecke: aus
+  Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19
+  Kliff (cliff, Lockergestein): Kante 3,1 km, Wand bis 35 m · Grasnarbe 0,2 km · 59 Findlinge in Sicht · Grafikkarte = Prozessor: Farbe ± 0,78 %, Relief ± 3,5 mm
+  Brandung: See H_s 1,0 m, T_p 8 s aus 285° · Pegel +0,68 m NHN (Tide) · an Land
+  Tide: Westerland [G] Ebbe, Hochwasser 6:09 +0,80 m · Niedrigwasser 0:34 -0,97 m · Windstau +0,10 m
+  Brandung: Textur 835² (Version 1) · nah: Netz 120 Reihen auf 640 m, Wasserlinie 60 m vom Rand zur See · 1 Wellen · R_2% 0,11 m (Stockdon 0,50 m) · Rechnen 1,4 ms, Netz 0,9 ms
+  Flugsand: Wind hier 6 m/s aus 267° (Feld aus wind, 1,3 s) · u* 0,17 m/s, Schwelle 99,00 m/s · liegt (unter der Schwelle) · 0 Körner (0,2 ms)
+  Sturmflut: aus · Kliff: Kehle bis 0,0 m · 0 Abbrüche · Kegel 0 m³, Abtrag 0 m³ · Bilanz 0 = 0 steht + 0 Blöcke + 0 zerfallen + 0 ausgespült
+  Regen (rain): trocken
+  Seenebel (fog): keiner
+  Gewitter (lightning): keins
+  14 Möwen: 12 fliegen, 2 stehen im Aufwind, 0 sitzen, 0 schwimmen, 0 weg · 0 Rufe · Am Spülsaum 25 Vögel: 14 Sanderlinge, 5 Austernfischer, 6 Silbermöwen · 2 Hüpfer vor dem Schwall, 1 Fluchten, 740 Tritte
+  Spuren im nassen Sand: 0 (0 gelöscht vom Schwall) · ein Seehund vor dem Strand: Seehunde 1: 0 liegen, 1 im Wasser (0 tauchen) · Bank 0 % trocken · Tiere: Möwen 12 Netze (7 Arten), 9526 Dreiecke, je Vogel eine Instanz · Spülsaum 32 Netze, 17.600 Dreiecke · 25 Vögel gezeichnet · Seehund 1 Netz, 1568 Dreiecke · 1 Tiere, 0 Schatten · Grafikkarte = Prozessor: Flügelspitze ± 0,00 mm (Median), größte 0,00 mm, 14 Möwen
+  Licht: Meeresleuchten Blüte 0,56, im stürzenden Kamm 0,0e+00 cd/m² · grünes Leuchten nur die Brechung (heute keine Spiegelung)
+  Klang aus · am Ohr 0 dB · Ohr +0 dB · Wellen: 0 Schwallbrecher, 0 Sturzbrecher, 3 Schwälle · Rufe: 1 Möwen, 1 Sanderlinge, 1 Austernfischer, 0 Seehund, 0 Kuh
+  Regie: kein Regiebuch
+  Serie: ruhig · 0 Serien aus 2 Wellen, größte 0
+  Vorspülung: keine · Spur der Eiszeit: noch kein Abbruch
+  Bauten: 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 90 ms
+  Leuchtfeuer (beacon): Kampen Iso WR 7s aus · Quermarkenfeuer dunkel (seit 1975) · Licht am Turm 6.684 lx
+  132 von 132 Strandkörben (Saison), Öffnung nach 090° · 14 Galloways, 12 grasen, Mitte 158 m vom Turm
+  Physik 1/120 s · 1 Aufgaben · 0,00 ms je Schritt · Faden 0 % belegt
+  Gelände: DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+  Gelände 111 Knoten, 315.311 Punkte · fein bis 8 m, im Kern 2 m · Grund hier 1,2 m über NHN · See
+  Frei · Auge 2,9 m über NHN, 1,7 m über Grund · Blick 018° · Kern · 222 m bis Strand am Kliff
+  UTM 32 N  E 456548  N 6089300 · 54°56′56″ N · 8°19′18″ E · Kimm 5,8 km
+  Renderer.jar: 82 Packages in Renderer.jar, alle 23 gebrauchten da, dazu surf, dune, beacon
+  Neu für Sylt: surf ✓ · dune ✓ · beacon ✓
+  Mittel · 1498×842 · umgekehrte Tiefe
+  AMD Radeon(TM) Graphics · OpenGL 4.6
+Bild: docs\status\U0b_AmKliff_neu.png
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx6g -Dhud=aus -Dansicht=Kliffkante -Dlage=Sommerabend -cp "build\classes;lib\Renderer.jar;lib\FStyle.jar;lib\gluegen-rt-natives-windows-amd64.jar;lib\gluegen-rt.jar;lib\jogl-all-natives-windows-amd64.jar;lib\jogl-all.jar;lib\ojdbc11.jar;lib\sdoapi.jar;lib\sdogr.jar;lib\sdoutl.jar" com.dan.sylt.tools.Tempo 120 1920 1080 docs\status\U0b_Kliffkante_neu.png MITTEL 20.5 2026-07-20
+Sylt: ATI Technologies Inc. · AMD Radeon(TM) Graphics · 4.6.0 Core Profile Context 26.11.2.261112
+Sylt: Compute 4.3: in Ordnung (64×64, 0,047 ms, bis 1024 Fäden, 64 KiB geteilt)
+Sylt: Gelände DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+Sylt: Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren
+Sylt: Wolken Rauschen 128³ + 32³, Karte 512², Schatten 256² über 24 km
+Sylt: Meer 
+Sylt: Bauten 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 95 ms · 495.558 Dreiecke, 30 MB
+Sylt: Unwetter · Regen bereit · Nebel bereit · Blitze bereit
+Sylt: Kliff Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m · Wandkarte 2048² zu 2 m · Wand 0,2 %, Geröll 0,5 %, Absatz 0,3 % · 0 Fälle · Schichtkarte 1773 × 4029 zu 1,0 m · Oberkante bis 50,8 m · untere Grenze -3,0 bis 7,0 m · Decke im Mittel 1,9 m · Hohlkehle bis 0,0 m · Grasnarbe 17 Stücke, 0,2 km · 0 Findlinge in Sicht · 1112 ms
+Sylt: Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19 · Arten im Kern zu 1 m
+AMD Radeon(TM) Graphics · OpenGL 4.6
+Compute 4.3: in Ordnung (64×64, 0,047 ms, bis 1024 Fäden, 64 KiB geteilt)
+1920×1080 Mittel, 20.7.2026 20:30 MESZ: bestes Bild 16,74 ms, Mittel 21,82 ms (46 Bilder/s)
+Durchgänge (ms): Himmel 2,44 · Gelände 4,98 · Boden 0,06 · Meer 1,76 · Wolken 0,64 · Nachbearbeitung 0,14 · HUD 0,12
+  52 Bilder/s   Grafikkarte 10,14 ms   Prozessor 2,40 ms   Budget 16,5 ms
+  Himmel 2,44 · Gelände 4,98 · Boden 0,06 · Meer 1,76 · Wolken 0,64 · Nachbearbeitung 0,14 · HUD 0,12
+  Compute 4.3: in Ordnung (64×64, 0,047 ms, bis 1024 Fäden, 64 KiB geteilt)
+  20.7.2026 20:30 MESZ · Sonne 8,9° / 293° · Belichtung 4,25 (Auge, im Bild gemessen)
+  Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren · Sonne 9,0° · Mond 43 % · Sicht 40 km · Grafikkarte = Prozessor: Himmel ± 0,0 %, Durchlässigkeit ± 0,12 %, Mehrfachstreuung ± 0,0 %
+  Wolken Cumulus 3/8 · Basis 900 m · Gipfel bis 2500 m · Zug 10 m/s aus 290° · hoher Schleier 35 % · Sonne am Auge 0 % · Grafikkarte = Prozessor: Wolkenschatten Median ± 0,000, 0 von 64 Randpunkten über 0,05 (mittleres Licht 0,06)
+  Wetter (Lage Sommerabend): 3/8 Cumulus, hoher Schleier 35 %, Sicht 40 km, Wind 6 m/s aus 270° (Bft 4, Böe 6 m/s), 18 °C
+  See (ocean) FFT 3 × 256², Ringgitter 51.201 Ecken · Wind 6,0 m/s aus 270° · Dünung 1,0 m, 8 s aus 285° · Pegel +0,68 m · Grafikkarte = Prozessor: größte Abweichung 0,3 mm (Höhen bis 0,54 m)
+  Boden (ground, Biom Sylt · Düne und Heide): Bodendecke: 28.568 Dreiecke, 0,9 ms auf dem Prozessor
+  Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19
+  Kliff (cliff, Lockergestein): Kante 3,1 km, Wand bis 35 m · Grasnarbe 0,2 km · 55 Findlinge in Sicht · Grafikkarte = Prozessor: Farbe ± 0,78 %, Relief ± 3,5 mm
+  Brandung: See H_s 1,0 m, T_p 8 s aus 285° · Pegel +0,68 m NHN (Tide) · an Land
+  Tide: Westerland [G] Ebbe, Hochwasser 6:09 +0,80 m · Niedrigwasser 0:34 -0,97 m · Windstau +0,10 m
+  Brandung: Textur 835² (Version 1) · nah: Netz 120 Reihen auf 640 m, Wasserlinie 60 m vom Rand zur See · 3 Wellen · R_2% noch keine Spitze (Stockdon 0,50 m) · Rechnen 1,2 ms, Netz 1,6 ms
+  Flugsand: Wind hier 7 m/s aus 271° (Feld aus wind, 1,5 s) · u* 0,37 m/s, Schwelle 0,39 m/s · liegt (unter der Schwelle) · 4421 Körner (2,2 ms)
+  Sturmflut: aus · Kliff: Kehle bis 0,0 m · 0 Abbrüche · Kegel 0 m³, Abtrag 0 m³ · Bilanz 0 = 0 steht + 0 Blöcke + 0 zerfallen + 0 ausgespült
+  Regen (rain): trocken
+  Seenebel (fog): keiner
+  Gewitter (lightning): keins
+  14 Möwen: 12 fliegen, 2 stehen im Aufwind, 0 sitzen, 0 schwimmen, 0 weg · 0 Rufe · Am Spülsaum 25 Vögel: 14 Sanderlinge, 5 Austernfischer, 6 Silbermöwen · 2 Hüpfer vor dem Schwall, 0 Fluchten, 446 Tritte
+  Spuren im nassen Sand: 0 (0 gelöscht vom Schwall) · ein Seehund vor dem Strand: Seehunde 1: 0 liegen, 1 im Wasser (0 tauchen) · Bank 0 % trocken · Tiere: Möwen 12 Netze (7 Arten), 9526 Dreiecke, je Vogel eine Instanz · Spülsaum 32 Netze, 17.600 Dreiecke · 25 Vögel gezeichnet · Seehund 1 Netz, 1568 Dreiecke · 1 Tiere, 0 Schatten · Grafikkarte = Prozessor: Flügelspitze ± 0,00 mm (Median), größte 0,00 mm, 14 Möwen
+  Licht: Meeresleuchten Blüte 0,56, im stürzenden Kamm 0,0e+00 cd/m² · grünes Leuchten nur die Brechung (heute keine Spiegelung)
+  Klang aus · am Ohr 0 dB · Ohr +0 dB · Wellen: 0 Schwallbrecher, 3 Sturzbrecher, 6 Schwälle · Rufe: 1 Möwen, 0 Sanderlinge, 1 Austernfischer, 0 Seehund, 0 Kuh
+  Regie: kein Regiebuch
+  Serie: ruhig · 0 Serien aus 3 Wellen, größte 0
+  Vorspülung: keine · Spur der Eiszeit: noch kein Abbruch
+  Bauten: 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 95 ms
+  Leuchtfeuer (beacon): Kampen Iso WR 7s aus · Quermarkenfeuer dunkel (seit 1975) · Licht am Turm 6.698 lx
+  132 von 132 Strandkörben (Saison), Öffnung nach 090° · 14 Galloways, 12 grasen, Mitte 158 m vom Turm
+  Physik 1/120 s · 1 Aufgaben · 0,00 ms je Schritt · Faden 0 % belegt
+  Gelände: DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+  Gelände 109 Knoten, 297.453 Punkte · fein bis 8 m, im Kern 2 m · Grund hier 26,6 m über NHN · Düne
+  Frei · Auge 28,3 m über NHN, 1,7 m über Grund · Blick 258° · Kern · 3 m bis Kliffkante
+  UTM 32 N  E 456748  N 6089500 · 54°57′02″ N · 8°19′29″ E · Kimm 20,1 km
+  Renderer.jar: 82 Packages in Renderer.jar, alle 23 gebrauchten da, dazu surf, dune, beacon
+  Neu für Sylt: surf ✓ · dune ✓ · beacon ✓
+  Mittel · 1498×842 · umgekehrte Tiefe
+  AMD Radeon(TM) Graphics · OpenGL 4.6
+Bild: docs\status\U0b_Kliffkante_neu.png
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx6g -Dhud=aus -Dansicht=AmKliff -Dlage=Sturm -Dpegel=2.6 -cp "build\classes;lib\Renderer.jar;lib\FStyle.jar;lib\gluegen-rt-natives-windows-amd64.jar;lib\gluegen-rt.jar;lib\jogl-all-natives-windows-amd64.jar;lib\jogl-all.jar;lib\ojdbc11.jar;lib\sdoapi.jar;lib\sdogr.jar;lib\sdoutl.jar" com.dan.sylt.tools.Tempo 120 1920 1080 docs\status\U0b_Sturmflut_Mittel_neu.png MITTEL 13 2013-12-05
+Sylt: ATI Technologies Inc. · AMD Radeon(TM) Graphics · 4.6.0 Core Profile Context 26.11.2.261112
+Sylt: Compute 4.3: in Ordnung (64×64, 0,038 ms, bis 1024 Fäden, 64 KiB geteilt)
+Sylt: Gelände DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+Sylt: Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren
+Sylt: Wolken Rauschen 128³ + 32³, Karte 512², Schatten 256² über 24 km
+Sylt: Meer 
+Sylt: Bauten 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 91 ms · 495.558 Dreiecke, 30 MB
+Sylt: Unwetter · Regen bereit · Nebel bereit · Blitze bereit
+Sylt: Kliff Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m · Wandkarte 2048² zu 2 m · Wand 0,2 %, Geröll 0,5 %, Absatz 0,3 % · 0 Fälle · Schichtkarte 1773 × 4029 zu 1,0 m · Oberkante bis 50,8 m · untere Grenze -3,0 bis 7,0 m · Decke im Mittel 1,9 m · Hohlkehle bis 0,0 m · Grasnarbe 17 Stücke, 0,2 km · 0 Findlinge in Sicht · 1203 ms
+Sylt: Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19 · Arten im Kern zu 1 m
+AMD Radeon(TM) Graphics · OpenGL 4.6
+Compute 4.3: in Ordnung (64×64, 0,038 ms, bis 1024 Fäden, 64 KiB geteilt)
+1920×1080 Mittel, 5.12.2013 13:00 MEZ: bestes Bild 18,88 ms, Mittel 22,87 ms (44 Bilder/s)
+Durchgänge (ms): Himmel 3,22 · Gelände 4,09 · Boden 0,00 · Meer 1,33 · Wolken 4,98 · Nachbearbeitung 0,15 · HUD 0,19
+  46 Bilder/s   Grafikkarte 13,95 ms   Prozessor 2,22 ms   Budget 16,5 ms
+  Himmel 3,22 · Gelände 4,09 · Boden 0,00 · Meer 1,33 · Wolken 4,98 · Nachbearbeitung 0,15 · HUD 0,19
+  Compute 4.3: in Ordnung (64×64, 0,038 ms, bis 1024 Fäden, 64 KiB geteilt)
+  5.12.2013 13:00 MEZ · Sonne 12,1° / 190° · Belichtung 6,06 (Auge, im Bild gemessen)
+  Himmel Tabellen 256×64, 32², 256×128 · 8920 Sterne · 5 Planeten · 27 Figuren · Sonne 12,2° · Mond 9 % · Sicht 8 km · Grafikkarte = Prozessor: Himmel ± 0,1 %, Durchlässigkeit ± 0,15 %, Mehrfachstreuung ± 0,0 %
+  Wolken Stratocumulus 8/8 · Basis 700 m · Gipfel bis 1500 m · Zug 35 m/s aus 275° · Niederschlag 55 % · Sonne am Auge 0 % · Grafikkarte = Prozessor: Wolkenschatten Median ± 0,000, 0 von 64 Randpunkten über 0,05 (mittleres Licht 0,02)
+  Wetter (Lage Sturm): 8/8 Stratocumulus, hoher Schleier 0 %, Sicht 8 km, Wind 22 m/s aus 255° (Bft 9, Böe 20 m/s), Regen 5,0 mm/h, 10 °C
+  See (ocean) FFT 3 × 256², Ringgitter 51.201 Ecken · Wind 22,0 m/s aus 255° · Dünung 3,4 m, 10 s aus 265° · Pegel +2,60 m · Grafikkarte = Prozessor: größte Abweichung 1,8 mm (Höhen bis 2,96 m)
+  Boden (ground, Biom Sylt · Düne und Heide): Bodendecke: aus
+  Farben am DOP20 geeicht (Sand 0,40): Strand 0,40 nasser Sand 0,14 Düne 0,28 Strandhafer 0,19 Heide 0,12 Gebüsch 0,09 Wiese 0,11 Dach 0,19
+  Kliff (cliff, Lockergestein): Kante 3,1 km, Wand bis 35 m · Grasnarbe 0,2 km · 59 Findlinge in Sicht · Grafikkarte = Prozessor: Farbe ± 0,78 %, Relief ± 3,5 mm
+  Brandung: See H_s 3,4 m, T_p 10 s aus 265° · Pegel +2,60 m NHN (von Hand) · bricht hier (76 % der Wellen): H_s 1,27 m in 1,2 m Wasser, Schwallbrecher, Set-up +0,17 m
+  Tide: Westerland [G] Flut, Hochwasser 14:18 +1,02 m · Niedrigwasser 20:43 -0,99 m · Windstau +0,10 m
+  Brandung: Textur 835² (Version 1) · nah: Netz 120 Reihen auf 640 m, Wasserlinie 490 m vom Rand zur See · 4 Wellen · R_2% -0,04 m (Stockdon 0,99 m) · Rechnen 3,7 ms, Netz 3,3 ms
+  Flugsand: Wind hier 21 m/s aus 252° (Feld aus wind, 1,4 s) · u* 0,67 m/s, Schwelle 99,00 m/s · nass, liegt · 0 Körner (0,2 ms)
+  Sturmflut: aus · Kliff: Kehle bis 0,0 m · 0 Abbrüche · Kegel 0 m³, Abtrag 0 m³ · Bilanz 0 = 0 steht + 0 Blöcke + 0 zerfallen + 0 ausgespült
+  Regen (rain): 5,0 mm/h unter den Vorhängen, hier 4,2 mm/h · Sicht im Regen 6,4 km · 16.000 Streifen (32 % leben hier), Vorhang 24 Schritte, Ringkarte 256² · Grafikkarte = Prozessor: Regentropfen ± 0,0 mm (Median), größte 0,1 mm, 1221 Proben, 0 am Rand
+  Seenebel (fog): keiner
+  Gewitter (lightning): keins
+  14 Möwen: 14 fliegen, 0 stehen im Aufwind, 0 sitzen, 0 schwimmen, 0 weg · 0 Rufe · Am Spülsaum: alle fort (kein Strand oder Sturm)
+  Spuren im nassen Sand: 0 (0 gelöscht vom Schwall) · ein Seehund vor dem Strand: Seehunde 1: 0 liegen, 1 im Wasser (0 tauchen) · Bank 0 % trocken · Tiere: Möwen 12 Netze (7 Arten), 9526 Dreiecke, je Vogel eine Instanz · Spülsaum 32 Netze, 17.600 Dreiecke · 0 Vögel gezeichnet · Seehund 1 Netz, 1568 Dreiecke · 1 Tiere, 0 Schatten · Grafikkarte = Prozessor: Flügelspitze ± 0,00 mm (Median), größte 0,00 mm, 14 Möwen
+  Licht: Meeresleuchten keine Blüte (Juni bis September, Wasser über 14 °C) · grünes Leuchten nur die Brechung (heute keine Spiegelung)
+  Klang aus · am Ohr 0 dB · Ohr +0 dB · Wellen: 0 Schwallbrecher, 0 Sturzbrecher, 0 Schwälle · Rufe: 0 Möwen, 0 Sanderlinge, 0 Austernfischer, 0 Seehund, 0 Kuh
+  Regie: kein Regiebuch
+  Serie: ruhig · 0 Serien aus 4 Wellen, größte 0
+  Vorspülung: keine · Spur der Eiszeit: noch kein Abbruch
+  Bauten: 15.160 Häuser (Reet 829, grau 9367, rot 4964) · 2 Türme (3.370 Dreiecke) · Treppe bei N 6.089.900: 137 Stufen, 69 m · Strandlokal bei N 6.090.600 auf 5,7 m NHN · Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke) · 495.558 Dreiecke · 91 ms
+  Leuchtfeuer (beacon): Kampen Iso WR 7s aus · Quermarkenfeuer dunkel (seit 1975) · Licht am Turm 4.890 lx
+  0 von 132 Strandkörben (Sturmwarnung, weggeräumt), Öffnung nach 075° · 14 Galloways, 12 grasen, Mitte 158 m vom Turm
+  Physik 1/120 s · 1 Aufgaben · 0,00 ms je Schritt · Faden 0 % belegt
+  Gelände: DGM1 2024 (138 Kacheln) + BAW 2015–2021 · Kern DGM1 1 m · See 57 %, Watt 26 %, Heide 9 %, Wiese 5 %, Düne 2 %
+  Gelände 111 Knoten, 315.311 Punkte · fein bis 8 m, im Kern 2 m · Grund hier 1,2 m über NHN · See
+  Frei · Auge 4,3 m über NHN, 1,7 m über Grund · Blick 018° · Kern · 222 m bis Strand am Kliff
+  UTM 32 N  E 456548  N 6089300 · 54°56′56″ N · 8°19′18″ E · Kimm 5,0 km
+  Renderer.jar: 82 Packages in Renderer.jar, alle 23 gebrauchten da, dazu surf, dune, beacon
+  Neu für Sylt: surf ✓ · dune ✓ · beacon ✓
+  Mittel · 1498×842 · umgekehrte Tiefe
+  AMD Radeon(TM) Graphics · OpenGL 4.6
+Bild: docs\status\U0b_Sturmflut_Mittel_neu.png

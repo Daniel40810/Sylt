@@ -1,0 +1,6 @@
+Status_U0b_1
+
+>call "ant" -q -f build.xml jar
+
+BUILD SUCCESSFUL
+Total time: 2 seconds

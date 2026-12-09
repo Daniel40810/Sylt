@@ -3,6 +3,11 @@
 /build/
 /dist/
 /nbproject/private/
+# Bibliotheken (seit Sylt 2, U0; wie in HalligHooge und Steuerhaus): nicht in Git, nur die Bibliotheksdefinition von NetBeans.
+# Woher sie kommen, steht in der README (Bauen und starten). Renderer.jar hat seit HalligHooge 84 MB.
+/lib/*
+!/lib/nblibraries.properties
+!/lib/CopyLibs/
 # Vorlagen (Fotos) und der BAW-Zuschnitt (ab Phase 2 in templates/rasters_BAW): groß, Lizenz beim Anbieter
 /templates/
 # Aufbereitete Daten (Phase 2, Werkbuch 2.4): nicht in Git, beschrieben mit Prüfsummen in daten/INHALT.txt

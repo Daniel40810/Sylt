@@ -875,7 +875,10 @@ public final class Pruefung {
             if (i > 60 * 8) { double[] l = s.levels(); for (int q = 0; q < lv.length; q++) lv[q] += Math.pow(10, l[q] / 10); n++; }
         }
         double ms = s.msPerSecond();
-        double fern = 10 * Math.log10(lv[12] / n), alles = 10 * Math.log10(lv[lv.length - 1] / n), ev = 10 * Math.log10(lv[14] / n);
+        // U0 (Sylt Werkbuch 2): die Teile nach Namen, nicht nach Nummer – seit HalligHooge hat Soundscape.PARTS 18 statt 16 Teile,
+        // „Ereignisse“ steht an Stelle 16 statt 14 (davor neu: Tuch und Takelage, Schritte)
+        java.util.List<String> teile = java.util.Arrays.asList(com.dan.soundscape.Soundscape.PARTS);
+        double fern = 10 * Math.log10(lv[teile.indexOf("Brandung fern")] / n), alles = 10 * Math.log10(lv[lv.length - 1] / n), ev = 10 * Math.log10(lv[teile.indexOf("Ereignisse")] / n);
         int wellen = k.schwallbrecher + k.sturzbrecher - w0, schw = k.schwaelle - sw0, voegel = k.moewen + k.sanderlinge + k.austernfischer - b0;
         check(k.stuecke > 100 && fern > 45 && fern < 80, f("Spülsaum, Sommerabend: Brandung fern %.0f dB aus %d Stücken (%.0f W/m vergehen gegenüber), am Ohr %.0f dB", fern, k.stuecke, k.wattsHier, alles));
         check(wellen >= 3 && schw >= 1 && ev > 40, f("einzelne Wellen am Ohr in 40 s: %d Brecher, %d Schwälle, Ereignisse %.0f dB", wellen, schw, ev));

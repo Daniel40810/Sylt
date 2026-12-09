@@ -1,0 +1,45 @@
+Lauf U0b (Sylt 2: Nachlauf zu U0), gestartet 09.12.2026 14:53:00,69
+[09.12.2026 14:53:00,70] Start  1 Sylt klassisch bauen (jar)
+[09.12.2026 14:53:03,60] Ende   1 Sylt klassisch bauen (jar)  - Exit 0
+[09.12.2026 14:53:03,61] Start  2 ant startdaten
+[09.12.2026 14:53:10,57] Ende   2 ant startdaten  - Exit 0
+[09.12.2026 14:53:10,58] Start  3 ant pruefung
+[09.12.2026 15:00:23,10] Ende   3 ant pruefung  - Exit 1
+[09.12.2026 15:00:23,11] Start  4 alt: Sturmflut wie das Vorschaubild (Hoch, 2 Bilder)
+[09.12.2026 15:00:42,73] Ende   4 alt: Sturmflut wie das Vorschaubild (Hoch, 2 Bilder)  - Exit 0
+[09.12.2026 15:00:42,73] Start  4 alt: AmKliff, Sommerabend, Mittel
+[09.12.2026 15:00:56,81] Ende   4 alt: AmKliff, Sommerabend, Mittel  - Exit 0
+[09.12.2026 15:00:56,82] Start  4 alt: Kliffkante, Sommerabend, Mittel
+[09.12.2026 15:01:13,48] Ende   4 alt: Kliffkante, Sommerabend, Mittel  - Exit 0
+[09.12.2026 15:01:13,48] Start  4 alt: Sturmflut, Mittel
+[09.12.2026 15:01:31,16] Ende   4 alt: Sturmflut, Mittel  - Exit 0
+[09.12.2026 15:01:31,17] Start  4 neu: Sturmflut wie das Vorschaubild (Hoch, 2 Bilder)
+[09.12.2026 15:01:48,29] Ende   4 neu: Sturmflut wie das Vorschaubild (Hoch, 2 Bilder)  - Exit 0
+[09.12.2026 15:01:48,30] Start  4 neu: AmKliff, Sommerabend, Mittel
+[09.12.2026 15:02:03,58] Ende   4 neu: AmKliff, Sommerabend, Mittel  - Exit 0
+[09.12.2026 15:02:03,59] Start  4 neu: Kliffkante, Sommerabend, Mittel
+[09.12.2026 15:02:20,32] Ende   4 neu: Kliffkante, Sommerabend, Mittel  - Exit 0
+[09.12.2026 15:02:20,33] Start  4 neu: Sturmflut, Mittel
+[09.12.2026 15:02:37,56] Ende   4 neu: Sturmflut, Mittel  - Exit 0
+
+Exit: 1 Bau 0, 2 Startdaten 0, 3 Pruefung 1, 4 Vergleich 0
+--- 3 Pruefung
+     [java]   FEHLER Uwe-D黱e: Brandung fern 54 dB (am Strand 56 dB), Rollen 12 dB 黚er dem Zischen
+     [java]   FEHLER com.dan.soundscape.demo.SoundscapeCheck: ok     Rauschen: rosa -3,2 dB je Oktave (?3), braun -6,2 (?6)
+     [java]   FEHLER 7 Kl鋘ge der K黶te in 10 m: lauteste 100 ms wie angegeben (gr鲞te Abweichung -0,7 dB, RIESELN)
+     [java]   FEHLER 9 Kl鋘ge der Bucht in 10 m: lauteste 100 ms wie angegeben (gr鲞te Abweichung -1,4 dB, SEGEL); die K黶te z鋒lt weiter 7
+     [java] 268 Pr黤ungen in 422,7 s
+     [java] ERGEBNIS: 2 Fehler
+--- 4 Vergleich (Reihenfolge: alt Sturmflut Hoch, AmKliff, Kliffkante, Sturmflut Mittel; dann neu)
+1920脳1080 Hoch, 5.12.2013 13:00 MEZ: bestes Bild 44,26 ms, Mittel 64,77 ms (15 Bilder/s)
+  Hoch 路 1920脳1080 路 umgekehrte Tiefe
+1920脳1080 Mittel, 20.7.2026 20:30 MESZ: bestes Bild 13,02 ms, Mittel 14,28 ms (70 Bilder/s)
+1920脳1080 Mittel, 20.7.2026 20:30 MESZ: bestes Bild 16,70 ms, Mittel 21,00 ms (48 Bilder/s)
+1920脳1080 Mittel, 5.12.2013 13:00 MEZ: bestes Bild 19,78 ms, Mittel 23,04 ms (43 Bilder/s)
+1920脳1080 Hoch, 5.12.2013 13:00 MEZ: bestes Bild 42,66 ms, Mittel 44,05 ms (23 Bilder/s)
+  Hoch 路 1920脳1080 路 umgekehrte Tiefe
+1920脳1080 Mittel, 20.7.2026 20:30 MESZ: bestes Bild 12,91 ms, Mittel 14,56 ms (69 Bilder/s)
+1920脳1080 Mittel, 20.7.2026 20:30 MESZ: bestes Bild 16,74 ms, Mittel 21,82 ms (46 Bilder/s)
+1920脳1080 Mittel, 5.12.2013 13:00 MEZ: bestes Bild 18,88 ms, Mittel 22,87 ms (44 Bilder/s)
+
+ENDE 09.12.2026 15:02:37,67

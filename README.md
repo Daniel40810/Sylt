@@ -53,7 +53,7 @@ Hörproben ohne Grafikkarte (`ant hoerproben`), je ein WAV mit Spektrogramm in `
 
 ## Bauen und starten
 
-- NetBeans-Projekt mit Ant, JDK 21. In `lib/`: `Renderer.jar`, JOGL mit Windows-Natives, `FStyle.jar`, `ojdbc11.jar`, `sdo*.jar`.
+- NetBeans-Projekt mit Ant, JDK 21. In `lib/`: `Renderer.jar`, JOGL mit Windows-Natives, `FStyle.jar`, `ojdbc11.jar`, `sdo*.jar`. Seit Sylt 2 (U0, 09.12.2026) dazu `Steuerhaus.jar` und `lwjgl/` (LWJGL 3.4.3 wie in HalligHooge); `lib/` liegt seitdem nicht mehr im Repository, nur `lib/nblibraries.properties` und `lib/CopyLibs/`. `ant jars` holt `Renderer.jar` und `Steuerhaus.jar` aus den Nachbarprojekten; JOGL 2.6.0, `FStyle.jar`, `ojdbc11.jar` und `sdo*.jar` wie bisher von Hand.
 - **Clean and Build**, dann **Run** (Hauptklasse `com.dan.sylt.app.SyltApp`). Voraussetzung: OpenGL 4.3.
 - Nach einer Änderung im Projekt Renderer: dort „Clean and Build“, dann hier `ant renderer` (kopiert `dist/Renderer.jar` nach `lib/` von Sylt, Lighthouse und Thunder); `check-packages` meldet, wenn etwas fehlt. `Renderer.jar` steht im Klassenpfad vor `FStyle.jar` (dieses bringt ältere Kopien von `com.dan.ground`, `forest`, `river`, `road` mit).
 - **Prüfung:** `ant pruefung` endet mit „ERGEBNIS: alles in Ordnung“ (ohne Grafikkarte und Datenbank: Raum und Orte, die Bühne gegen die Profile der BAW, Gelände und Detailstufen, Ansichten, Uhr und Sonne, die Hüllen von `surf` und `dune` am Gelände, Renderer.jar, Shader, die aufbereiteten Daten mit Prüfsummen, Nähten, Kliff und Klassen, Regel „ohne C:\Daten“).
