@@ -13,3 +13,15 @@
 2026-12-09 13:05:58.549  Ton  an, Lautstärke 0.7
 2026-12-09 13:06:23.187  Bild  langes Bild 3,74 s bei 2013-12-05T12:30:00.000060081Z: vorher 0,004 s, zu 0,145 s (Stände 0,072 s, Seegang 0,010 s, Sediment 0,042 s, Rest 0,021 s), Auflagen 0,001 s, Karte 3,588 s; in zu: Lesen 0,03 s (41 Sätze, 0,0 MB, langsamster water.wetAge Stand 78 0,01 s), Warten auf die Sperre 0,02 s; Speicherbereinigung im Bild 0,07 s
 2026-12-09 13:06:23.732  Bild  langes Bild 3,74 s bei 2013-12-05T12:30:00.000060081Z: vorher 0,004 s, zu 0,145 s (Stände 0,072 s, Seegang 0,010 s, Sediment 0,042 s, Rest 0,021 s), Auflagen 0,001 s, Karte 3,588 s; in zu: Lesen 0,03 s (41 Sätze, 0,0 MB, langsamster water.wetAge Stand 78 0,01 s), Warten auf die Sperre 0,02 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Himmel, Ansicht, Gruppe 27,01 ms, Himmel, Ansicht 9,27 ms, Gelände 8,12 ms, Himmel 4,44 ms
+2026-12-09 15:35:51.797  App  HalligHooge 2.22 startet; Szenendatei C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\src\szenen\Hooge.szenen
+2026-12-09 15:35:54.847  Szenario  Ruhiger Tag, 30.10.2026
+2026-12-09 15:35:54.908  Ton  an, Lautstärke 0.7
+2026-12-09 15:36:19.725  Bild  langes Bild 2,91 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,032 s, zu 0,072 s (Stände 0,055 s, Rest 0,017 s), Auflagen 0,000 s, Karte 2,804 s; Speicherbereinigung im Bild 0,06 s
+2026-12-09 15:36:22.199  App  HalligHooge 2.22 startet; Szenendatei C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\src\szenen\Hooge.szenen
+2026-12-09 15:36:25.289  Szenario  Ruhiger Tag, 30.10.2026
+2026-12-09 15:36:25.353  Ton  an, Lautstärke 0.7
+2026-12-09 15:36:49.672  Bild  langes Bild 2,75 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,032 s, zu 0,083 s (Stände 0,047 s, Rest 0,036 s), Auflagen 0,000 s, Karte 2,631 s; Speicherbereinigung im Bild 0,06 s
+2026-12-09 15:36:52.414  App  HalligHooge 2.22 startet; Szenendatei C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\src\szenen\Hooge.szenen
+2026-12-09 15:36:55.518  Szenario  Ruhiger Tag, 30.10.2026
+2026-12-09 15:36:55.612  Ton  an, Lautstärke 0.7
+2026-12-09 15:37:20.169  Bild  langes Bild 2,97 s bei 2026-10-30T07:30:00.000030041Z: vorher 0,038 s, zu 0,058 s (Stände 0,038 s, Rest 0,020 s), Auflagen 0,000 s, Karte 2,873 s; Speicherbereinigung im Bild 0,06 s

@@ -1,6 +1,15 @@
 # Sylt Werkbuch 2 — Umstieg auf den neuen Kern und das Steuerhaus
 
-**Stand: 09.12.2026, Entwurf 4: Nachlauf U0b ausgewertet; U0 steht zur Abnahme, mit zwei bekannten Abweichungen in `ant pruefung`** (Abschnitt 9, U0).
+**Stand: 09.12.2026, Entwurf 6: U1 gebaut und in Claudes Umgebung geprüft; der Lauf auf dem Ryzen (`tools\lauf_U1.cmd`) und die Sichtprüfung stehen aus** (Abschnitt 9, U1).
+
+- **Gebaut (Steuerhaus):** `ui/Hauptfenster.java` (Menüleiste klappt, Alt), neu `ui/Menuegriff.java`, `buehne/Szenenapp.java` (Befehl auf F10, `einblendung.start`, `einblendung.umfang`, `--menueprobe`, neue Namen für `--erwarte`), `buehne/Einblendungen.java` (`sondenAn`), `demo/SteuerhausCheck.java` (Teil 6a2), README. **Renderer:** `soundscape/demo/SoundscapeCheck.java` (die Küste zählt 9).
+- **Es hält (bei Claude, mit javac 21 und einem virtuellen Bildschirm):** Steuerhaus übersetzt gegen das Renderer.jar vom 07.12.; 19 Schritte im Fenster mit echten Tastendrücken (F10, Alt, Alt+K, Alt gehalten, Griff, Kinoblick, Merken); die vier neuen Prüfsteine ohne Fenster; Importregel 0 Verstöße in 136 Dateien; `SoundscapeCheck` „Alles in Ordnung.“
+- **Nicht geprüft:** alles mit der Vulkan-Fläche – ob die Leinwand das Klappen verträgt, ob Alt bei Fokus auf der Leinwand ankommt, die Einblendungen im Bild. Das macht der Lauf U1 in HalligHooge.
+- **Abweichung vom Plan:** neuer Schlüssel `einblendung.umfang` (Abschnitt 5.2), damit Hooge ohne neue Schlüssel wirklich unverändert bleibt.
+
+**Entwurf 5 (09.12.2026):** U0 abgenommen (15:18), mit zwei bekannten Abweichungen in `ant pruefung`; U1 freigegeben. Entschieden dazu: `SoundscapeCheck` im Renderer wird mit dem Bau zu U1 berichtigt. Commits macht Daniel selbst; der Stand von U0 liegt als `d8dc0e7` (09.12., 15:14) auf `main`.
+
+**Entwurf 4 (09.12.2026):** Nachlauf U0b ausgewertet; U0 stand zur Abnahme (Abschnitt 9, U0).
 
 - **Es hält:** Das Jar vom 07.12. ändert an v1.0 weder das Bild noch das Tempo. Vier Bildpaare mit altem und neuem Jar gleichen sich bis auf 2 von 255 Stufen; Bilder/s 70 gegen 69, 48 gegen 46, 43 gegen 44. `ant startdaten` hat die Startdaten erneuert; die Prüfung des Klangs nach Namen hält.
 - **Es hält nicht:** `ant pruefung` endet mit 2 Fehlern von 268. Beide liegen nicht an U0: (1) „Uwe-Düne: Brandung fern“ fällt seit den Änderungen an der Nahbrandung vom 29.10. durch, auch mit dem alten Jar; (2) `SoundscapeCheck` im Renderer erwartet 7 Klänge der Küste, seit HalligHooge S10d sind es 9.
@@ -130,8 +139,8 @@ Beides entsteht **im Projekt Steuerhaus** (Stufe U1). HalligHooge ändert sich n
 | Punkt | Festlegung |
 |---|---|
 | Befehl | `ansicht.menue`, „Ansicht › Menüleiste“, Schalter, Taste **F10**; steht in der Befehlspalette (Strg+K) |
-| Eingeklappt | ein schmaler Griff am oberen Rand wie bei den Docks; Klick klappt auf |
-| Alt | blendet die eingeklappte Leiste ein, solange ein Menü offen ist; danach klappt sie wieder zu |
+| Eingeklappt | ein schmaler Griff am oberen Rand, gemalt wie bei den Docks (10 px hoch, Pfeil nach unten); Klick klappt auf. Offen ist kein Griff zu sehen: Weg klappt die Leiste über F10 oder Ansicht › Menüleiste |
+| Alt | allein und kürzer als 0,7 s getippt [G]: blendet die eingeklappte Leiste ein und wählt ihr erstes Menü; noch einmal Alt, Esc oder ein Klick daneben klappt sie wieder zu. Alt mit einer zweiten Taste und AltGr zählen nicht |
 | Merken | Einstellungen `menue.offen` |
 | Vorgabe | Manifest `menue.start` mit `offen` oder `zu` (ohne Schlüssel: offen). Sylt: `offen` (F5) |
 | F11 | unverändert; danach gilt wieder der Zustand von vorher |
@@ -147,7 +156,7 @@ Das Bedienfeld (F2), der Katalog (F4) und die Zeitleiste (F3) klappen schon. U1 
 | Wirkung von `aus` | Der Hauptschalter (F6, `einblendung.alle`) steht bei jedem Start auf aus, gleich was zuletzt galt |
 | Auswahl | Die Teile je Arbeitsbereich (`einblendung.<bereich>`) bleiben gemerkt |
 | Anwählen | F6 zeigt die gemerkte Auswahl; ein Teil unter „Ansicht › Einblendungen“ schaltet ihn und den Hauptschalter ein |
-| Umfang (F6) | Uhr und Pegel, Kompass, Maßstab, Minikarte, Ortsnamen, Farblegende, Sondenmarken, Ortstafeln |
+| Umfang (F6) | Uhr und Pegel, Kompass, Maßstab, Minikarte, Ortsnamen, Farblegende; mit `einblendung.umfang = alles` (Sylt setzt es) auch Sondenmarken und Ortstafeln. Ohne den Schlüssel bleiben die Marken der Sonden wie seit W5 immer zu sehen – so ändert sich Hooge nicht |
 | Bleibt immer | Hinweise, Untertitel und Titel im Kino, die Zeile in der Titelleiste (F7) |
 | Regie | Regiebücher schalten ihre Einblendungen weiter selbst |
 | Technik | Bilder/s, GPU- und CPU-Zeit stehen im Paneel der Leistung, nicht im Bild |
@@ -301,6 +310,20 @@ Altes gegen neues Jar (v1.0, dieselben Klassen, derselbe Lauf, nur `Renderer.jar
 
 **Abnahme:** die vier Prüfsteine; Sichtprüfung in HalligHooge mit einem Probe-Manifest; `Status_U1.png`.
 
+**Stand U1, 09.12.2026 (gebaut, bei Claude geprüft)**
+
+| Prüfstein | Wo geprüft | Ergebnis |
+|---|---|---|
+| U1-1 ohne neue Schlüssel wie zuvor | `SteuerhausCheck` 6a2, ohne Fenster | hält bei Claude; in der App: Lauf U1, Schritt 4 |
+| U1-2 `einblendung.start = aus` | `SteuerhausCheck` 6a2 (erster Start aus, gespeichert an, zweiter Start aus, Teile bleiben) | hält bei Claude; in der App: Lauf U1, Schritte 5 und 6 |
+| U1-3 Menüleiste klappt | 19 Schritte im Fenster unter einem virtuellen Bildschirm, mit echten Tastendrücken | hält bei Claude; in der App mit Vulkan-Fläche: `--menueprobe`, Lauf U1, Schritte 4 und 6 |
+| U1-4 Importregel | `SteuerhausCheck.importregel` über die Quellen | 0 Verstöße in 136 Dateien, 40 351 Zeilen |
+| `SoundscapeCheck` (Renderer) | die berichtigte Klasse vor dem Jar vom 07.12. | „Alles in Ordnung.“ |
+
+**Lauf `tools\lauf_U1.cmd`** (rund 25 min): 0 HalligHooge schließen; 1 `bauen.cmd` von HalligHooge (Renderer, Steuerhaus, HalligHooge, Abbild); 2 `SoundscapeCheck`; 3 `SteuerhausCheck`; 4 HalligHooge wie bisher mit Menüprobe; 5 Probe-Manifest (Hooge mit `einblendung.start = aus`, `einblendung.umfang = alles`, `menue.start = zu`), erster Start; 6 zweiter Start, nachdem die Einstellungen „HUD an, Uhr und Kompass“ tragen; 7 Sylt mit den neuen Jars bauen und prüfen (erwartet: 1 Fehler, Uwe-Düne). Das Probe-Manifest liegt nur während des Laufs in `HalligHooge\src\szenen` und wird danach gelöscht.
+
+**Sichtprüfung durch Daniel** (in HalligHooge nach dem Lauf): F10 klappt die Menüleiste weg und auf; der Griff unter der Titelleiste klappt auf; Alt blendet kurz ein; F11 hin und zurück; nach einem Neustart steht sie wie zuletzt.
+
 ### U2 — Gebiet (Sylt, Aufbereitung)
 
 **Braucht:** Freigabe von `D:\Daten\HalligHooge`.
@@ -346,9 +369,10 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 
 ## 11. Offene Punkte
 
-- **Abnahme U0** mit den zwei bekannten Abweichungen in `ant pruefung` (Abschnitt 9).
-- **`SoundscapeCheck` im Renderer** berichtigen (zwei Stellen), mit dem Bau zu U1: ja oder nein.
-- **Commit** der Änderungen in Sylt (`.gitignore`, `lib/` aus dem Index, `build.xml`, Klassenpfad, `Pruefung.java`, Startdaten, README, Werkbuch, Läufe): macht Daniel oder sagt es an.
+- **`tools\lauf_U1.cmd` starten** und Bescheid geben; danach Sichtprüfung und Abnahme U1.
+- **Nicht committet:** die Änderungen in Steuerhaus (sechs Dateien) und Renderer (eine Datei), in Sylt `tools/lauf_U1.cmd` und das Werkbuch.
+- **Bekannte Abweichungen von Sylt klassisch** (mit U0 abgenommen): „Uwe-Düne: Brandung fern“ in `ant pruefung`; `SoundscapeCheck`, bis das Renderer.jar aus U1 in `lib/` liegt.
+- **Commits macht Daniel selbst** (entschieden 09.12.). Claude committet und pusht nichts.
 - **Datenbank:** `ant startdaten` schreibt nur die Datei `db/sql/04_startdaten.sql` neu. Ein bestehendes Schema SYLT behält die 956 alten Presetwerte, bis die Startdaten dort neu eingespielt werden; das ist Sache von U11.
 - **Rückweg zu v1.0:** `_transfer/Renderer_v1.0_2026-10-28.jar` nach `lib/Renderer.jar` kopieren und `_transfer/04_startdaten_v1.0.sql` nach `db/sql/04_startdaten.sql`.
 - **`D:\Daten\HalligHooge`** freigeben, spätestens vor U2.
@@ -363,3 +387,5 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 | 09.12.2026 | U0 | freigegeben; `lib/`, Klassenpfad, Ziel `jars`, `lauf_U0.cmd`; v1.0 übersetzt gegen das heutige Jar ohne Fehler; Lauf auf dem Ryzen offen | 07.12.2026, MD5 `7ec2aa85…` | 06.12.2026, MD5 `11f133ae…` |
 | 09.12.2026 | U0 | Lauf U0 (12:55–13:06): Bau, CoreCheck, GpuCheck, zehn Bilder, HalligHooge in Ordnung; `ant pruefung` Exit 1, zwei Ursachen behoben (`Pruefung.java`, `ant startdaten` im Nachlauf); Nachlauf `lauf_U0b.cmd` offen | unverändert | unverändert |
 | 09.12.2026 | U0 | Nachlauf U0b (14:53–15:02): `ant pruefung` 266 von 268, zwei bekannte Abweichungen (Uwe-Düne seit 29.10.; `SoundscapeCheck` im Renderer); altes und neues Jar geben dasselbe Bild und dasselbe Tempo; `lib/*` aus dem Git-Index. **Zur Abnahme** | unverändert | unverändert |
+| 09.12.2026 | U0 | **abgenommen** (15:18) mit zwei bekannten Abweichungen; Stand von Daniel committet (`d8dc0e7`); U1 freigegeben | unverändert | unverändert |
+| 09.12.2026 | U1 | gebaut: Menüleiste wegklappbar (F10, Griff, Alt), `einblendung.start`, `einblendung.umfang`, `SoundscapeCheck` berichtigt; bei Claude geprüft (Fenster 19 Schritte, 4 Prüfsteine, Importregel); Lauf U1 und Sichtprüfung offen | wird im Lauf neu gebaut | wird im Lauf neu gebaut |

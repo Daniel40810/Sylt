@@ -1,0 +1,47 @@
+Lauf U1 (Sylt 2: Menueleiste und HUD im Steuerhaus), gestartet 09.12.2026 15:32:41,12
+[09.12.2026 15:32:41,13] Start  0 HalligHooge schliessen
+[09.12.2026 15:32:44,96] Ende   0 HalligHooge schliessen  - Exit 0
+[09.12.2026 15:32:44,96] Start  1 bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[09.12.2026 15:35:24,73] Ende   1 bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[09.12.2026 15:35:24,74] Start  2 SoundscapeCheck
+[09.12.2026 15:35:39,66] Ende   2 SoundscapeCheck  - Exit 0
+[09.12.2026 15:35:39,67] Start  3 SteuerhausCheck
+[09.12.2026 15:35:50,07] Ende   3 SteuerhausCheck  - Exit 0
+[09.12.2026 15:35:50,10] Start  4 HalligHooge wie bisher, 20 s, Menueprobe
+[09.12.2026 15:36:20,42] Ende   4 HalligHooge wie bisher, 20 s, Menueprobe  - Exit 2
+[09.12.2026 15:36:20,49] Start  5 Probe-Manifest, erster Start: Menueleiste zu, HUD aus
+[09.12.2026 15:36:50,45] Ende   5 Probe-Manifest, erster Start: Menueleiste zu, HUD aus  - Exit 2
+[09.12.2026 15:36:50,73] Start  6 Probe-Manifest, zweiter Start: HUD wieder aus, Auswahl bleibt; Menueprobe
+[09.12.2026 15:37:20,88] Ende   6 Probe-Manifest, zweiter Start: HUD wieder aus, Auswahl bleibt; Menueprobe  - Exit 2
+[09.12.2026 15:37:20,89] Start  7 Sylt: ant jars, jar
+[09.12.2026 15:37:23,96] Ende   7 Sylt: ant jars, jar  - Exit 0
+[09.12.2026 15:37:23,96] Start  7 Sylt: ant pruefung
+[09.12.2026 15:44:09,22] Ende   7 Sylt: ant pruefung  - Exit 1
+
+Exit: 1 Bau 0, 2 SoundscapeCheck 0, 3 SteuerhausCheck 0, 4 Hooge wie bisher 2, 5 erster Start 2, 6 zweiter Start 2, 7 Sylt Bau/Pruefung 0/1
+--- 2 SoundscapeCheck
+Alles in Ordnung.
+--- 3 SteuerhausCheck
+5 Importregel
+  ok     Prüfstein 5: Importregel des Steuerhauses: 0 Verstöße in 136 Dateien, 40351 Zeilen  [0 Verstöße]
+  ok     U1-3: Befehl „Menüleiste“ auf F10, Schalter, im Menü und in der Palette: Ansicht › Menüleiste (F10)  [F10]
+  ok     U1-1: ohne die neuen Schlüssel wie bis U1 (Einstellungen unverändert; Menüleiste offen, sonst wie gemerkt): Einstellungen gleich, Menüleiste wie erwartet  [unverändert]
+  ok     U1-2: einblendung.start = aus – bei jedem Start aus, die Auswahl der Teile bleibt: erster Start aus, gespeichert an, zweiter Start aus, Teile uhr,orte  [aus, an, aus]
+103 Prüfsteine. Alles in Ordnung.
+--- 4 bis 6 HalligHooge
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_4.txt:  FEHLT  Prüfstein 4: kein Szenario, Bild 1115 × 702: 0,0 Bilder/s, 0,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 20 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_4.txt:         Einblendungen: [UHR, KOMPASS, MASSSTAB, MINIKARTE, ORTE, LEGENDE], zuletzt 0 Kacheln im Bild, 50 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_4.txt:  ok     Prüfstein U1-3: Menüleiste klappt über Befehl (F10), Griff, Alt und Kinoblick; danach offen wie vorher  [neun Schritte, alle wie erwartet]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_4.txt:  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=ruhig, ansicht=westspitze, thema=nautik, arbeitsbereich=steuern, links=true, rechts=true, unten=true, rechts.mass=320, menue=true, einblendung.alle=true, einblendung.teile=uhr+kompass+massstab+minikarte+orte+legende, einblendung.wirksam=uhr+kompass+massstab+minikarte+orte+legende, kacheln=0}  [wie erwartet: {menue=true, einblendung.alle=true, einblendung.wirksam=uhr+kompass+massstab+minikarte+orte+legende}]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_5.txt:  FEHLT  Prüfstein 4: kein Szenario, Bild 1115 × 725: 0,0 Bilder/s, 0,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 20 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_5.txt:         Einblendungen: [], zuletzt 0 Kacheln im Bild, 50 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_5.txt:  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=ruhig, ansicht=westspitze, thema=nautik, arbeitsbereich=steuern, links=true, rechts=true, unten=true, rechts.mass=320, menue=false, einblendung.alle=false, einblendung.teile=uhr+kompass+massstab+minikarte+orte+legende, einblendung.wirksam=, kacheln=0}  [wie erwartet: {menue=false, einblendung.alle=false, einblendung.wirksam=}]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_6.txt:  FEHLT  Prüfstein 4: kein Szenario, Bild 1115 × 725: 0,0 Bilder/s, 0,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 20 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_6.txt:         Einblendungen: [], zuletzt 0 Kacheln im Bild, 50 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_6.txt:  ok     Prüfstein U1-3: Menüleiste klappt über Befehl (F10), Griff, Alt und Kinoblick; danach eingeklappt wie vorher  [neun Schritte, alle wie erwartet]
+C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U1_6.txt:  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=ruhig, ansicht=westspitze, thema=nautik, arbeitsbereich=steuern, links=true, rechts=true, unten=true, rechts.mass=320, menue=false, einblendung.alle=false, einblendung.teile=uhr+kompass, einblendung.wirksam=, kacheln=0}  [wie erwartet: {menue=false, einblendung.alle=false, einblendung.wirksam=, einblendung.teile=uhr+kompass}]
+--- 7 Sylt
+     [java]   FEHLER Uwe-D�ne: Brandung fern 54 dB (am Strand 56 dB), Rollen 12 dB �ber dem Zischen
+     [java] ERGEBNIS: 1 Fehler
+
+ENDE 09.12.2026 15:44:09,38

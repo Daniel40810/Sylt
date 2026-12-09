@@ -1,0 +1,102 @@
+Status_U1_2
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Djava.awt.headless=true -Xmx3g -cp dist\Renderer.jar com.dan.soundscape.demo.SoundscapeCheck
+  ok     Rauschen: rosa -3,2 dB je Oktave (−3), braun -6,2 (−6)
+  ok     Filter: Bandpass 0 dB in der Mitte, -17,7 dB eine Oktave daneben; Tiefpass −3,0 dB an der Grenze
+  ok     Wind am Ohr: Bft 2 34 dB, Bft 6 70 dB, Bft 10 87 dB
+  ok     Äolston am Stab 25 mm: 120 Hz bei 15,0 m/s (Strouhal: 120 Hz), doppelter Wind 241 Hz
+  ok     Nebelhorn: Grundton 175 Hz, am Ende 153 Hz (Diaphon fällt ab), Ton mit Ausklingen 2,10 s für 2 s
+  ok     Typhon: Grundton 220 Hz (KVR für 75 bis 200 m: 130 bis 350 Hz), 137 dB in 1 m (138)
+  ok     Laufzeit: Brecher in 686 m hört man nach 2,020 s (686 m / 337,9 m/s = 2,030 s)
+  ok     Abstand: Typhon in 200 m und 2 km, 20,4 dB leiser (1/r: 20 dB, dazu die Luft)
+  ok     Richtung: Quelle rechts, rechts 12 dB lauter, linkes Ohr 0,66 ms später (Kopf: 0,66 ms)
+  ok     Luft nimmt die Höhen: Schwerpunkt eines Brechers in 50 m 4139 Hz, in 2 km 615 Hz
+  ok     Steinturm: Sturm draußen 36 dB leiser und dumpf (Schwerpunkt 79 statt 202 Hz)
+  ok     Hall im Steinturm: Nachhallzeit 2,28 s (eingestellt 2,2 s, aus der Rückwärtsintegration nach Schroeder)
+  ok     Regen 8 mm/h auf dem Wasser: 53 dB, Tropfen zwischen 1,5 und 6 kHz 15 dB über dem Bass
+  ok     Regen auf Glas: 404 Ticks in 10 s für 40 je s, 41 dB
+  ok     Donner: Kanal von 1 bis 4 km rollt 9,9 s (3000 m / c = 8,9 s); naher Knall Schwerpunkt 284 Hz, ferner Donner 157 Hz
+  ok     Möwe: Grundton 791 bis 1080 Hz (Silbermöwe), längster Ruf 0,4 s
+  ok     Diesel an Bord: Zündfrequenz 37,5 Hz (750 U/min, 6 Zylinder: 37,5 Hz), 64 dB im Steuerhaus
+  ok     19 Rufe und Klänge der Siedlung in 10 m: lauteste 100 ms wie angegeben (größte Abweichung -2,0 dB, HAMMER)
+  ok     Ziege meckert mit 7,3 Hz, Hahn kräht 2,0 s; Schwerpunkt Schwalbe 6,0 kHz, Schwein 377 Hz, Hund 1,1 kHz
+  ok     Schmied: 45 Schläge in 60 s (Reihen, längste Pause 8 s), Säger 47 Striche; abgestellt still (0)
+  ok     Ruderschlag: 12 Blätter 63,7 dB, 6 Blätter 60,7 dB in 10 m (+3 dB je Verdopplung)
+  ok     Feuer in 10 m: Herd 32 dB, Esse 41 dB, brennendes Haus 74 dB; der Herd im Haus in 3 m: drinnen 43 dB, draußen nichts
+  ok     Stimmengewirr in 15 m: 120 Leute 51,7 dB (gerechnet 52,7), 12 Leute 41,2 dB
+  ok     Schilf im Wind: Band 2 bis 8 kHz +20 dB gegen ohne Schilf (6 m/s), bei 11 m/s noch +12 dB
+  ok     Pfähle: bei 30 cm Wellen 121 Glucksen in 20 s, bei glattem Wasser 0
+  ok     Langhaus: ein Hund in 20 m draußen klingt drinnen 17 dB leiser und dumpf; über Land 4 dB je 100 m: eine Krähe in 210 m 8,5 dB leiser
+  ok     Siedlung mit 6 Werkstätten, 2 Mengen, 6 Feuern, 60 Pfählen, Schilf und Reet (32 kHz): 53 ms Rechnen je s Ton
+  ok     Begrenzer: Typhon in 1,5 m (über 130 dB) bleibt unter Vollaussteuerung (Spitze 0,946)
+  ok     Ohr passt sich an: stille See +18 dB, Orkan -8 dB
+  ok     gleicher seed, gleicher Ton; anderer seed, anderer
+  ok     Stufen von 22 bis 48 kHz; Sturm mit drei Äolskörpern, Brandung, Regen auf Glas und Dach: 52 ms Rechnen je s Ton
+  ok     Knacken: hell (Schwerpunkt 1572 Hz), stark 123 dB in 1 m (wie ein Schuss)
+  ok     Ächzen: tief (Schwerpunkt 190 Hz), 105 dB in 1 m
+  ok     Aufschlag von 20 000 m³: 92 % der Energie unter 100 Hz, 130 dB in 1 m
+  ok     Auflaufen der Welle: Rauschen mit Schwerpunkt 2380 Hz, 89 dB in 1 m
+  ok     Kondor: Luft in den Schwingen (Schwerpunkt 3779 Hz), leise (67 dB in 1 m)
+  ok     Donner der Kalbung aus 400 m: kommt nach 1,19 s (Laufzeit 1,18 s), 85 dB am Ohr
+  ok     Austernfischer: hell (Schwerpunkt 2912 Hz), laut 97 dB in 1 m
+  ok     Alpenstrandläufer im Trupp: dünn und hoch (4663 Hz), 85 dB in 1 m
+  ok     Ringelgänse murmeln tiefer (932 Hz), 89 dB in 1 m
+  ok     Seehund tief (519 Hz), der Heuler höher (1115 Hz)
+  ok     Rind tief und laut (600 Hz, 97 dB), Schaf leiser (82 dB)
+  ok     Glocke: Prime 311 Hz, 114 dB in 1 m, nach 3 s noch 16 dB unter der Spitze
+  ok     Glocken aus dem Watt: dumpf wie unter Wasser (Schwerpunkt 358 Hz gegen 424 Hz)
+  ok     Priel: bei 1 m/s 15 dB lauter als bei 0,25 m/s, heller (586 gegen 461 Hz); 30 m breit bei 1 m/s 61 dB in 1 m
+  ok     Knistern im Watt: 33 Knackse in 4 s, 36 dB am Ohr (ohne: 9 dB)
+  ok     Wind aus West 20 m/s, Quelle 2 km entfernt: mit dem Wind +5 dB, gegen den Wind -24 dB, in 30 m und ohne Windtragen 0
+  ok     13 Klänge des Gebirges (8 Vögel) in 10 m: lauteste 100 ms wie angegeben (größte Abweichung -0,1 dB, WINTERGOLDHAEHNCHEN); das Watt bleibt bei 13
+  ok     Dampfpfeife: Grundton 563 Hz (560), ein Ton von 2,5 s klingt 2,6 s
+  ok     Rabe tief (875 Hz), Ringdrossel flötet um 3246 Hz, Wiesenpieper 4703 Hz, Goldhähnchen 6901 Hz, Raufußkauz 691 Hz, Trommel 97 % unter 250 Hz
+  ok     Eis: 3 kg 96 dB, 0,1 kg 81 dB in 1 m; dumpfer (Schwerpunkt 482 gegen 1190 Hz)
+  ok     Dampflok: Auspuff unter Volllast 112 dB in 1 m (112), ohne Dampf 16 dB leiser (16); Rollen bei 30 km/h 83 dB (83)
+  ok     Auspuffschläge: 3,81 je s gehört, 3,82 je s gefahren (3 m/s, Treibrad 1 m, vier je Umdrehung)
+  ok     Schienenstöße: 81 Schläge der Räder nahe am Ohr in 7 s (Schienen 15 m, 30 km/h: gut 20 Achsen je knapp 4 Stöße)
+  ok     Bremsen quietschen (96 dB in 1 m), Spurkränze kreischen in der Kurve (98 dB); die stehende Lok zischt und pumpt (91 dB)
+  ok     Kante im Sturm: Spalt von 1 cm bei 20 m/s heult um 425 Hz (400), 63 dB in 3 m (65), bei 4 m/s still
+  ok     Walpurgisnacht in 60 s: 19 Rufe des Winds, 12 Takte der Trommeln, 5 mal Gelächter, 5 Schreie; 48 dB am Ohr; ohne sie nichts
+  ok     Gebirge mit drei Zügen, acht Kanten und der Walpurgisnacht im Sturm (32 kHz): 17 ms Rechnen je s Ton
+Küste (seit Sylt Phase 14)
+  ok     7 Klänge der Küste in 10 m: lauteste 100 ms wie angegeben (größte Abweichung -0,7 dB, RIESELN); die Küste zählt 9
+  ok     Sturzbrecher dumpfer als Schwallbrecher: Anteil unter 150 Hz 82 % gegen 9 %, Schwerpunkt 371 gegen 1964 Hz
+  ok     Rücklauf über Sand zischt hell (Schwerpunkt nach 2,4 s 9062 Hz)
+  ok     Sanderling: kurzes „plit“ um 4531 Hz
+  ok     Abbruch grollt (95 % unter 150 Hz), Erdbrocken dumpf (93 %), Rieseln hell (7176 Hz)
+  ok     ferne Brandung: Linie mit H 1 m in 30 m 72,3 dB am Ohr (Linienquelle P'/2d: 73,5 dB, Anzeige 70,5 dB)
+  ok     nah atmet sie im Takt der Wellen: 6 dB zwischen leisester und lautester halber Sekunde
+  ok     in 1 km 18 dB leiser und dumpfer (Schwerpunkt 360 gegen 1439 Hz): man hört das Rollen
+  ok     Sturzbrecher: Anteil unter 160 Hz 55 % (Schwallbrecher 37 %)
+  ok     Brandung im Westen, Blick nach Norden: links 73 dB, rechts 66 dB
+  ok     Flugsand 0,05 kg/(m·s) am Ohr: 58 dB, hell (7503 Hz); ohne Sand still
+  ok     Strandhafer im Wind (12 m/s): über 3 kHz 21 dB mehr als ohne
+  ok     Küste mit 200 Stücken Brandung, Sand und Halmen (32 kHz, Bft 6): 8 ms Rechnen je s Ton
+Bucht (seit Timmendorf Phase 15)
+  ok     9 Klänge der Bucht in 10 m: lauteste 100 ms wie angegeben (größte Abweichung -1,4 dB, SEGEL); die Küste zählt 9 (seit S10d)
+  ok     Fall am Aluminiummast hell (Schwerpunkt 1127 Hz), am Holzmast dumpf (439 Hz)
+  ok     Segel schlägt: Jolle (7 m²) 10 Schläge, Großsegel (300 m²) 4, tiefer (unter 200 Hz 77 % gegen 3 %)
+  ok     Winsch rattert: 6 Klicks gezählt (12), Schwerpunkt 2841 Hz
+  ok     Signalhorn des Startschiffs: Grundton 418 Hz (410)
+  ok     Abschuss dumpf (95 % unter 200 Hz), Knistern hell (Schwerpunkt 2637 Hz)
+  ok     Knistersterne: 59 einzelne Knalle gezählt
+  ok     Fährhorn: Grundton 110 Hz (KVR für 200 m und mehr: 70 bis 200 Hz), 141 dB in 1 m (143)
+  ok     Feuerwerk: Bombe von 75 mm in 702 m zerlegt, der Knall kommt nach 2,02 s (Laufzeit 2,08 s), 84 dB am Ohr
+  ok     Bombe von 150 mm 6,0 dB lauter als 75 mm (+6), dumpfer (N-Welle länger: 476 gegen 572 Hz)
+  ok     Strandflagge (1,5 m²) bei 8 m/s: 38 Schläge in 10 s (um 37), 43 dB in 5 m; bei 1 m/s 0
+  ok     Hafen mit 100 Masten bei 8 m/s: 82 Schläge der Fallen in 10 s (um 81), 49 dB in 60 m; bei 2 m/s 0
+  ok     Schritte: 10 Leute gehen, 165 Schritte in 10 s (180); Holzdeck tiefer (240 gegen 5342 Hz) und lauter (49 gegen 43 dB)
+  ok     Bucht mit 12 Flaggen, Hafen mit 150 Masten, 20 Gehenden, Segeln und Feuerwerk (32 kHz, Bft 4): 24 ms Rechnen je s Ton
+Hufe und Räder (seit HalligHooge K4)
+  ok     Hufschlag in 10 m auf Asphalt, Pflaster und weichem Weg: lauteste 100 ms wie angegeben (größte Abweichung -0,0 dB, Pflaster)
+  ok     Pflaster heller als Asphalt, weicher Weg am dumpfsten (Schwerpunkt 1192, 434, 196 Hz)
+  ok     Rollen in 10 m bei 1,6 m/s: Asphalt 40,0 dB (gerechnet 40,0 ± 4), Pflaster 48,0, weich 42,0 (Pflaster am lautesten)
+Tritte und Fahrrad (seit HalligHooge FG3)
+  ok     Tritt in 10 m auf zehn Böden: lauteste 100 ms wie angegeben (größte Abweichung -0,2 dB, Wasser)
+  ok     Klinker heller als Asphalt, Holz dumpfer als Klinker, Schotter knirscht hell (Schwerpunkt Asphalt 1108, Klinker 2277, Schotter 5149, Holz 248 Hz)
+  ok     Schlick schmatzt nach, Wasser platscht länger als ein Tritt auf Asphalt (0,31, 0,42 gegen 0,13 s)
+  ok     Gras und Sand leiser als Asphalt (50, 52 gegen 62 dB in 1 m)
+  ok     Fahrrad in 3 m bei 5 m/s: 48,0 dB (gerechnet 47,9 ± 4); mit Freilauf heller (Schwerpunkt 420 gegen 145 Hz)
+  ok     Wind von außen: am Ohr im Sturm 78 dB, im Lee 39 dB (Bft 2 vorgegeben)
+Alles in Ordnung.

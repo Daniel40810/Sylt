@@ -1,0 +1,189 @@
+Status_U1_3
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -cp dist\HalligHooge.jar com.dan.steuerhaus.demo.SteuerhausCheck --manifest src\szenen\Hooge.steuerhaus --quellen ..\Steuerhaus\src --bilder "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U1_steuerhaus"
+SteuerhausCheck – Steuerhaus W3 (Werkbuch HalligHooge 110, 113, 116)
+
+1 Manifest
+  ok     Titel und Szenendatei: HalligHooge, C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\src\szenen\Hooge.szenen  [vorhanden]
+  ok     Quellennachweis: 11 Zeilen  [≥ 1]
+  ok     Manifest ohne doppelte Schlüssel: []  [keine]
+  ok     Katalog nennt nur Schlüssel der Szenendatei: 5 + 9 Gruppen  [0 fremde]
+  info   Einträge ohne Gruppe (stehen unter „Weitere“): 5; 16 Szenarien, 48 Ansichten
+
+2 Szenendatei
+  ok     Prüfstein 8: Szenendatei ohne doppelte Schlüssel: keine  [0]
+
+3 Befehle
+  ok     Prüfstein 7: Tasten doppelt oder bei der Kamera: keine; 193 Befehle, 49 mit Taste  [0]
+  ok     Prüfstein 7: Die Palette findet jeden Befehl über seinen Namen: alle 193  [alle]
+  ok     Jedes Szenario und jede Ansicht als Befehl (Menü Szene, Palette): 0 fehlen  [0]
+  ok     Tasten lesbar (KeyStroke): alle  [alle]
+  info   Gruppen der Menüleiste: Datei · Ansicht · Messen · Labor · Begleiter · Hilfe · Regie · Wetter · Szene · Zeit
+  info   Palette: „lan“: [Landunter-Uhr …, Landunter, Landunter mit dem Boot, Landunter an der Hanswarft]
+
+4 Einstellungen
+  ok     Schreiben und wieder lesen: {dock.rechts.mass=333, fenster.maximiert=false, thema=nautik, zeitraffer=316.2278}  [gleich]
+  info   Ablage in der App: C:\Users\Dan40810\.steuerhaus\HalligHooge\einstellungen.properties
+
+5 Importregel
+  ok     Prüfstein 5: Importregel des Steuerhauses: 0 Verstöße in 136 Dateien, 40351 Zeilen  [0 Verstöße]
+
+6 Themen
+  ok     Labor: genau die Farben bis Teil A (App, Zeitleiste, FButton): gleich  [gleich]
+  ok     Nautik: FTheme, FButton und FComboBox in Messing: FTheme #c8a04a, Knopf #c8a04a  [#c8a04a]
+  ok     Zurück zu Labor: FTheme wie die Vorgabe von FStyle: #00b5ad  [#00b5ad]
+
+6a Einblendungen ohne Karte (W2)
+  ok     Befehl „Alle Einblendungen“ auf F6: Ansicht/Einblendungen › Alle Einblendungen (F6)  [F6]
+  ok     Je Teil ein Befehl (Menü Ansicht › Einblendungen): 6 von 6  [alle]
+  ok     Vorgaben je Arbeitsbereich (Werkbuch 113, 4): Betrachten [UHR, KOMPASS], Messen [MASSSTAB, LEGENDE]  [wie geplant]
+  info   Ortsnamen: Ortsnamen: 50 von 90 aus C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\daten\gebiet\orte.txt
+  ok     Zeilen von orte.txt lesen: Ort[art=Warft, name=Hanswarft, ost=471000.5, nord=6046600.0, herkunft=node/1]  [Hanswarft]
+  info   Orte nach dem Manifest: 50: [Fährpersonenanleger Hallig Hooge, Hooger Fähre, Langeneß, Wittdün Fähranleger, Hooge, Langeneß, Norderoog, Süderoog, Amrum, Pellworm, Alte Kirche Sankt Salvator, Evangelische Kapelle Wittdün]
+
+6a2 Menüleiste und Einblendungen beim Start (U1, Sylt Werkbuch 2, Abschnitt 5)
+  ok     U1-3: Befehl „Menüleiste“ auf F10, Schalter, im Menü und in der Palette: Ansicht › Menüleiste (F10)  [F10]
+  ok     U1-1: ohne die neuen Schlüssel wie bis U1 (Einstellungen unverändert; Menüleiste offen, sonst wie gemerkt): Einstellungen gleich, Menüleiste wie erwartet  [unverändert]
+  ok     U1-2: einblendung.start = aus – bei jedem Start aus, die Auswahl der Teile bleibt: erster Start aus, gespeichert an, zweiter Start aus, Teile uhr,orte  [aus, an, aus]
+  ok     einblendung.start = an stellt an; menue.start = zu gilt nur für den ersten Start, danach wie gemerkt: Hauptschalter an, Menüleiste wie erwartet  [an; zu, dann gemerkt]
+
+6b Regie (W3)
+  ok     Befehl regie.abbrechen: Regie › Kino, Regiebuch oder Fahrt abbrechen (ESCAPE)  [da]
+  ok     Befehl regie.schluessel: Regie/Aufnahme › Schlüsselbild setzen (K)  [da]
+  ok     Befehl regie.abspielen: Regie/Aufnahme › Aufnahme abspielen (P)  [da]
+  ok     Befehl regie.speichern: Regie/Aufnahme › Aufnahme als Fahrt speichern (ctrl S)  [da]
+  ok     Befehl lesezeichen.setzen: Szene/Lesezeichen › Lesezeichen setzen (B)  [da]
+  info   Regiebücher und Fahrten im Menü: [Ein Tag auf Hooge, Landunter an der Hanswarft, Xaver, 5./6. Dezember 2013, Strömung, Was das Wasser trägt, Luft über dem Watt, Hooge, Seegang, Um die Hanswarft, Fahrt 20.11.2026 18:50:51, Von Warft zu Warft · 1, Von Warft zu Warft · 2, Von Warft zu Warft · 3, Von Warft zu Warft · 4, Von Warft zu Warft · 5, Von Warft zu Warft · 6, Von Warft zu Warft · 7, Landunter mit dem Boot · 1, Landunter mit dem Boot · 2, Landunter mit dem Boot · 3]
+
+6c Ausgabe, Analyse und Betrieb (W4, W5)
+  ok     Befehl ausgabe.video: Datei › Video ausgeben … (ctrl E)  [da]
+  ok     Befehl ausgabe.standbild: Datei › Standbild 4K (ctrl F9)  [da]
+  ok     Befehl daten.ort: Datei › Ort der Daten …  [da]
+  ok     Befehl sonden.weg: Messen/Sonden › Alle Sonden weg  [da]
+  ok     Befehl sonden.csv: Messen/Sonden › Sonden als CSV ablegen  [da]
+  ok     Befehl vergleich.bild: Messen/Sonden › Vergleichsbild …  [da]
+  ok     Befehl qualitaet.hoch: Ansicht/Qualität › Hoch  [da]
+  ok     Befehl qualitaet.mittel: Ansicht/Qualität › Mittel  [da]
+  ok     Befehl qualitaet.niedrig: Ansicht/Qualität › Niedrig  [da]
+  ok     Befehl qualitaet.auto: Ansicht/Qualität › Automatisch  [da]
+  ok     Befehl protokoll.oeffnen: Hilfe › Protokoll-Datei öffnen  [da]
+  ok     Befehl bereich.werkstatt: Ansicht/Arbeitsbereich › Werkstatt (ctrl 4)  [da]
+
+6d Startseite und Atlas (X1)
+  ok     Befehl „Startseite“ auf Pos1: Datei › Startseite (HOME)  [HOME]
+  ok     Schlüssel der Orte für die Texte: suederoogsand, hallighooge  [suederoogsand, hallighooge]
+  ok     X1 Prüfstein 1: Ebenen des Atlas mit Bild: 3 von 3 (2026-11-21T20:01:35Z)  [≥ 3, alle mit Bild]
+  ok     X1 Prüfstein 2: Wasser nimmt von Ebene zu Ebene zu (Niedrigwasser, Hochwasser, Landunter): niedrig 60,5 %, Pegel -1,72; hoch 88,4 %, Pegel 1,30; landunter 97,6 %, Pegel 2,97;   [steigend]
+  ok     X1 Prüfstein 3: Hanswarft – Kuppe 4 … 7,5 m NHN, mindestens 5 Häuser: Kuppe 5,95 m NHN, Fuß 1,92, 35 Häuser, Wasser am Fuß 2026-10-25T11:10:00Z  [plausibel]
+  ok     X1 Prüfstein 4: Jede Tafel der Texte gehört zu einem Ort der Karte: 7 von 50 Orten mit Text  [0 ohne Ort]
+  ok     X1 Prüfstein 5: Knöpfe der Tafeln nennen Szenarien und Ansichten der Szenendatei: alle  [alle]
+  info   Orte des Atlas: [Fährpersonenanleger Hallig Hooge (Anleger), Hooger Fähre (Anleger), Langeneß (Anleger), Wittdün Fähranleger (Anleger), Hooge (Hallig), Langeneß (Hallig), Norderoog (Hallig), Süderoog (Hallig), Amrum (Insel), Pellworm (Insel), Alte Kirche Sankt Salvator (Kirche), Evangelische Kapelle Wittdün (Kirche), Kirche Langeneß (Kirche), Neue Kirche (Kirche), St. Johannis (Kirche), St.-Clemens-Kirche (Kirche), Japsand (Sand), Kniepsand (Sand), Norderoogsand (Sand), Süderoogsand (Sand), Westerheversand (Sand), Alte Peterswarft (Warft), Backenswarft (Warft), Bandixwarf (Warft), Christianswarf (Warft), Hanswarft (Warft), Honkenswarf (Warft), Hunnenswarf (Warft), Ipkenswarft (Warft), Ketelswarf (Warft), Kirchhofswarf (Warft), Kirchwarf (Warft), Kirchwarft (Warft), Lorenzwarft (Warft), Mayenswarf (Warft), Neu-Peterswarf (Warft), Neuwarf (Warft), Ockelützwarft (Warft), Ockenswarft (Warft), Peterhaitzwarf (Warft), Peterswarf (Warft), Pohnswarft (Warft), Rixwarf (Warft), Rosenwarft (Warft), Tadenswarf (Warft), Tamenswarf (Warft), Tammwarft (Warft), Trinhalligwarf (Warft), Volkertswarft (Warft), Westerwarft (Warft)]
+
+6e Kapitel (X2)
+  ok     Befehle Kapitel weiter (Eingabe) und zurück (Rücktaste): Regie/Kapitel › Kapitel: weiter (ENTER); Regie/Kapitel › Kapitel: zurück (BACK_SPACE)  [da]
+  ok     X2 Prüfstein 1: Kapitel lesbar, je Tafel ein Halt, jeder Abschnitt stellt Szenario, Zeit und weiter, alle Schlüssel bekannt: 6 Kapitel: [Ebbe und Flut (5), Landunter (4), Xaver (5), Strömung (4), Was das Wasser trägt (4), Luft über dem Watt (2)]  [≥ 6, 0 Fehler]
+  ok     X2 Prüfstein 2: Regie ohne Bild – hält am Klick, weiter mit Klick, zurück an den Abschnitt davor: Tafeln [Eins, Zwei, Eins], Uhr 0.0, Fehler []  [Eins, Zwei, Eins]
+
+6f Rundgänge (X3)
+  ok     X3 Prüfstein 1: Rundgänge lesbar, Orte im Atlas, Szenario und Vorschau bekannt, jeder Halt mit Text: [Von Warft zu Warft (7 Halte), Landunter mit dem Boot (3 Halte), Mit dem Pferdebus (5 Halte)]  [≥ 2, 0 Fehler]
+  ok     X3 Prüfstein 2: Wege gerechnet – je Halt Tafel, Klick und Fahrt (auf dem Bock: Abfahrt nach dem Plan); Weg / Luftlinie 1 … 3, ≥ 60 % auf Wegen, Auge über dem Boden, Tempo: 3 von 3  [alle, 0 Fehler]
+  info   Strecken: [Backenswarft 559 m, 90 % auf Wegen, Hanswarft 1228 m, 99 % auf Wegen, Kirchwarft 1067 m, 99 % auf Wegen, Ockelützwarft 1429 m, 98 % auf Wegen, Lorenzwarft und Mitteltritt 859 m, 95 % auf Wegen, Westerwarft 1274 m, 98 % auf Wegen, Backenswarft 1228 m, 99 % auf Wegen, Kirchwarft 729 m, 99 % auf Wegen]
+  ok     X3 Prüfstein 3: Weg ohne Daten – um die Ecke statt quer (Weg / Luftlinie ≈ √2), ohne Gelände schwimmt das Auge auf Wasser + Boot, Zwischentafel und Sonde: 2 Wege, 3 Knoten, Weg 1314 m, Luftlinie 929 m (1,41), Auge kleinst 4,20 m NHN, Fehler []  [≈ 1,41; 4,20 m; 0 Fehler]
+
+6g Postkarte (X4)
+  ok     X4 Prüfstein 1: Vorlagen der Postkarte lesbar, nur bekannte Platzhalter: [Goldkante (Goldkante), Gruß von der Hallig (Weiß), Randlos (Randlos), Landunter (Goldkante), Vom Bock (Goldkante)]  [≥ 3, 0 Fehler]
+  ok     X4 Prüfstein 2: Gestalt – Bildfläche in der Karte (≥ 70 %), Schrift passt in jedem Format, A6 mit 300 dpi: 3 Formate × 5 Vorlagen, 300 dpi  [0 Fehler]
+  ok     X4 Prüfstein 3: Werte – Wind „woher“ aus dem Vektor „wohin“ (W, N, NO), ein Teil ohne Wert fällt weg: W, N, NO; „Lorenzwarft und Mitteltritt · 30. Oktober 2026, 16:20 Uhr“; „Lorenzwarft und Mitteltritt · 30. Oktober 2026, 16:20 Uhr · Wind WSW 7 m/s“  [W, N, NO; ohne Wind ohne „Wind“]
+  info   Postkarte Goldkante: X4_Postkarte_1.png
+  info   Postkarte Gruß von der Hallig: X4_Postkarte_2.png
+  info   Postkarte Randlos: X4_Postkarte_3.png
+  info   Postkarte Landunter: X4_Postkarte_4.png
+  info   Postkarte Vom Bock: X4_Postkarte_5.png
+
+6h Ton (X5)
+  ok     X5 Prüfstein 1: Klang – gleicher Saatwert gleiche Abtastwerte, endlich, höchstens 1 (Sturm, 10 s): gleich true, Spitze 0,840, RMS 0,201  [gleich, ≤ 1]
+  ok     X5 Prüfstein 2: Klang folgt den Werten – Wind 18 gegen 2 m/s, Brandung nah gegen keine, Möwen am Tag, nachts keine: Wind +47,4 dB, Brandung +55,0 dB, Möwen in 60 s: Tag 19, Nacht 0  [≥ 12 dB, ≥ 6 dB, ≥ 2, 0]
+  ok     X5 Prüfstein 3: Regeln – aus der Luft kein Ufer und kaum Möwen, am Ufer nah und Plätschern, Wind von links, nachts kein Tag, Hs 2,5 m volle Brandung; WAV lesbar: Luft nah 0,00 Möwen 0,03; Ufer nah 1,00 Plätschern 0,75 Wind von 270°; Land nah 0 Tag 0; See Brandung 1,00; WAV 480 Frames  [ja]
+  info   Hörproben: X5_Ton_ruhig.wav, X5_Ton_sturm.wav (je 20 s)
+
+6h2 Ton des Wetters (Wetter W4)
+  ok     W4 Prüfstein 1: Regen (60 %) und Hagel hörbar gegen still bei gleichem Wind, gleich bei gleichem Saatwert: Regen +23,3 dB, Hagel +19,4 dB, Spitze 0,24  [≥ 6 dB, ≥ 6 dB, ≤ 1]
+  ok     W4 Prüfstein 2: Donner nach dem Weg des Schalls (1,7 km: 5 s): RMS 3–5 s 0,0037, 5–7 s 0,3472 (× 94,7), Donner 1  [× > 4]
+  ok     W4 Prüfstein 3: Regeln – 30 mm/h voller Regen ohne Möwen, Schnee dämpft den Wind, ohne Wetter unverändert: Regen 1,00, Möwen 0,00; Wind im Schnee 4,0 gegen 6,0 m/s  [ja]
+  info   Hörprobe: W4_Ton_Gewitter.wav (20 s: Regen 75 %, Donner in 0,9, 4,5 und 12 km)
+
+6i Vergleich (Y1)
+  ok     Y1 Prüfstein 1: Datei der Vergleiche – Szenarien mit Archiv, Ansichten, Grenzen, Schlüssel einmal: 3 Vergleiche, 168 Bilder je Seite  [≥ 1, 0 Fehler]
+  info   Vergleich ruhig_sturm: Ruhiger Tag und Sturmflut · ruhig | sturm · hochwasser 2026-10-30T15:00:00Z | hochwasser 2026-10-25T12:00:00Z · 67 Bilder
+  info   Vergleich sturm_seegang: Sturmflut ohne und mit Seegang · sturm | seegang · zeit 2026-10-25T12:20:00Z | uhrzeit · 49 Bilder
+  info   Vergleich sturm_xaver: Sturmflut 2026 und Xaver 2013 · sturm | xaver · scheitel | scheitel · 52 Bilder
+  ok     Y1 Prüfstein 2: Ausrichtung – Hochwasser nächst der Zeit, gleiche Uhrzeit um ganze Tage, Scheitel am Ende der Reihe, Bereich beschnitten: HW 2026-10-30T14:50:00Z|2026-10-25T12:20:00Z, Uhrzeit B 2026-10-25T12:20:00Z, Scheitel 2026-10-30T14:50:00Z|2026-10-25T23:45:00Z mit 52 Bildern bis +0:15 h, HW ohne Zeit B 2026-10-25T12:20:00Z  [wie erdacht]
+  ok     Y1 Prüfstein 3: Mappe hin und zurück – Index, Bilder (voll und halb), Sonden mit Lücken, Bezug, Vorschau: 13 Bilder, 2 Sonden, Bild 4 B 960 px (halb 480 px), JPEG gegen Vorlage 2,34/255  [wie geschrieben, < 3/255]
+  ok     Y1 Prüfstein 4: Spieler ohne Fenster – Schieber, nebeneinander, im Wechsel, Bild sichern in der Größe der Mappe, Grenzen der Folge: beide Themen  [0 Fehler]
+  info   Bilder: Y1_Spieler_Labor.png, Y1_Spieler_Nautik.png, Y1_Spieler_Nebeneinander.png (gemalte Probe)
+
+6j Regler (Y2)
+  ok     Y2 Prüfstein 1: Werte – Aufruf --regler, Grenzen (× 0–3, ±180°, −1 bis +3 m, 0 bis +1,5 m), Text, am Rand = Aufschlag + Meeresspiegel: Wind × 2,0 · Wind +30° · Aufschlag +1,50 m · Meeresspiegel +0,5 m; begrenzt Wind × 3,0 · Wind −180° · Aufschlag −1,00 m · Meeresspiegel +1,5 m  [wie gesetzt]
+  ok     Y2 Prüfstein 2: Pult – Stellen meldet genau die Werte, Zurück auf ERA5, Anzeige ohne und mit Live-Lauf, beide Themen: ohne Fehler  [0 Fehler]
+  ok     Y2 Prüfstein 3: Arbeitsbereich Labor (Regler, Zeit, Sonden; Strg 5), Befehle Live-Lauf starten und Regler zurück: [sonden, regler, zeit], ctrl 5  [vorhanden]
+  info   Bilder: Y2_Reglerpult_Labor.png, Y2_Reglerpult_Nautik.png, Y2_Reglerpult_ohne_Live.png
+
+6k Ein Jahr in einer Minute (Y3)
+  ok     Y3 Prüfstein 1: Schlüssel jahr.* – Szenarien mit Archiv, Ansicht, Kasten, Profil, Dauer je Abschnitt, Hinweis: 3 Abschnitte (morpho, morpho2, morphosturm), Ordner docs\jahr  [0 Fehler]
+  ok     Y3 Prüfstein 2: Mappe hin und zurück – Gitter, 3 Abschnitte, 365 Tage, Bilder auf 0,5 mm, Zelle ohne Boden, Grund, Kennung: 27 Bilder, größter Fehler 0,4993 mm, 0,3 kB je Bild  [0 Fehler, ≤ 0,5 mm]
+  ok     Y3 Prüfstein 3: Zeitplan – eine Minute mit 24, 24, 12 s (Tag 180 bei 24 s, 360 bei 48 s, 365 bei 60 s), umkehrbar; ohne Angabe nach Tagen: genau  [± 10⁻⁹]
+  ok     Y3 Prüfstein 4: Ansicht ohne Fenster – Zwischenbild = Mittel, Profil = Grund + Änderung, Farben, Linie der Schwelle (Kreis 300 m), Schritte, Bild sichern: beide Themen; Linie 1884 m gegen 1885 m  [0 Fehler; Linie ± 3 %]
+  info   Bilder: Y3_Jahr_Labor.png, Y3_Jahr_Nautik.png, Y3_Jahr_Hoehe.png (gemalte Probe)
+  ok     Y3 Prüfstein 5: Menü Labor › Ein Jahr in einer Minute (Strg Umschalt J): Ein Jahr in einer Minute …, ctrl shift J  [vorhanden]
+
+6l Tidenkalender (Z1)
+  ok     Z1 Prüfstein 1: Schlüssel gezeiten.* – Ort mit Lage, Bezug, Prüfpegel, Szenarien mit Archiv, Hinweis mit „nicht zur Navigation“: Anleger Hooge, Bezug PELLWORM_ANLEGER, Prüfung WITTDÜN, Modell [morpho, morpho2, ruhig], Datei Hooge.gezeiten  [0 Fehler]
+  ok     Z1 Prüfstein 2: Vorhersage – gleich Harmonik.Ergebnis.wert, reine M2 (Periode 12,42 h, Höhe f·A), Spring und Nipp alle 14,77 Tage, je Tag 3–4 Hoch- und Niedrigwasser: 0,0e+00 m; Periode ± 0,8 s; 12 Gänge  [≤ 1e-9 m; ± 1 min; ± 1 mm; ± 0,01 d]
+  ok     Z1 Prüfstein 3: Mondphasen gegen veröffentlichte Zeiten (Neu- und Vollmond 2026/2027, Ephemeride des Kerns): 5 Phasen, höchstens 0,6 min daneben  [± 2 min]
+  ok     Z1 Prüfstein 4: Kalender ohne Fenster – Tafel hin und zurück, heute, acht Wochen, Mondphasen, blättern, Bild und Liste sichern: beide Themen  [0 Fehler]
+  info   Bilder: Z1_Kalender_Labor.png, Z1_Kalender_Nautik.png (gemalte Probe)
+  ok     Z1 Prüfstein 5: Menü Begleiter › Tidenkalender (Strg Umschalt T): Tidenkalender …, ctrl shift T  [vorhanden]
+
+6m Landunter-Uhr (Z2)
+  ok     Z2 Prüfstein 1: Schlüssel landunter.* – Krone wie die Marke des Kalenders, Landunter darüber, Stürme mit Archiv, Warften der Hallig im Atlas, Wahl, Hinweis: Krone des Sommerdeichs +2,01 m, Fennen nass +2,50 m (Stürme [seegang, xaver]); 11 Warften um Hooge (Backenswarft, Hanswarft, Ipkenswarft, Kirchwarft, Lorenzwarft, Ockelützwarft, Ockenswarft, Pohnswarft, Trinhalligwarf, Volkertswarft, Westerwarft); 2 zur Wahl  [0 Fehler]
+  ok     Z2 Prüfstein 2: Rechnung an reiner M2 – Hochwasser (f·A + Z₀), nötiger Windstau, Zeiten über Krone und Landunter gegen acos-Lösung, Badewanne, Uhr, Band: 6 Hochwasser; Höhe ± 7,1e-10 m; mit +0,90 m über der Krone, mit +1,20 m Landunter, Dauer ± 2 s  [± 1 mm; ± 30 s; 0 Fehler]
+  ok     Z2 Prüfstein 3: PEGELONLINE ohne Netz – Adresse, Antwort deuten (cm über Pegelnull → m NHN, Zeitzone), Windstau = Messung − Gezeit der letzten Stunde: 549 cm → +0,463 m NHN; Windstau +0,370 m aus 1440 Werten  [0 Fehler]
+  ok     Z2 Prüfstein 4: Uhr ohne Fenster – zwei Bezüge in der Tafel, Messung (ersetzt) als Mittel, ein Pegel oder keiner erreichbar, Wahl, eigener Wert, ohne Wind, Bild und Kachel: beide Themen  [0 Fehler]
+  info   Bilder: Z2_Landunter_Labor.png, Z2_Landunter_Nautik.png, je eine Kachel, Z2b_Landunter_klein.png (1460 × 780; gemalte Probe)
+  ok     Z2 Prüfstein 5: Menü Begleiter › Landunter-Uhr (Strg Umschalt U): Landunter-Uhr …, ctrl shift U  [vorhanden]
+
+6n Watt-Fenster (Z3)
+  ok     Z3 Prüfstein 1: Schlüssel watt.* – Start und Ziel in der Karte, Zelle, Umkreise, Gehen, Läufe in den Szenen, Hinweis: Westspitze → Japsand (Umkreis 300 m), Karte 7000 × 6000 m in 5 m, Läufe [morpho, morpho2, ruhig], 3 km/h  [0 Fehler]
+  ok     Z3 Prüfstein 2: Fenster an reiner M2 – Beginn und Ende gegen acos-Lösung, keine Überlappung, trocken, Stand der Karte, mit Windstau kürzer, mit viel keins, Licht: 14 Fenster in 7 Tagen, im Mittel 5,63 h; mit +0,30 m 4,75 h; mit +1,00 m keins; Grenzen ± 1 s  [0 Fehler]
+  ok     Z3 Prüfstein 3: Datei des Wegs hin und zurück – Start, Ziel, Sattel, Schwellen, Weg, Ereignisse, Kopf; Höhen (16 Bit, mm, Süden unten, leer) und Land: 85 Punkte, 2 Ereignisse, Höhen 120 × 80 ± 0,5 mm, 9 leer  [0 Fehler]
+  ok     Z3 Prüfstein 4: Ansicht ohne Fenster – Quellen, Messung (ersetzt) als Mittel, einer oder keiner erreichbar, eigener Wert, Woche, mit Windstau kürzer, Bild, Kachel: beide Themen, 14 Fenster in der Woche  [0 Fehler]
+  info   Bilder: Z3_Watt_Labor.png, Z3_Watt_Nautik.png, je eine Kachel, Z3_Watt_klein.png (1460 × 780; gemalte Probewelt)
+  ok     Z3 Prüfstein 5: Menü Begleiter › Watt-Fenster (Strg Umschalt W): Watt-Fenster …, ctrl shift W  [vorhanden]
+  info   Weg: Westspitze – Japsand, 4360 m, Sattel +0,09 m, trocken ab -0,51 m, nass ab +0,24 m (gerechnet 2026-11-22T03:04:05.411494200Z)
+
+6o Zu Fuß (FG1, FG2)
+  ok     FG1: Befehle „Zu Fuß gehen / beenden“ (Taste G) und „Kopfbewegung beim Gehen“: Zu Fuß gehen / beenden (G), Kopfbewegung beim Gehen  [beide da, Taste G]
+  ok     FG1: W A S D, Umschalt und die Pfeiltasten gehören der Kamera, G nicht: [left, e, d, a, w, right, s, q, down, up, shift]  [wie gesetzt]
+  ok     FG1: Ansichten zu Fuß (gang = 1), jede in einer Gruppe des Katalogs und mit Augenhöhe über dem Boden (auf einem Deck in m NHN): [fuss_anleger, fuss_hanswarft, fuss_kirchwarft, fuss_westspitze, fuss_landunter, fuss_faehre, fuss_watt]  [mindestens eine, alle im Katalog]
+  ok     FG1: die Person im Manifest (gang.auge, gang.groesse, gang.masse): Auge 1,70 m, Größe 1,80 m, Masse 75 kg  [plausibel]
+  ok     FG2: Befehle „Fahrrad / zu Fuß“ (R), „Mitfahren / absteigen“ (F), „Tafeln der Orte beim Gehen“: Fahrrad / zu Fuß (R), Mitfahren / absteigen (F), Tafeln der Orte beim Gehen  [alle da, Tasten R und F]
+  ok     FG2: R und F gehören keinem anderen Befehl und nicht der Kamera: frei  [frei]
+  ok     FG2: Rad und Reichweiten im Manifest (gang.rad.tempo, gang.rad.auge, gang.bock.reichweite, gang.schiff.reichweite): 5,0 m/s, Auge 1,90 m, Bock 8 m, Schiff 15 m  [plausibel]
+  ok     FG2: Tafel bei Annäherung im Manifest (gang.tafel.naehe, gang.tafel.weg, gang.tafel.dauer): näher als 60 m, Besuch endet ab 100 m, 20 s  [Nähe < Weite, plausibel]
+  ok     FG2 (F330 A): Tafel von „Hanswarft“ – erst in der Nähe, bleibt, geht nach der Dauer, einmal je Besuch, nach der Weite wieder, aus dem Besuch fort, abgeschaltet nie: 2 Tafeln  [alle acht; 2 Tafeln]
+  ok     FG2: Bild der Tafel bei 1080 Zeilen (Pixel), mit Text aus dem Atlas: 520 × 230, Text 274 Zeichen; Kuppe 6,0 m NHN  ·  35 Häuser  [520 × 90 … 330, mit Text]
+  ok     FG3: Wind und Ton beim Gehen im Manifest (gang.wind, gang.ton): an, an  [an oder aus]
+  ok     FG3: die Ansicht „Zu Fuß am Watt“ steht im Katalog und hat eine Vorschau: im Katalog, Vorschau „ruhig 2026-10-30T09:45:00Z“  [beides]
+  ok     FG3: die Böden der Tritte in der Bühne und im Ton sind dieselben, in derselben Folge: [harter Weg, Klinker, Schotter, Gras, Holz, Sand, Watt, Schlick, Wasser, Stein]  [[harter Weg, Klinker, Schotter, Gras, Holz, Sand, Watt, Schlick, Wasser, Stein]]
+  ok     FG3 (F338 A): der Ereignisklang spielt den Tritt auf jedem der zehn Böden, einen unbekannten Boden nicht: 10 Tritte, danach 10, Energie in 1 s 1,0917  [10, 10, über 0]
+  ok     S10d: der Ereignisklang spielt Schwappen, Klatschen und Glucksen (5 m, 2 s): 3 gespielt, Energie 5,3227  [3, über 0]
+
+7 Bilder der Oberfläche
+  info   Bilder Labor: W5_Oberflaeche_Labor.png, W5_Startbild_Labor.png
+  info   Kapiteltafel Labor: X2_Kapiteltafel_Labor.png
+  info   Startseite Labor: X1_Startseite_Labor.png
+  info   Bilder Nautik: W5_Oberflaeche_Nautik.png, W5_Startbild_Nautik.png
+  info   Kapiteltafel Nautik: X2_Kapiteltafel_Nautik.png
+  info   Startseite Nautik: X1_Startseite_Nautik.png
+
+103 Prüfsteine. Alles in Ordnung.

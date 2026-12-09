@@ -1,0 +1,25 @@
+Status_U1_1
+
+>call "C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\tools\bauen.cmd" "C:\Users\Dan40810\Documents\NetBeansProjects"
+[15:32:45,07] Renderer bauen ...
+    [javac] Hinweis: Einige Eingabedateien verwenden nicht gepr?fte oder unsichere Vorg?nge.
+    [javac] Hinweis: Wiederholen Sie die Kompilierung mit -Xlint:unchecked, um Details zu erhalten.
+
+BUILD SUCCESSFUL
+Total time: 2 minutes 13 seconds
+[15:34:59,48] Steuerhaus bauen ...
+    [javac] Hinweis: Einige Eingabedateien verwenden nicht gepr?fte oder unsichere Vorg?nge.
+    [javac] Hinweis: Wiederholen Sie die Kompilierung mit -Xlint:unchecked, um Details zu erhalten.
+
+BUILD SUCCESSFUL
+Total time: 8 seconds
+[15:35:09,30] HalligHooge bauen ...
+
+BUILD SUCCESSFUL
+Total time: 8 seconds
+[15:35:17,75] Abbild und Verknuepfung ...
+[15:35:17,93] 1 Abbild 2.8.1 ...
+[15:35:24,20] 2 Verknuepfung auf dem Desktop ...
+[15:35:24,72] Fertig: C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\dist\abbild\HalligHooge\HalligHooge.exe
+           Verknuepfung "HalligHooge" auf dem Desktop.
+[15:35:24,73] Fertig: C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\dist\HalligHooge.jar und dist\abbild\HalligHooge\HalligHooge.exe

@@ -1,0 +1,31 @@
+Status_U1_5
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -jar dist\HalligHooge.jar --szenen src\szenen\Hooge.szenen --manifest src\szenen\U1_Probe.steuerhaus --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U1_probe.properties" --szenario ruhig --sekunden 20 --erwarte menue=false,einblendung.alle=false,einblendung.wirksam=
+Steuerhaus: Prüfstein 1: Startbild nach 0,88 s (seit Start der JVM)
+Steuerhaus: Prüfstein 7: 193 Befehle, keine Taste doppelt oder bei der Kamera
+HalligHooge: Bühne offen nach 2,7 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Einblendungen, Maß 1.25; Ortsnamen: 50 von 90 aus C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\daten\gebiet\orte.txt
+Steuerhaus: Regie: 8 Regiebücher [Ein Tag auf Hooge, Landunter an der Hanswarft, Xaver, 5./6. Dezember 2013, Strömung, Was das Wasser trägt, Luft über dem Watt, Hooge, Seegang], 12 Fahrten, 9 Lesezeichen
+Steuerhaus: Ton: Wind 0,0 m/s von 0°, Brandung 0,00, nah 0,00, Tag 0,00, Möwen 0,00, Plätschern 0,00, Rufe bisher 0
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Steuerhaus: Ton: Wind 0,0 m/s von 0°, Brandung 0,00, nah 0,00, Tag 0,00, Möwen 0,00, Plätschern 0,00, Rufe bisher 0
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+  FEHLT  Prüfstein 4: kein Szenario, Bild 1115 × 725: 0,0 Bilder/s, 0,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 20 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Einblendungen: [], zuletzt 0 Kacheln im Bild, 50 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+         Längstes Bild der Bildschleife: 0,00 s
+  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=ruhig, ansicht=westspitze, thema=nautik, arbeitsbereich=steuern, links=true, rechts=true, unten=true, rechts.mass=320, menue=false, einblendung.alle=false, einblendung.teile=uhr+kompass+massstab+minikarte+orte+legende, einblendung.wirksam=, kacheln=0}  [wie erwartet: {menue=false, einblendung.alle=false, einblendung.wirksam=}]
+Steuerhaus: Ton: Wind 0,0 m/s von 0°, Brandung 0,00, nah 0,00, Tag 0,00, Möwen 0,00, Plätschern 0,00, Rufe bisher 0
+Flotte: Netz trawler.netz – 32692 Dreiecke, Atlas 3072 × 3072
+Flotte: trawler fischt (t 199800 s)
+Bühne: langes Bild 2,75 s bei 2026-10-30T07:30:00.000060081Z: vorher 0,032 s, zu 0,083 s (Stände 0,047 s, Rest 0,036 s), Auflagen 0,000 s, Karte 2,631 s; Speicherbereinigung im Bild 0,06 s
+Steuerhaus: Prüfstein 1: erstes Bild des Szenarios 27,16 s nach dem Start der App, 27,97 s seit Start der JVM
+Steuerhaus: Einstellungen gespeichert in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U1_probe.properties
