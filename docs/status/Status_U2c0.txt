@@ -1,0 +1,101 @@
+Lauf U2c0 (ERA5 fuer Sylt), gestartet 09.12.2026 22:41:52,71
+
+--- 1 Hooges GRIB kopieren
+kopiert  era5_cds\202610.grib
+kopiert  era5_cds\201312.grib
+kopiert  era5_cds_schub\202610.grib
+kopiert  era5_cds_schub\201312.grib
+kopiert  era5_cds_seegang\202610.grib
+kopiert  era5_cds_seegang\201312.grib
+kopiert  era5_cds_luft\202610.grib
+bei Hooge nicht da: era5_cds_luft\201312.grib
+kopiert  era5_cds_boee\202610.grib
+kopiert  era5_cds_boee\201312.grib
+
+--- 2 laden (Climate Data Store)
+
+[09.12.2026 22:42:14,73] Start  era5_cds 202607
+era5_cds               schelf            1 Dateien       0 kB (+1 ohne Größe)  [0 s]
+    202607.grib: Auftrag f8d7682c-7bbf-4b03-9fe4-a6e1c5690d22 im Climate Data Store, Zustand accepted
+    202607.grib: accepted -> running nach 30 s
+    202607.grib: running -> successful nach 159 s
+  [1/1] geladen        202607.grib  31 Tage, 3 Größen, Bereich N 64.5 W -15.5 S 42.5 O 13.5
+
+Summe der bekannten Größen: 0 kB
+Inventar: 12 Dateien, 413.1 MB -> D:\Daten\Sylt\INVENTAR.md
+[09.12.2026 22:45:40,98] Ende   era5_cds 202607  - Exit 0
+
+[09.12.2026 22:45:41,00] Start  era5_cds_schub 202607
+era5_cds_schub         schelf            1 Dateien       0 kB (+1 ohne Größe)  [0 s]
+    202607.grib: Auftrag c75fc4a5-8cff-45db-a001-71adc97b043b im Climate Data Store, Zustand accepted
+    202607.grib: accepted -> running nach 20 s
+    202607.grib: running -> successful nach 218 s
+  [1/1] geladen        202607.grib  31 Tage, 3 Größen, Bereich N 64.5 W -15.5 S 42.5 O 13.5
+
+Summe der bekannten Größen: 0 kB
+Inventar: 13 Dateien, 459.9 MB -> D:\Daten\Sylt\INVENTAR.md
+[09.12.2026 22:50:10,42] Ende   era5_cds_schub 202607  - Exit 0
+
+[09.12.2026 22:50:10,44] Start  era5_cds_seegang 202607
+era5_cds_seegang       bucht             1 Dateien       0 kB (+1 ohne Größe)  [0 s]
+    202607.grib: Auftrag 481d5d29-1c74-4f79-acba-ef1fa7bcabf7 im Climate Data Store, Zustand accepted
+    202607.grib: accepted -> running nach 13 s
+    202607.grib: running -> successful nach 281 s
+  [1/1] geladen        202607.grib  31 Tage, 12 Größen, Bereich N 56.5 W 5.5 S 52.5 O 9.75
+
+Summe der bekannten Größen: 0 kB
+Inventar: 14 Dateien, 461.8 MB -> D:\Daten\Sylt\INVENTAR.md
+[09.12.2026 22:55:16,48] Ende   era5_cds_seegang 202607  - Exit 0
+
+[09.12.2026 22:55:16,50] Start  era5_cds_luft 202607
+era5_cds_luft          bucht             1 Dateien       0 kB (+1 ohne Größe)  [0 s]
+    202607.grib: Auftrag 4bce4b4f-f7e5-487c-9462-03c0bf43b6e6 im Climate Data Store, Zustand accepted
+    202607.grib: accepted -> running nach 19 s
+    202607.grib: running -> successful nach 462 s
+  [1/1] geladen        202607.grib  31 Tage, 9 Größen, Bereich N 56.5 W 5.5 S 52.5 O 9.75
+
+Summe der bekannten Größen: 0 kB
+Inventar: 15 Dateien, 466.5 MB -> D:\Daten\Sylt\INVENTAR.md
+[09.12.2026 23:03:27,05] Ende   era5_cds_luft 202607  - Exit 0
+
+[09.12.2026 23:03:27,07] Start  era5_cds_boee 202607
+era5_cds_boee          bucht             1 Dateien       0 kB (+1 ohne Größe)  [0 s]
+    202607.grib: Auftrag 6ea12d4d-a5c7-478d-9dcd-7f01baacc2d0 im Climate Data Store, Zustand accepted
+    202607.grib: accepted -> running nach 23 s
+    202607.grib: running -> successful nach 108 s
+  [1/1] geladen        202607.grib  31 Tage, 1 Größen, Bereich N 56.5 W 5.5 S 52.5 O 9.75
+
+Summe der bekannten Größen: 0 kB
+Inventar: 16 Dateien, 467.0 MB -> D:\Daten\Sylt\INVENTAR.md
+[09.12.2026 23:05:38,31] Ende   era5_cds_boee 202607  - Exit 0
+
+[09.12.2026 23:05:38,34] Start  era5_cds_luft 201312
+era5_cds_luft          bucht             1 Dateien       0 kB (+1 ohne Größe)  [0 s]
+    201312.grib: Auftrag e71bc341-3b06-4472-a195-ff1e41f4ca80 im Climate Data Store, Zustand accepted
+    201312.grib: accepted -> running nach 31 s
+    201312.grib: running -> successful nach 522 s
+  [1/1] geladen        201312.grib  31 Tage, 9 Größen, Bereich N 56.5 W 5.5 S 52.5 O 9.75
+
+Summe der bekannten Größen: 0 kB
+Inventar: 17 Dateien, 471.7 MB -> D:\Daten\Sylt\INVENTAR.md
+[09.12.2026 23:14:51,40] Ende   era5_cds_luft 201312  - Exit 0
+
+--- Bestand in D:\Daten\Sylt\wetter (Name, Bytes)
+  da     era5_cds\202607.grib  46724688
+  da     era5_cds\202610.grib  46724688
+  da     era5_cds\201312.grib  46724688
+  da     era5_cds_schub\202607.grib  46724688
+  da     era5_cds_schub\202610.grib  46724688
+  da     era5_cds_schub\201312.grib  46724688
+  da     era5_cds_seegang\202607.grib  1928448
+  da     era5_cds_seegang\202610.grib  1928448
+  da     era5_cds_seegang\201312.grib  1928448
+  da     era5_cds_luft\202607.grib  4672320
+  da     era5_cds_luft\202610.grib  4672320
+  da     era5_cds_luft\201312.grib  4672320
+  da     era5_cds_boee\202607.grib  535680
+  da     era5_cds_boee\202610.grib  535680
+  da     era5_cds_boee\201312.grib  535680
+
+Alle 15 Dateien da.
+ENDE 09.12.2026 23:14:51,54

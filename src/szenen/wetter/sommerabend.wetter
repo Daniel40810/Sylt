@@ -1,0 +1,16 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – Sylt Werkbuch 2, U3 (F45 A)
+# Der Sommerabend am Roten Kliff, 20.07.2026 ab 12:00 UTC, nach ERA5 vor Kampen (8,25° O, 54,95° N, stündlich): mittags
+# Haufenwolken (5–5,5 Achtel), ab 14 UTC klart es auf, ab 19 UTC wolkenlos; 18 °C, Wind 9–10 m/s aus Nordwest bis Nordnordwest,
+# 1 021–1 023 hPa. Den Wind im Bild gibt der Lauf (ERA5). Gelesen von Sylt.szenen:
+# szenario.sommerabend.wetter = datei wetter\sommerabend.wetter. Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Kampen (Sylt)
+# Jahreszeit: SOMMER
+# Quelle: APP
+Szenario: Sommerabend am Roten Kliff
+Beginn: 12:00
+Zeitraffer: 100
+Schritt: 2 | AUFKLAREND | Haufenwolken über der See, frischer Nordwest | WIND=9 DIRECTION=325 COVER=5.5 HIGH=0.2 CLOUD=0 FOG=0 TEMPERATURE=18 HUMIDITY=63 VISIBILITY=30 PRESSURE=1021 | Aussen1
+Schritt: 2 | AUFKLAREND | Es klart auf | WIND=8.7 COVER=3 TEMPERATURE=18 HUMIDITY=73 PRESSURE=1021.5 | Aussen1
+Schritt: 3 | KLAR | Klarer Nachmittag, Wind aus Nordnordwest | WIND=9.7 DIRECTION=327 COVER=1.8 HIGH=0.1 TEMPERATURE=18 HUMIDITY=77 PRESSURE=1022 | Aussen1
+Schritt: 5 | KLAR | Wolkenloser Sommerabend | WIND=9 DIRECTION=343 COVER=0.2 HIGH=0.1 TEMPERATURE=17.8 HUMIDITY=77 PRESSURE=1022.6 | Aussen1
+Schritt: 12 | KLAR | Klare Nacht | WIND=7.7 DIRECTION=350 COVER=0.5 TEMPERATURE=16.9 HUMIDITY=79 PRESSURE=1023.4 | Aussen1

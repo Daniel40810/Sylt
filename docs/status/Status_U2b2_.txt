@@ -1,0 +1,103 @@
+Lauf U2b2 (Sylt 2: Luftbild, Haeuser, Gestalt, Gehoelz), gestartet 09.12.2026 22:03:47,15
+[09.12.2026 22:03:47,17] Start  0 HalligHooge schliessen
+[09.12.2026 22:03:50,68] Ende   0 HalligHooge schliessen  - Exit 0
+Renderer.jar vorher: 84486413 Bytes  09.12.2026 21:27
+[09.12.2026 22:03:50,71] Start  1 bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[09.12.2026 22:06:29,91] Ende   1 bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+Renderer.jar neu:     84489694 Bytes  09.12.2026 22:06
+[09.12.2026 22:07:02,68] Start  2a Hooge, Schritte luftbild und gestalt mit dem alten Jar
+[09.12.2026 22:07:45,09] Ende   2a Hooge, Schritte luftbild und gestalt mit dem alten Jar  - Exit 0
+[09.12.2026 22:07:45,13] Start  2b Hooge, Schritte luftbild und gestalt mit dem neuen Jar
+[09.12.2026 22:08:15,86] Ende   2b Hooge, Schritte luftbild und gestalt mit dem neuen Jar  - Exit 0
+[09.12.2026 22:08:15,88] Start  2c Vergleich luftbild alt gegen neu
+[09.12.2026 22:08:16,48] Ende   2c Vergleich luftbild alt gegen neu  - Exit 0
+[09.12.2026 22:08:16,48] Start  2c Vergleich gestalt alt gegen neu
+[09.12.2026 22:08:18,66] Ende   2c Vergleich gestalt alt gegen neu  - Exit 0
+[09.12.2026 22:08:18,67] Start  2c Vergleich bau alt gegen neu
+[09.12.2026 22:08:18,91] Ende   2c Vergleich bau alt gegen neu  - Exit 0
+[09.12.2026 22:08:18,92] Start  3 Aufbereitung Sylt: luftbild, gebaeude, gestalt, gehoelz
+[09.12.2026 22:11:49,44] Ende   3 Aufbereitung Sylt: luftbild, gebaeude, gestalt, gehoelz  - Exit 0
+[09.12.2026 22:11:49,44] Start  4 u2b2_pruefung.py
+[09.12.2026 22:11:50,61] Ende   4 u2b2_pruefung.py  - Exit 0
+
+Exit: 2 Hooge alt gegen neu 0, 3 Aufbereitung 0, 4 Pruefung 0
+--- 2 Hooge
+  Bänder B04, B03, B02; 41377 Paare; d linear: g = 0,149 / 0,164 / 0,138, Rest 21,3 / 14,6 / 21,7 %; d sRGB: g = 0,285 / 0,316 / 0,314, Rest 29,9 / 24,3 / 36,4 %; gilt linear
+  46 Kacheln zu 500 m (92.0 MB), 131 Fethinge, 426 Gräben, 117 Priele, 323 Wege; Körper: 46 Lahnungen (14308 Pfähle), 45 Steinbuhnen, 9 Anleger und Stege, 15 Brücken mit Deck (von 43 in OSM), 198304 Dreiecke; Prüfstein 7: Mittellinie der Gräben im Wasser 99.9 %; Prüfstein 11: Fethinge zu 100.0 % Wasser (unter 90 %: 0); Prüfstein 14: Fuß der Pfähle 0.30 m unter dem Gelände
+  Bänder B04, B03, B02; 41377 Paare; d linear: g = 0,149 / 0,164 / 0,138, Rest 21,3 / 14,6 / 21,7 %; d sRGB: g = 0,285 / 0,316 / 0,314, Rest 29,9 / 24,3 / 36,4 %; gilt linear
+  46 Kacheln zu 500 m (92.0 MB), 131 Fethinge, 426 Gräben, 117 Priele, 323 Wege; Körper: 46 Lahnungen (14308 Pfähle), 45 Steinbuhnen, 9 Anleger und Stege, 15 Brücken mit Deck (von 43 in OSM), 198304 Dreiecke; Prüfstein 7: Mittellinie der Gräben im Wasser 99.9 %; Prüfstein 11: Fethinge zu 100.0 % Wasser (unter 90 %: 0); Prüfstein 14: Fuß der Pfähle 0.30 m unter dem Gelände
+A D:\Daten\Sylt\_probe\hooge\luftbild_alt: 19 Dateien, 68001268 Bytes
+B D:\Daten\Sylt\_probe\hooge\luftbild: 19 Dateien, 68001268 Bytes
+19 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.
+A D:\Daten\Sylt\_probe\hooge\gestalt_alt: 49 Dateien, 92004594 Bytes
+B D:\Daten\Sylt\_probe\hooge\gestalt: 49 Dateien, 92004594 Bytes
+49 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.
+A D:\Daten\Sylt\_probe\hooge\bau_alt: 1 Dateien, 28575680 Bytes
+B D:\Daten\Sylt\_probe\hooge\bau: 1 Dateien, 28575680 Bytes
+1 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.
+--- 3 Aufbereitung
+  luftbild.dop = Sylt\DOP20
+Schritt luftbild
+  DOP20: 94 von 258 Kacheln im Gebiet 448000 6080000 462000 6097000
+  Eichklassen: 4 5 10 12
+  94 Kacheln DOP20 aus D:\Daten\Sylt\DOP20, Eichung gegen S2B_32UMF_20260501_0_L2A
+  Bänder B04, B03, B02; 359602 Paare; d linear: g = 0,174 / 0,169 / 0,152, Rest 38,7 / 31,5 / 35,1 %; d sRGB: g = 0,393 / 0,386 / 0,362, Rest 37,2 / 32,2 / 42,3 %; gilt linear
+  Klasse 1 Watt: Albedo trocken 0,111 / 0,104 / 0,085, 12030851 Pixel
+  Klasse 2 Sand: Albedo trocken 0,153 / 0,147 / 0,123, 3880152 Pixel
+  Klasse 4 Salzwiese: Albedo trocken 0,069 / 0,069 / 0,048, 4081720 Pixel
+  Klasse 5 Deich: Albedo trocken 0,074 / 0,075 / 0,052, 217187 Pixel
+  Klasse 6 Warft und Bebauung: Albedo trocken 0,081 / 0,082 / 0,064, 8180049 Pixel
+  Klasse 7 Wasser: Albedo trocken 0,042 / 0,045 / 0,033, 12547276 Pixel
+  Klasse 8 Deckwerk und Lahnung: Albedo trocken 0,103 / 0,099 / 0,081, 11338 Pixel
+  Klasse 9 Düne: Albedo trocken 0,123 / 0,119 / 0,098, 1170846 Pixel
+  Klasse 10 Heide: Albedo trocken 0,073 / 0,071 / 0,051, 14305311 Pixel
+  Klasse 11 Kliff: Albedo trocken 0,125 / 0,117 / 0,093, 32386 Pixel
+  Klasse 12 Wiese: Albedo trocken 0,069 / 0,073 / 0,048, 22202913 Pixel
+  Klasse 13 Gehölz: Albedo trocken 0,053 / 0,061 / 0,039, 2339971 Pixel
+  Schritt luftbild in 123,9 s.
+Schritt gebaeude
+  CityGML: 65 Dateien, 14291 Häuser, Bezug urn:adv:crs:ETRS89_UTM32*DE_DHHN2016_NH
+  3930 Häuser aus 65 Dateien (3930 im Gebiet gelesen), 129210 Dreiecke, 0 Flächen verworfen, 30 innere Ringe weggelassen; OSM: 2308 von 2423 Gebäuden getroffen; Ecken gegen Gelände: Mittel 0.39 m, größte 5.69 m; Dächer: 774 flach, 47 Reet ohne Messung (Vorgabe), 27 der Farbe nach Ziegel (als Ziegel geführt); 354 Zwerchgiebel; Brücken des LoD2 ausgelassen (K5): 1 [DESH3A0900001ggS (way/32916909)]
+  Schritt gebaeude in 35,0 s.
+Schritt gestalt
+  75 Kacheln zu 500 m (150.0 MB), 33 Fethinge, 0 Gräben, 5 Priele, 1491 Wege; Körper: 39 Lahnungen (8324 Pfähle), 10 Steinbuhnen, 0 Anleger und Stege, 4 Brücken mit Deck (von 12 in OSM), 94712 Dreiecke; Prüfstein 7: Mittellinie der Gräben im Wasser NaN %; Prüfstein 11: Fethinge zu 96.6 % Wasser (unter 90 %: 2); Prüfstein 14: Fuß der Pfähle 0.30 m unter dem Gelände
+  Schritt gestalt in 3,2 s.
+Schritt gehoelz
+  bDOM D:\Daten\Sylt\bDOM, DOP20 D:\Daten\Sylt\DOP20; Häuser 3930, Gestalt 75 Kacheln
+  21 Kacheln, 74211 Gehölze (Esche 13902, Schwarzerle 44, Eberesche 10104, Salweide 217, Holunder 22903, Hundsrose 27041); Prüfstein 17 (Daten): Pflanzen ≥ 2 m unter einer Krone 97.3 %, Krone ohne Pflanze 11.4 %
+  Schritt gehoelz in 47,0 s.
+Fertig in 209,2 s.
+--- 4 Pruefung
+  info   Eichung: Bänder B04, B03, B02; 359602 Paare; d linear: g = 0,174 / 0,169 / 0,152, Rest 38,7 / 31,5 / 35,1 %; d sRGB: g = 0,393 / 0,386 / 0,362, Rest 37,2 / 32,2 / 42,3 %; gilt linear
+  ok     Paare mit Sentinel-2: 359602  [>= 1000 [G]]
+  ok     eine Zeile je Klasse 1 bis 13: 1 2 3 4 5 6 7 8 9 10 11 12 13  [genau diese]
+  ok     Albedo zwischen 0 und 1 fuer jede Klasse mit Pixeln: Klassen ohne: keine  [alle]
+  info   1 Watt: 0.111 / 0.104 / 0.085, 12.03 km2
+  info   2 Sand: 0.153 / 0.147 / 0.123, 3.88 km2
+  info   4 Salzwiese: 0.069 / 0.069 / 0.048, 4.08 km2
+  info   5 Deich: 0.074 / 0.075 / 0.052, 0.22 km2
+  info   6 Warft und Bebauung: 0.081 / 0.082 / 0.064, 8.18 km2
+  info   7 Wasser: 0.042 / 0.045 / 0.033, 12.55 km2
+  info   8 Deckwerk und Lahnung: 0.103 / 0.099 / 0.081, 0.01 km2
+  info   9 Düne: 0.123 / 0.119 / 0.098, 1.17 km2
+  info   10 Heide: 0.073 / 0.071 / 0.051, 14.31 km2
+  info   11 Kliff: 0.125 / 0.117 / 0.093, 0.03 km2
+  info   12 Wiese: 0.069 / 0.073 / 0.048, 22.20 km2
+  info   13 Gehölz: 0.053 / 0.061 / 0.039, 2.34 km2
+  ok     Kliff: Rot ueber Blau: 0.125 gegen 0.093  [R > B [G]]
+  ok     Heide dunkler als Sand: 0.070 gegen 0.147  [Y(Heide) < Y(Sand) [G]]
+  ok     Wiese: Gruen ueber Rot: 0.073 gegen 0.069  [G > R [G]]
+  info   Bericht: 3930 Häuser aus 65 Dateien (3930 im Gebiet gelesen), 129210 Dreiecke, 0 Flächen verworfen, 30 innere Ringe weggelassen; OSM: 2308 von 2423 Gebäuden getroffen; Ecken gegen Gelände: Mittel 0.39 m, größte 5.69 m; Dächer: 774 flach, 47 Reet ohne Messung (Vorgabe), 27 der Farbe nach Ziegel (als Ziegel geführt); 354 Zwerchgiebel; Brücken des LoD2 ausgelassen (K5): 1 [DESH3A0900001ggS (way/32916909)]
+  ok     Zahl der Haeuser gegen v1.0 im selben Gebiet: 3930 gegen 3931 (-0.0 %)  [+- 5 % [G]]
+  ok     Boden der Haeuser gegen das Gelaende, Mittel an den Ecken: 0.39 m, groesste 5.69 m  [<= 0,5 m [G]]
+  ok     Kacheln: 75  [> 0]
+  ok     nur bekannte Arten (keine vorlaeufigen 9 oder 99): fremd: keine  [keine]
+  ok     Wiese traegt die Art Fenne: 468.8 ha  [> 0]
+  ok     Wege: 38.3 ha  [> 0]
+  info   Flaeche je Art (ha): ohne Art 1152.4 | Fenne (Wiese) 468.8 | Salzwiese 34.3 | Deich 0.0 | Warft 174.7 | Deckwerk 0.1 | Priel 0.2 | Fething 6.2 | Asphalt 20.5 | Klinker 7.7 | Schotter 5.5 | Beton 0.5 | Grasweg 3.5 | Holz 0.5
+  info   Bruecken: Decks der Brücken (seit K5, Werkbuch HalligHooge 184): 4 von 12 Brücken in OSM liegen über einer Senke ab 0.3 m; Linie vom Rand der Rampe zum Rand der Rampe, Hö
+  ok     Gehoelze: 74211  [> 0]
+  info   Werte: kacheln = 21, gehoelze = 74211, hoch = 9728577, hoch_bedeckt = 9467744, krone = 14436500, krone_leer = 1640662, zelle = 0.40
+13 Pruefsteine. Alles in Ordnung.
+
+ENDE 09.12.2026 22:11:51,01

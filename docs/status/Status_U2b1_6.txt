@@ -1,0 +1,21 @@
+Status_U2b1_6
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Djava.awt.headless=true -Xmx4g -cp "C:\Users\Dan40810\Documents\NetBeansProjects\Renderer\dist\Renderer.jar;tools\klassen" U2Klassen D:\Daten\Sylt\gebiet daten\kliff\kante.csv docs\status\Status_U2b1
+U2Klassen – Sylt 2, U2b1: Rauheitsklassen von D:\Daten\Sylt\gebiet
+1 Liste der Klassen
+  ok     13 Klassen, 9–13 Düne, Heide, Kliff, Wiese, Gehölz: Watt (n 0.020) · Sand (n 0.022) · Fenne (n 0.030) · Salzwiese (n 0.035) · Deich (n 0.030) · Warft und Bebauung (n 0.060) · Wasser (n 0.025) · Deckwerk und Lahnung (n 0.035) · Düne (n 0.030) · Heide (n 0.040) · Kliff (n 0.035) · Wiese (n 0.032) · Gehölz (n 0.080)  [genau so]
+2 Flächen in G3 (Stufe 1 m)
+  info   Fläche je Klasse: Watt 12,03 km² · Sand 3,88 km² · Fenne 0,00 km² · Salzwiese 4,08 km² · Deich 0,22 km² · Warft und Bebauung 8,18 km² · Wasser 12,55 km² · Deckwerk und Lahnung 0,01 km² · Düne 1,17 km² · Heide 14,31 km² · Kliff 0,03 km² · Wiese 22,20 km² · Gehölz 2,34 km²
+  ok     Düne kommt vor: 1,17 km²  [≥ 0,01 km² [G]]
+  ok     Heide kommt vor: 14,31 km²  [≥ 0,01 km² [G]]
+  ok     Kliff kommt vor: 0,03 km²  [≥ 0,01 km² [G]]
+  ok     Wiese kommt vor: 22,20 km²  [≥ 0,01 km² [G]]
+  ok     Gehölz kommt vor: 2,34 km²  [≥ 0,01 km² [G]]
+3 Kliff an der Kante von v1.0 (kante.csv)
+  FEHLT  Zeilen von kante.csv mit Kliff zwischen Fuß und Kante (± 5 m), 3074 Zeilen: 68,9 %, mittlere Breite des Kliffs dort 6,2 m  [≥ 90 % [G]]
+4 Nasser Strand an den Querprofilen
+  ok     N 6088000: Klasse 5 m landwärts der Wasserlinie (O 455972): Sand; 30 m seewärts Sand bei -1,26 m NHN  [Sand [G]]
+  ok     N 6089500: Klasse 5 m landwärts der Wasserlinie (O 456615): Sand; 30 m seewärts Sand bei -0,77 m NHN  [Sand [G]]
+  ok     N 6091000: Klasse 5 m landwärts der Wasserlinie (O 457232): Sand; 30 m seewärts Sand bei -0,39 m NHN  [Sand [G]]
+  info   Bilder: docs\status\Status_U2b1_klassen.png (G3, 10 m je Bildpunkt; gelb der Ausschnitt), docs\status\Status_U2b1_kliff.png (600 × 600 m am hohen Kliff, 0,5 m)
+10 Prüfsteine. 1 Verstöße.

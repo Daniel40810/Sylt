@@ -1,0 +1,22 @@
+Status_U2b1_6b: U2Klassen nach F32 A bei Claude, 09.12.2026, auf Kopien der gebackenen Dateien vom Lauf U2b1 (21:32):
+rauheit\1m: die acht Kacheln am Kliff (455-457 x 6087-6091) und zwei bei Westerland; gelaende wie in Status_U2a_3b. Es gelten nur Teil 3 und 4;
+die Flaechen in Teil 2 sind hier unvollstaendig (ganz G3: Status_U2b1_6.txt).
+
+U2Klassen – Sylt 2, U2b1: Rauheitsklassen von D:\Daten\Sylt\gebiet (Kopie)
+1 Liste der Klassen
+  ok     13 Klassen, 9–13 Düne, Heide, Kliff, Wiese, Gehölz: Watt (n 0.020) · Sand (n 0.022) · Fenne (n 0.030) · Salzwiese (n 0.035) · Deich (n 0.030) · Warft und Bebauung (n 0.060) · Wasser (n 0.025) · Deckwerk und Lahnung (n 0.035) · Düne (n 0.030) · Heide (n 0.040) · Kliff (n 0.035) · Wiese (n 0.032) · Gehölz (n 0.080)  [genau so]
+2 Flächen in G3 (Stufe 1 m)
+  info   Fläche je Klasse: Watt 0,00 km² · Sand 0,79 km² · Fenne 0,00 km² · Salzwiese 0,10 km² · Deich 0,01 km² · Warft und Bebauung 2,20 km² · Wasser 2,80 km² · Deckwerk und Lahnung 0,00 km² · Düne 0,72 km² · Heide 1,90 km² · Kliff 0,03 km² · Wiese 1,01 km² · Gehölz 0,43 km²
+  ok     Düne kommt vor: 0,72 km²  [≥ 0,01 km² [G]]
+  ok     Heide kommt vor: 1,90 km²  [≥ 0,01 km² [G]]
+  ok     Kliff kommt vor: 0,03 km²  [≥ 0,01 km² [G]]
+  ok     Wiese kommt vor: 1,01 km²  [≥ 0,01 km² [G]]
+  ok     Gehölz kommt vor: 0,43 km²  [≥ 0,01 km² [G]]
+3 Kliff an der Kante von v1.0 (kante.csv)
+  FEHLT  Zeilen von kante.csv mit einer Wand ab 15 m (1894 von 3074), darin Kliff zwischen Fuß und Kante (± 5 m): 88,3 %  [≥ 90 % [G]]
+  info   alle Zeilen: 68,9 % mit Kliff, mittlere Breite des Kliffs dort 6,2 m
+4 Nasser Strand an den Querprofilen
+  ok     N 6088000: Klasse 5 m landwärts der Wasserlinie (O 455972): Sand; 30 m seewärts Sand bei -1,26 m NHN  [Sand [G]]
+  ok     N 6089500: Klasse 5 m landwärts der Wasserlinie (O 456615): Sand; 30 m seewärts Sand bei -0,77 m NHN  [Sand [G]]
+  ok     N 6091000: Klasse 5 m landwärts der Wasserlinie (O 457232): Sand; 30 m seewärts Sand bei -0,39 m NHN  [Sand [G]]
+10 Prüfsteine. 1 Verstöße.

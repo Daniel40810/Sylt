@@ -1,0 +1,180 @@
+Steuerhaus: Prüfstein 1: Startbild nach 0,73 s (seit Start der JVM)
+Steuerhaus: Prüfstein 7: 92 Befehle, keine Taste doppelt oder bei der Kamera
+Sylt: Bühne offen nach 2,8 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Einblendungen, Maß 1.25; Ortsnamen: 24 von 21 aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet\orte.txt
+Steuerhaus: Regie: 0 Regiebücher [], 0 Fahrten, 0 Lesezeichen
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Bühne: langes Bild 5,93 s bei 2026-07-20T12:00:00Z: vorher 0,002 s, zu 0,348 s (Stände 0,330 s, Rest 0,018 s), Auflagen 0,000 s, Karte 5,576 s; in zu: Lesen 0,00 s (0 Sätze, 0,0 MB, langsamster – 0,00 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s
+Steuerhaus: Prüfstein 1: erstes Bild des Szenarios 13,50 s nach dem Start der App, 14,17 s seit Start der JVM
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,00 m NHN · Wind am Auge 0,0 m/s · 2026-07-20T12:00:00Z
+Bühne:   langes Bild 5,93 s bei 2026-07-20T12:00:00Z: vorher 0,002 s, zu 0,348 s (Stände 0,330 s, Rest 0,018 s), Auflagen 0,000 s, Karte 5,576 s; in zu: Lesen 0,00 s (0 Sätze, 0,0 MB, langsamster – 0,00 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s; Karte danach: Wasser 26,98 ms, Wetter 14,30 ms, Häuser, Kopf 13,63 ms, Gelände, Gestalt 11,83 ms
+         20.07.2026 14:03:07 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 173) · 55,1 Bilder/s · Bus · 72 Bilder in 2 s
+         20.07.2026 14:05:41 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,0 m/s · Zeitraffer 48 (gewollt 100, die Physik schafft 53) · 32,2 Bilder/s · Bus · 88 Bilder in 2 s
+         20.07.2026 14:08:03 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 58,7 Bilder/s · Bus · 87 Bilder in 2 s
+         20.07.2026 14:11:22 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 133) · 35,9 Bilder/s · Bus · 89 Bilder in 2 s
+         20.07.2026 14:14:45 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 55,0 Bilder/s · Bus · 86 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,00 m NHN · Wind am Auge 0,2 m/s · 2026-07-20T12:15:33.236112356Z
+         20.07.2026 14:18:04 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 31,3 Bilder/s · Bus · 66 Bilder in 2 s
+         20.07.2026 14:21:24 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 141) · 33,0 Bilder/s · Bus · 89 Bilder in 2 s
+         20.07.2026 14:24:47 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 58,9 Bilder/s · Bus · 89 Bilder in 2 s
+         20.07.2026 14:28:05 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 30,8 Bilder/s · Bus · 66 Bilder in 2 s
+         20.07.2026 14:31:27 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 143) · 30,3 Bilder/s · Bus · 84 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,00 m NHN · Wind am Auge 0,7 m/s · 2026-07-20T12:32:29.485942364Z
+         20.07.2026 14:34:50 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,8 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 60,4 Bilder/s · Bus · 88 Bilder in 2 s
+         20.07.2026 14:38:07 MESZ · Pegel Kampen +0,00 m NHN · Wind 0,9 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 143) · 30,3 Bilder/s · Bus · 64 Bilder in 2 s
+         20.07.2026 14:41:29 MESZ · Pegel Kampen +0,00 m NHN · Wind 1,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 143) · 31,5 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 14:44:52 MESZ · Pegel Kampen +0,00 m NHN · Wind 1,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 59,2 Bilder/s · Bus · 89 Bilder in 2 s
+         20.07.2026 14:48:09 MESZ · Pegel Kampen +0,00 m NHN · Wind 1,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 30,8 Bilder/s · Bus · 65 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,00 m NHN · Wind am Auge 1,5 m/s · 2026-07-20T12:49:26.309982300Z
+         20.07.2026 14:51:29 MESZ · Pegel Kampen +0,00 m NHN · Wind 1,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 29,5 Bilder/s · Bus · 85 Bilder in 2 s
+         20.07.2026 14:54:51 MESZ · Pegel Kampen +0,00 m NHN · Wind 1,9 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 60,6 Bilder/s · Bus · 88 Bilder in 2 s
+         20.07.2026 14:58:09 MESZ · Pegel Kampen +0,00 m NHN · Wind 2,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 142) · 32,8 Bilder/s · Bus · 65 Bilder in 2 s
+         20.07.2026 15:01:33 MESZ · Pegel Kampen +0,00 m NHN · Wind 2,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 31,9 Bilder/s · Bus · 93 Bilder in 2 s
+         20.07.2026 15:04:54 MESZ · Pegel Kampen +0,00 m NHN · Wind 2,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 58,5 Bilder/s · Bus · 87 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,00 m NHN · Wind am Auge 2,6 m/s · 2026-07-20T13:06:21.903712273Z
+         20.07.2026 15:08:12 MESZ · Pegel Kampen +0,00 m NHN · Wind 2,8 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 141) · 30,5 Bilder/s · Bus · 64 Bilder in 2 s
+         20.07.2026 15:11:32 MESZ · Pegel Kampen +0,00 m NHN · Wind 3,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 31,3 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 15:14:56 MESZ · Pegel Kampen +0,00 m NHN · Wind 3,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 51,1 Bilder/s · Bus · 86 Bilder in 2 s
+         20.07.2026 15:18:15 MESZ · Pegel Kampen +0,00 m NHN · Wind 3,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 148) · 31,1 Bilder/s · Bus · 64 Bilder in 2 s
+         20.07.2026 15:21:37 MESZ · Pegel Kampen +0,00 m NHN · Wind 3,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 31,8 Bilder/s · Bus · 92 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,00 m NHN · Wind am Auge 3,8 m/s · 2026-07-20T13:23:26.173042297Z
+         20.07.2026 15:24:58 MESZ · Pegel Kampen +0,00 m NHN · Wind 4,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 154) · 59,4 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 15:28:19 MESZ · Pegel Kampen +0,00 m NHN · Wind 4,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 152) · 32,7 Bilder/s · Bus · 65 Bilder in 2 s
+         20.07.2026 15:31:37 MESZ · Pegel Kampen +0,00 m NHN · Wind 4,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 148) · 31,7 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 15:34:59 MESZ · Pegel Kampen +0,00 m NHN · Wind 4,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 56,2 Bilder/s · Bus · 89 Bilder in 2 s
+         20.07.2026 15:38:20 MESZ · Pegel Kampen +0,01 m NHN · Wind 4,9 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 153) · 31,0 Bilder/s · Bus · 67 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,01 m NHN · Wind am Auge 5,1 m/s · 2026-07-20T13:40:17.238822222Z
+         20.07.2026 15:41:39 MESZ · Pegel Kampen +0,01 m NHN · Wind 5,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 30,9 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 15:44:58 MESZ · Pegel Kampen +0,01 m NHN · Wind 5,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 60,6 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 15:48:20 MESZ · Pegel Kampen +0,01 m NHN · Wind 5,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 152) · 31,5 Bilder/s · Bus · 66 Bilder in 2 s
+         20.07.2026 15:51:38 MESZ · Pegel Kampen +0,01 m NHN · Wind 5,8 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 31,9 Bilder/s · Bus · 94 Bilder in 2 s
+         20.07.2026 15:55:01 MESZ · Pegel Kampen +0,01 m NHN · Wind 6,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 58,9 Bilder/s · Bus · 92 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,01 m NHN · Wind am Auge 6,2 m/s · 2026-07-20T13:57:09.019412279Z
+         20.07.2026 15:58:23 MESZ · Pegel Kampen +0,01 m NHN · Wind 6,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 34,9 Bilder/s · Bus · 66 Bilder in 2 s
+         20.07.2026 16:01:43 MESZ · Pegel Kampen +0,01 m NHN · Wind 6,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 29,7 Bilder/s · Bus · 88 Bilder in 2 s
+         20.07.2026 16:05:04 MESZ · Pegel Kampen +0,01 m NHN · Wind 6,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 143) · 56,7 Bilder/s · Bus · 89 Bilder in 2 s
+         20.07.2026 16:08:24 MESZ · Pegel Kampen +0,01 m NHN · Wind 6,9 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 152) · 29,6 Bilder/s · Bus · 64 Bilder in 2 s
+         20.07.2026 16:11:41 MESZ · Pegel Kampen +0,01 m NHN · Wind 7,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 31,5 Bilder/s · Bus · 91 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,01 m NHN · Wind am Auge 7,2 m/s · 2026-07-20T14:14:06.478042364Z
+         20.07.2026 16:15:05 MESZ · Pegel Kampen +0,01 m NHN · Wind 7,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 58,7 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 16:18:24 MESZ · Pegel Kampen +0,01 m NHN · Wind 7,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 31,0 Bilder/s · Bus · 64 Bilder in 2 s
+         20.07.2026 16:21:42 MESZ · Pegel Kampen +0,02 m NHN · Wind 7,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 33,1 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 16:25:04 MESZ · Pegel Kampen +0,02 m NHN · Wind 7,8 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 61,5 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 16:28:26 MESZ · Pegel Kampen +0,02 m NHN · Wind 7,9 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 31,8 Bilder/s · Bus · 67 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,02 m NHN · Wind am Auge 8,0 m/s · 2026-07-20T14:30:57.531042337Z
+         20.07.2026 16:31:44 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 30,6 Bilder/s · Bus · 90 Bilder in 2 s
+         20.07.2026 16:35:05 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 57,8 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 16:38:28 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 30,7 Bilder/s · Bus · 66 Bilder in 2 s
+         20.07.2026 16:41:45 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 31,5 Bilder/s · Bus · 88 Bilder in 2 s
+         20.07.2026 16:45:07 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 59,9 Bilder/s · Bus · 94 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,02 m NHN · Wind am Auge 8,5 m/s · 2026-07-20T14:47:53.375302315Z
+         20.07.2026 16:48:30 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 152) · 31,8 Bilder/s · Bus · 67 Bilder in 2 s
+         20.07.2026 16:51:49 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 32,3 Bilder/s · Bus · 88 Bilder in 2 s
+         20.07.2026 16:55:09 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 57,2 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 16:58:33 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 30,9 Bilder/s · Bus · 67 Bilder in 2 s
+         20.07.2026 17:01:52 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 29,5 Bilder/s · Bus · 83 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 8,7 m/s · 2026-07-20T15:04:50.388442278Z
+         20.07.2026 17:05:11 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 56,5 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 17:08:33 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 148) · 36,9 Bilder/s · Bus · 67 Bilder in 2 s
+         20.07.2026 17:11:52 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 31,2 Bilder/s · Bus · 87 Bilder in 2 s
+         20.07.2026 17:15:14 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 61,1 Bilder/s · Bus · 93 Bilder in 2 s
+         20.07.2026 17:18:34 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,8 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 30,4 Bilder/s · Bus · 67 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 8,8 m/s · 2026-07-20T15:21:43.616702318Z
+         20.07.2026 17:21:55 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,8 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 31,7 Bilder/s · Bus · 88 Bilder in 2 s
+         20.07.2026 17:25:16 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,8 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 57,7 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 17:28:37 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,8 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 153) · 30,4 Bilder/s · Bus · 68 Bilder in 2 s
+         20.07.2026 17:31:55 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,9 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 30,4 Bilder/s · Bus · 86 Bilder in 2 s
+         20.07.2026 17:35:17 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,9 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 148) · 56,7 Bilder/s · Bus · 93 Bilder in 2 s
+         20.07.2026 17:38:39 MESZ · Pegel Kampen +0,03 m NHN · Wind 8,9 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 153) · 37,0 Bilder/s · Bus · 69 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 8,9 m/s · 2026-07-20T15:38:39.216942310Z
+         20.07.2026 17:41:58 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 28,9 Bilder/s · Bus · 84 Bilder in 2 s
+         20.07.2026 17:45:17 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 60,2 Bilder/s · Bus · 89 Bilder in 2 s
+         20.07.2026 17:48:39 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 29,7 Bilder/s · Bus · 68 Bilder in 2 s
+         20.07.2026 17:51:58 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,0 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 30,0 Bilder/s · Bus · 84 Bilder in 2 s
+         20.07.2026 17:55:19 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 58,9 Bilder/s · Bus · 92 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 9,1 m/s · 2026-07-20T15:55:35.432492256Z
+         20.07.2026 17:58:42 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 30,0 Bilder/s · Bus · 68 Bilder in 2 s
+         20.07.2026 18:02:02 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 30,0 Bilder/s · Bus · 83 Bilder in 2 s
+         20.07.2026 18:05:21 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 57,3 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 18:08:41 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,1 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 26,7 Bilder/s · Bus · 52 Bilder in 2 s
+         20.07.2026 18:12:04 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 131) · 30,3 Bilder/s · Bus · 73 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 9,2 m/s · 2026-07-20T16:12:27.092052221Z
+         20.07.2026 18:15:24 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 48,6 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 18:18:46 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 152) · 29,8 Bilder/s · Bus · 70 Bilder in 2 s
+         20.07.2026 18:22:06 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 29,2 Bilder/s · Bus · 84 Bilder in 2 s
+         20.07.2026 18:25:25 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 59,5 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 18:28:49 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 30,6 Bilder/s · Bus · 70 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 9,3 m/s · 2026-07-20T16:29:23.977532387Z
+         20.07.2026 18:32:07 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 141) · 30,6 Bilder/s · Bus · 83 Bilder in 2 s
+         20.07.2026 18:35:27 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 57,2 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 18:38:50 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 38,9 Bilder/s · Bus · 72 Bilder in 2 s
+         20.07.2026 18:42:08 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 32,0 Bilder/s · Bus · 82 Bilder in 2 s
+         20.07.2026 18:45:29 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 48,9 Bilder/s · Bus · 94 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,02 m NHN · Wind am Auge 9,4 m/s · 2026-07-20T16:46:17.048422337Z
+         20.07.2026 18:48:53 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 155) · 53,8 Bilder/s · Bus · 75 Bilder in 2 s
+         20.07.2026 18:52:08 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 31,1 Bilder/s · Bus · 82 Bilder in 2 s
+         20.07.2026 18:55:29 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 60,1 Bilder/s · Bus · 93 Bilder in 2 s
+         20.07.2026 18:58:53 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 154) · 35,2 Bilder/s · Bus · 75 Bilder in 2 s
+         20.07.2026 19:02:12 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 31,7 Bilder/s · Bus · 83 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,02 m NHN · Wind am Auge 9,5 m/s · 2026-07-20T17:03:11.456482172Z
+         20.07.2026 19:05:31 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 58,2 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 19:08:56 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 39,0 Bilder/s · Bus · 74 Bilder in 2 s
+         20.07.2026 19:12:14 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 32,7 Bilder/s · Bus · 82 Bilder in 2 s
+         20.07.2026 19:15:34 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 49,0 Bilder/s · Bus · 91 Bilder in 2 s
+         20.07.2026 19:18:58 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 46,0 Bilder/s · Bus · 75 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,02 m NHN · Wind am Auge 9,6 m/s · 2026-07-20T17:20:12.237312317Z
+         20.07.2026 19:22:14 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 143) · 28,5 Bilder/s · Bus · 80 Bilder in 2 s
+         20.07.2026 19:25:36 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 58,3 Bilder/s · Bus · 88 Bilder in 2 s
+         20.07.2026 19:29:00 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 31,2 Bilder/s · Bus · 73 Bilder in 2 s
+         20.07.2026 19:32:20 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 143) · 29,3 Bilder/s · Bus · 76 Bilder in 2 s
+         20.07.2026 19:35:40 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 143) · 55,8 Bilder/s · Bus · 89 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,02 m NHN · Wind am Auge 9,6 m/s · 2026-07-20T17:37:04.744152308Z
+         20.07.2026 19:39:04 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 39,5 Bilder/s · Bus · 77 Bilder in 2 s
+         20.07.2026 19:42:21 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 32,4 Bilder/s · Bus · 79 Bilder in 2 s
+         20.07.2026 19:45:43 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 48,9 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 19:49:05 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 153) · 51,6 Bilder/s · Bus · 79 Bilder in 2 s
+         20.07.2026 19:52:23 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 31,4 Bilder/s · Bus · 79 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,02 m NHN · Wind am Auge 9,7 m/s · 2026-07-20T17:54:00.899862289Z
+         20.07.2026 19:55:44 MESZ · Pegel Kampen +0,02 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 41,2 Bilder/s · Bus · 93 Bilder in 2 s
+         20.07.2026 19:59:07 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 153) · 57,5 Bilder/s · Bus · 77 Bilder in 2 s
+         20.07.2026 20:02:25 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 31,1 Bilder/s · Bus · 78 Bilder in 2 s
+         20.07.2026 20:05:47 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 145) · 58,0 Bilder/s · Bus · 92 Bilder in 2 s
+         20.07.2026 20:09:08 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 131) · 26,4 Bilder/s · Bus · 57 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 9,7 m/s · 2026-07-20T18:10:51.137392282Z
+         20.07.2026 20:12:26 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 128) · 30,8 Bilder/s · Bus · 72 Bilder in 2 s
+         20.07.2026 20:15:49 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,7 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 144) · 46,0 Bilder/s · Bus · 93 Bilder in 2 s
+         20.07.2026 20:19:12 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 153) · 56,6 Bilder/s · Bus · 81 Bilder in 2 s
+         20.07.2026 20:22:29 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 148) · 31,9 Bilder/s · Bus · 74 Bilder in 2 s
+         20.07.2026 20:25:51 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 38,0 Bilder/s · Bus · 95 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 9,6 m/s · 2026-07-20T18:27:46.042912245Z
+         20.07.2026 20:29:13 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 151) · 59,4 Bilder/s · Bus · 78 Bilder in 2 s
+         20.07.2026 20:32:29 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 146) · 30,6 Bilder/s · Bus · 75 Bilder in 2 s
+         20.07.2026 20:35:53 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 148) · 53,1 Bilder/s · Bus · 90 Bilder in 2 s
+         20.07.2026 20:39:13 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 152) · 43,4 Bilder/s · Bus · 77 Bilder in 2 s
+         20.07.2026 20:42:30 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 147) · 31,3 Bilder/s · Bus · 76 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 9,6 m/s · 2026-07-20T18:44:41.720052242Z
+         20.07.2026 20:45:50 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 43,9 Bilder/s · Bus · 90 Bilder in 2 s
+         20.07.2026 20:49:14 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 156) · 55,5 Bilder/s · Bus · 81 Bilder in 2 s
+         20.07.2026 20:52:33 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,6 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 29,9 Bilder/s · Bus · 75 Bilder in 2 s
+         20.07.2026 20:55:50 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 152) · 34,0 Bilder/s · Bus · 93 Bilder in 2 s
+         20.07.2026 20:59:14 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 156) · 59,2 Bilder/s · Bus · 81 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 9,5 m/s · 2026-07-20T19:01:35.365942240Z
+         20.07.2026 21:02:35 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 31,9 Bilder/s · Bus · 75 Bilder in 2 s
+         20.07.2026 21:05:53 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,5 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 56,2 Bilder/s · Bus · 93 Bilder in 2 s
+         20.07.2026 21:09:17 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 154) · 45,7 Bilder/s · Bus · 82 Bilder in 2 s
+         20.07.2026 21:12:37 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 150) · 30,7 Bilder/s · Bus · 75 Bilder in 2 s
+         20.07.2026 21:15:58 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,4 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 148) · 44,9 Bilder/s · Bus · 94 Bilder in 2 s
+Steuerhaus: Regler: Ziel wie gemessen · wirksam Wind × 1,00 +0°, am Rand +0,00 m · Pegel +0,03 m NHN · Wind am Auge 9,3 m/s · 2026-07-20T19:18:29.693592310Z
+         20.07.2026 21:19:20 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 155) · 56,9 Bilder/s · Bus · 82 Bilder in 2 s
+         20.07.2026 21:22:38 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 149) · 30,5 Bilder/s · Bus · 74 Bilder in 2 s
+         20.07.2026 21:26:00 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,3 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 148) · 33,1 Bilder/s · Bus · 95 Bilder in 2 s
+         20.07.2026 21:29:22 MESZ · Pegel Kampen +0,03 m NHN · Wind 9,2 m/s · Zeitraffer 100 (gewollt 100, die Physik schafft 154) · 60,3 Bilder/s · Bus · 82 Bilder in 2 s
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 41,7 Bilder/s, 55,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Einblendungen: [], zuletzt 0 Kacheln im Bild, 24 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+         Längstes Bild der Bildschleife: 5,93 s; langes Bild 5,93 s bei 2026-07-20T12:00:00Z: vorher 0,002 s, zu 0,348 s (Stände 0,330 s, Rest 0,018 s), Auflagen 0,000 s, Karte 5,576 s; in zu: Lesen 0,00 s (0 Sätze, 0,0 MB, langsamster – 0,00 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s; Karte danach: Wasser 26,98 ms, Wetter 14,30 ms, Häuser, Kopf 13,63 ms, Gelände, Gestalt 11,83 ms
+Steuerhaus: Einstellungen gespeichert in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_leuchtturm.properties

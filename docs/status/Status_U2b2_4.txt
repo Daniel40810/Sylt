@@ -1,0 +1,39 @@
+Status_U2b2_4
+
+>python tools\u2b2_pruefung.py D:\Daten\Sylt\gebiet
+u2b2_pruefung - Sylt 2, U2b2: Luftbild, Haeuser, Gestalt, Gehoelz in D:\Daten\Sylt\gebiet
+1 Luftbild (luftbild/albedo.txt)
+  info   Eichung: Bänder B04, B03, B02; 359602 Paare; d linear: g = 0,174 / 0,169 / 0,152, Rest 38,7 / 31,5 / 35,1 %; d sRGB: g = 0,393 / 0,386 / 0,362, Rest 37,2 / 32,2 / 42,3 %; gilt linear
+  ok     Paare mit Sentinel-2: 359602  [>= 1000 [G]]
+  ok     eine Zeile je Klasse 1 bis 13: 1 2 3 4 5 6 7 8 9 10 11 12 13  [genau diese]
+  ok     Albedo zwischen 0 und 1 fuer jede Klasse mit Pixeln: Klassen ohne: keine  [alle]
+  info   1 Watt: 0.111 / 0.104 / 0.085, 12.03 km2
+  info   2 Sand: 0.153 / 0.147 / 0.123, 3.88 km2
+  info   4 Salzwiese: 0.069 / 0.069 / 0.048, 4.08 km2
+  info   5 Deich: 0.074 / 0.075 / 0.052, 0.22 km2
+  info   6 Warft und Bebauung: 0.081 / 0.082 / 0.064, 8.18 km2
+  info   7 Wasser: 0.042 / 0.045 / 0.033, 12.55 km2
+  info   8 Deckwerk und Lahnung: 0.103 / 0.099 / 0.081, 0.01 km2
+  info   9 Düne: 0.123 / 0.119 / 0.098, 1.17 km2
+  info   10 Heide: 0.073 / 0.071 / 0.051, 14.31 km2
+  info   11 Kliff: 0.125 / 0.117 / 0.093, 0.03 km2
+  info   12 Wiese: 0.069 / 0.073 / 0.048, 22.20 km2
+  info   13 Gehölz: 0.053 / 0.061 / 0.039, 2.34 km2
+  ok     Kliff: Rot ueber Blau: 0.125 gegen 0.093  [R > B [G]]
+  ok     Heide dunkler als Sand: 0.070 gegen 0.147  [Y(Heide) < Y(Sand) [G]]
+  ok     Wiese: Gruen ueber Rot: 0.073 gegen 0.069  [G > R [G]]
+2 Haeuser (bau/gebaeude.txt)
+  info   Bericht: 3930 Häuser aus 65 Dateien (3930 im Gebiet gelesen), 129210 Dreiecke, 0 Flächen verworfen, 30 innere Ringe weggelassen; OSM: 2308 von 2423 Gebäuden getroffen; Ecken gegen Gelände: Mittel 0.39 m, größte 5.69 m; Dächer: 774 flach, 47 Reet ohne Messung (Vorgabe), 27 der Farbe nach Ziegel (als Ziegel geführt); 354 Zwerchgiebel; Brücken des LoD2 ausgelassen (K5): 1 [DESH3A0900001ggS (way/32916909)]
+  ok     Zahl der Haeuser gegen v1.0 im selben Gebiet: 3930 gegen 3931 (-0.0 %)  [+- 5 % [G]]
+  ok     Boden der Haeuser gegen das Gelaende, Mittel an den Ecken: 0.39 m, groesste 5.69 m  [<= 0,5 m [G]]
+3 Gestalt (gestalt/*.rg8, 0,5 m je Bildpunkt)
+  ok     Kacheln: 75  [> 0]
+  ok     nur bekannte Arten (keine vorlaeufigen 9 oder 99): fremd: keine  [keine]
+  ok     Wiese traegt die Art Fenne: 468.8 ha  [> 0]
+  ok     Wege: 38.3 ha  [> 0]
+  info   Flaeche je Art (ha): ohne Art 1152.4 | Fenne (Wiese) 468.8 | Salzwiese 34.3 | Deich 0.0 | Warft 174.7 | Deckwerk 0.1 | Priel 0.2 | Fething 6.2 | Asphalt 20.5 | Klinker 7.7 | Schotter 5.5 | Beton 0.5 | Grasweg 3.5 | Holz 0.5
+  info   Bruecken: Decks der Brücken (seit K5, Werkbuch HalligHooge 184): 4 von 12 Brücken in OSM liegen über einer Senke ab 0.3 m; Linie vom Rand der Rampe zum Rand der Rampe, Hö
+4 Gehoelz (bau/gehoelz_pruefung.txt)
+  ok     Gehoelze: 74211  [> 0]
+  info   Werte: kacheln = 21, gehoelze = 74211, hoch = 9728577, hoch_bedeckt = 9467744, krone = 14436500, krone_leer = 1640662, zelle = 0.40
+13 Pruefsteine. Alles in Ordnung.

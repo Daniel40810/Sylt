@@ -1,0 +1,122 @@
+Lauf U3a (Sylt 2: Geruest, Umzug der Daten, erste Bilder), gestartet 09.12.2026 23:46:31,98
+[09.12.2026 23:46:32,01] Start  0a Sylt schliessen
+[09.12.2026 23:46:33,51] Ende   0a Sylt schliessen  - Exit 0
+[09.12.2026 23:46:33,52] Start  0b HalligHooge schliessen
+[09.12.2026 23:46:37,00] Ende   0b HalligHooge schliessen  - Exit 0
+[09.12.2026 23:46:37,02] Start  1a ant jars
+[09.12.2026 23:46:37,95] Ende   1a ant jars  - Exit 0
+[09.12.2026 23:46:37,96] Start  1b ant clean jar
+[09.12.2026 23:46:48,16] Ende   1b ant clean jar  - Exit 0
+dist\Sylt.jar: 1750400 Bytes  09.12.2026 23:46
+lib\Renderer.jar: 84490914 Bytes  09.12.2026 23:46
+[09.12.2026 23:46:48,19] Start  2 orte.py (sylt_szene, aus osm_szene.json)
+[09.12.2026 23:47:09,22] Ende   2 orte.py (sylt_szene, aus osm_szene.json)  - Exit 0
+[09.12.2026 23:47:09,22] Start  3 DatenUmzug nach Sylt\daten
+[09.12.2026 23:47:40,33] Ende   3 DatenUmzug nach Sylt\daten  - Exit 0
+D:\Daten heisst waehrend Probe 4 D:\Daten_U3a
+[09.12.2026 23:47:40,39] Start  4 Probe am_kliff ohne D:\Daten, Menueprobe, erwartet Menueleiste offen und HUD aus
+[09.12.2026 23:48:48,70] Ende   4 Probe am_kliff ohne D:\Daten, Menueprobe, erwartet Menueleiste offen und HUD aus  - Exit 0
+  ohne D:\Daten: ja
+[09.12.2026 23:48:48,73] Start  5 Ansicht am_kliff, 60 s
+[09.12.2026 23:49:54,55] Ende   5 Ansicht am_kliff, 60 s  - Exit 0
+[09.12.2026 23:49:54,55] Start  5 Ansicht treppe, 60 s
+[09.12.2026 23:50:59,62] Ende   5 Ansicht treppe, 60 s  - Exit 0
+[09.12.2026 23:50:59,63] Start  5 Ansicht kliffkante, 60 s
+[09.12.2026 23:52:06,86] Ende   5 Ansicht kliffkante, 60 s  - Exit 2
+[09.12.2026 23:52:06,86] Start  5 Ansicht spuelsaum, 60 s
+[09.12.2026 23:53:13,04] Ende   5 Ansicht spuelsaum, 60 s  - Exit 2
+[09.12.2026 23:53:13,05] Start  5 Ansicht quermarkenfeuer, 60 s
+[09.12.2026 23:54:20,08] Ende   5 Ansicht quermarkenfeuer, 60 s  - Exit 0
+[09.12.2026 23:54:20,08] Start  5 Ansicht leuchtturm, 60 s
+[09.12.2026 23:55:25,81] Ende   5 Ansicht leuchtturm, 60 s  - Exit 0
+[09.12.2026 23:55:25,82] Start  5 Ansicht uwe_duene, 60 s
+[09.12.2026 23:56:32,84] Ende   5 Ansicht uwe_duene, 60 s  - Exit 2
+[09.12.2026 23:56:32,86] Start  5 Ansicht bohlenweg, 60 s
+[09.12.2026 23:57:38,61] Ende   5 Ansicht bohlenweg, 60 s  - Exit 0
+[09.12.2026 23:57:38,61] Start  5 Ansicht vogelauge, 60 s
+[09.12.2026 23:58:46,02] Ende   5 Ansicht vogelauge, 60 s  - Exit 2
+
+Exit: 1 Bau 0, 2 Orte 0, 3 Umzug 0, 4 Probe ohne D:\Daten 0
+--- 2 Orte
+21 Orte -> D:\Daten\Sylt\gebiet\orte.txt
+--- 3 Umzug
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx4g -cp lib\Renderer.jar com.dan.lauf.demo.DatenUmzug --szenen src\szenen\Sylt.szenen --nach daten --ohne "gebiet\quellen\topography_2021_ger.tif;gebiet\geschlossen" --umstellen "src\szenen\Sylt.szenen;build\classes\szenen\Sylt.szenen"  --sicherung _to_delete\vorU3a
+  1 Teile: gebiet
+  zusammen 2,5 GB, am neuen Ort rund 2,5 GB; frei 54,0 GB, Reserve 5 GB
+  gebiet                 555 Dateien, 2.522 MB kopiert und geprüft
+  zusammen 2,46 GB (vorher 2,46 GB)
+  src\szenen\Sylt.szenen: daten = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten
+  build\classes\szenen\Sylt.szenen: daten = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten
+Zeile daten in Sylt.szenen danach:
+daten                           = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten
+--- 4 Probe ohne D:\Daten
+Steuerhaus: Prüfstein 1: Startbild nach 1,01 s (seit Start der JVM)
+Steuerhaus: Prüfstein 7: 92 Befehle, keine Taste doppelt oder bei der Kamera
+Sylt: Bühne offen nach 3,5 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Einblendungen, Maß 1.25; Ortsnamen: 24 von 21 aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet\orte.txt
+Steuerhaus: Prüfstein 1: erstes Bild des Szenarios 12,81 s nach dem Start der App, 13,68 s seit Start der JVM
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 35,7 Bilder/s, 47,4 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Einblendungen: [], zuletzt 0 Kacheln im Bild, 24 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+  ok     Prüfstein U1-3: Menüleiste klappt über Befehl (F10), Griff, Alt und Kinoblick; danach offen wie vorher  [neun Schritte, alle wie erwartet]
+  ok     Prüfstein 6: Einstellungen nach dem Neustart {szenario=sommerabend, ansicht=am_kliff, thema=nautik, arbeitsbereich=betrachten, links=false, rechts=false, unten=true, rechts.mass=320, menue=true, einblendung.alle=false, einblendung.teile=uhr+kompass, einblendung.wirksam=, kacheln=0}  [wie erwartet: {menue=true, einblendung.alle=false, kacheln=0}]
+﻿Probe am_kliff (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_4_app.properties" --sekunden 60 --menueprobe --erwarte menue=true,einblendung.alle=false,kacheln=0
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_4_am_kliff.png
+Exit der App: 0
+--- 5 Ansichten
+[am_kliff]
+Sylt: Bühne offen nach 2,7 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 43,0 Bilder/s, 57,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe am_kliff (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_am_kliff.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_am_kliff.png
+Exit der App: 0
+[treppe]
+Sylt: Bühne offen nach 2,3 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 34,3 Bilder/s, 45,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe treppe (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_treppe.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_treppe.png
+Exit der App: 0
+[kliffkante]
+Sylt: Bühne offen nach 2,5 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  FEHLT  Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 26,0 Bilder/s, 34,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe kliffkante (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_kliffkante.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_kliffkante.png
+Exit der App: 2
+[spuelsaum]
+Sylt: Bühne offen nach 2,7 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  FEHLT  Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 22,3 Bilder/s, 29,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe spuelsaum (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_spuelsaum.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_spuelsaum.png
+Exit der App: 2
+[quermarkenfeuer]
+Sylt: Bühne offen nach 2,6 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 35,8 Bilder/s, 47,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe quermarkenfeuer (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_quermarkenfeuer.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_quermarkenfeuer.png
+Exit der App: 0
+[leuchtturm]
+Sylt: Bühne offen nach 2,8 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 41,3 Bilder/s, 54,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe leuchtturm (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_leuchtturm.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_leuchtturm.png
+Exit der App: 0
+[uwe_duene]
+Sylt: Bühne offen nach 2,7 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  FEHLT  Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 29,9 Bilder/s, 39,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe uwe_duene (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_uwe_duene.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_uwe_duene.png
+Exit der App: 2
+[bohlenweg]
+Sylt: Bühne offen nach 2,8 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 34,2 Bilder/s, 45,4 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe bohlenweg (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_bohlenweg.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_bohlenweg.png
+Exit der App: 0
+[vogelauge]
+Sylt: Bühne offen nach 2,9 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+  FEHLT  Prüfstein 4: Sommerabend live ab 20.07.2026, 18:00 Uhr, Bild 1890 × 702: 24,0 Bilder/s, 31,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe vogelauge (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_vogelauge.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_vogelauge.png
+Exit der App: 2
+
+ENDE 09.12.2026 23:58:46,73

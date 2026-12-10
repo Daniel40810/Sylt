@@ -1,0 +1,19 @@
+Status_U3a2_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht am_kliff -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_am_kliff.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_am_kliff.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht treppe -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_treppe.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_treppe.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht kliffkante -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_kliffkante.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_kliffkante.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht spuelsaum -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_spuelsaum.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_spuelsaum.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht quermarkenfeuer -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_quermarkenfeuer.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_quermarkenfeuer.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht leuchtturm -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_leuchtturm.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_leuchtturm.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht uwe_duene -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_uwe_duene.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_uwe_duene.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht bohlenweg -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_bohlenweg.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_bohlenweg.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht vogelauge -Sekunden 280 -Aufnahme 250 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_vogelauge.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_vogelauge.txt"

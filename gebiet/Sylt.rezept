@@ -3,6 +3,7 @@
 # neu sind G3 um den Weststrand und G4 am hohen Kliff (F20 A, F21 A).
 # Ausführen im Renderer (U2a: Gelände und Gitterkette):
 #   java -Xmx8g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung ..\Sylt\gebiet\Sylt.rezept --schritte gelaende,bauwerke,rauheit,grob,schliessen,backen
+# (braucht den Renderer ab U2b1: weitere Rauheitsklassen aus dem Rezept)
 # Pfade sind relativ zu 'daten', wenn sie nicht absolut sind. [G] heißt gesetzt.
 # Die Rohdaten liegen in zwei Ordnern: D:\Daten\Sylt (Land, Luftbild, Häuser, OpenStreetMap der Szene) und
 # D:\Daten\HalligHooge (Grund, grobe Tiefen, Tide, Wetter – dieselben Quellen wie Hooge). Die App liest keinen davon.
@@ -79,10 +80,27 @@ siel.umgebung       = 50      # m [G]
 siel.a              = 1.0     # m² [G]
 siel.mu             = 0.6     # [G]
 
-# Rauheit: Klassen 1 m und 10 m. Ohne DTK5 (F24 A): aus OpenStreetMap, gemessenem Land und Höhe. Die acht Klassen sind die
-# von Hooge (Watt Sand Fenne Salzwiese Deich Warft Wasser Deckwerk); Düne, Heide und Kliff kommen in U2b.
+# Rauheit: Klassen 1 m und 10 m. Ohne DTK5 (F24 A): aus OpenStreetMap, gemessenem Land und Höhe. Zu den acht Klassen von
+# Hooge (Watt Sand Fenne Salzwiese Deich Warft Wasser Deckwerk) kommen seit U2b1 fünf für Sylt (F26 A, F27 A).
 rauheit.osm         = Sylt\vektor\osm_szene\osm_szene.json; HalligHooge\vektor\osm_kueste\osm_kueste.json
-rauheit.n           = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035   # [G]
+rauheit.klassen     = 9 Düne; 10 Heide; 11 Kliff; 12 Wiese; 13 Gehölz
+rauheit.n           = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035  0.030 0.040 0.035 0.032 0.080   # [G]; die fünf neuen nach Chow 1959 geschätzt
+rauheit.osm.9       = natural=dune
+rauheit.osm.10      = natural=heath
+rauheit.osm.12      = landuse=meadow|grass|farmland|village_green|recreation_ground; natural=grassland; leisure=park|pitch|playground|golf_course
+rauheit.osm.13      = natural=wood|scrub; landuse=forest
+rauheit.land.sonst  = 12      # gemessenes Land ohne Angabe: Wiese (bei Hooge: Fenne oder Salzwiese) [G]
+rauheit.nass.sonst  = 2       # nasser Strand ist Sand; Watt steht, wo OpenStreetMap es nennt [G]
+rauheit.deich.ueber = 12
+# Karte von v1.0 (LuftbildImport, 27.10.2026): 4 096² zu 1 m, Nordwestecke O 454 802, N 6 091 848; Arten wie Terrain.ART.
+# 3 Strand, 4 nasser Sand -> Sand; 5 Kliff; 6 Düne, 12 Strandhafer -> Düne; 7 Heide; 8 Gebüsch -> Gehölz; 9 Wiese;
+# 10 Siedlung, 13 Dach -> Warft und Bebauung. 1 See, 2 Watt und 11 Weg bleiben ohne Eintrag (Höhe, OSM, Gestalt).
+rauheit.karte       = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\kern\klasse.u8
+rauheit.karte.lage  = 454802 6091848 1 4096 4096
+rauheit.karte.klassen = 3:2 4:2 5:11 6:9 7:10 8:13 9:12 10:6 12:9 13:6
+# Das Kliff als Band zwischen Fuß und Kante (F27 A im Wortlaut) ist abgeschaltet: Die Probe vom 09.12.2026 zeigt es im
+# Mittel 49 m breit und zackig, über Schuttfuß und Bewuchs hinweg. Es gilt die rote, kahle Wand aus der Karte (Frage F32).
+# rauheit.band.11   = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\kliff\kante.csv; nord; ost_fuss; ost_kante
 rauheit.wasser.unter = -2.0   # m NHN [G]
 rauheit.sand.ueber   = 1.0    # m NHN [G]
 rauheit.deich.breite = 8      # m [G]
@@ -101,4 +119,83 @@ stand.grund     = TrilaWatt Topographie 2021
 stand.emodnet   = EMODnet DTM über WCS, geladen 11.11.2026
 stand.gebco     = GEBCO 2025
 
-# Tide, Pegel, Antrieb, Wind, Seegang, Luft, Sediment, Häuser, Gehölz, Luftbild, Brandung: folgen mit U2b und U2c.
+# ---- U2b2 (F28 A bis F31 A): Luftbild, Häuser, Gestalt, Gehölz; laufen nur, wenn sie genannt sind:
+#   java -Xmx12g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung ..\Sylt\gebiet\Sylt.rezept --schritte luftbild,gebaeude,gestalt,gehoelz
+# Luftbild: DOP20 2024 über G3 (94 von 258 Kacheln im Ordner), geeicht gegen Hooges Szene von Sentinel-2 (Kachel 32UMF
+# reicht von O 399 960 bis 509 760 und bis N 6 100 020, deckt G3). Eichklassen: Salzwiese, Deich, Heide, Wiese [G].
+luftbild.dop        = Sylt\DOP20
+luftbild.s2         = HalligHooge\luftbild\sentinel2\S2B_32UMF_20260501_0_L2A
+luftbild.gebiet     = 448000 6080000 462000 6097000
+luftbild.eichklassen = 4 5 10 12
+
+# Häuser: LoD2 aus D:\Daten\LOD2 (dort liegen die einzeln geladenen Kacheln; Sylt\LOD2 trägt 108-mal dieselben zwei
+# Dateien, Befund von v1.0 am 27.10.2026). F28 A: zuerst der Norden; F29 A: rote Dächer der Farbe nach als Ziegel.
+gebaeude.ordner     = LOD2
+gebaeude.gebiet     = 455000 6086000 459000 6093000
+gebaeude.ausnahmen  = farbe
+
+# Gestalt: Wege, Gräben, Brücken im Gebiet der Häuser. Die Klassen von Sylt sind Land; Wiese trägt die Art Fenne (Gras),
+# Düne, Heide, Kliff und Gehölz haben noch keine eigene Art (Bewuchs: U6) [G].
+gestalt.gebiet      = 455000 6086000 459000 6093000
+gestalt.osm         = Sylt\vektor\osm_szene\osm_szene.json
+gestalt.klassen     = 9:0 10:0 11:0 12:1 13:0
+gestalt.unter_ufer  = 0.3
+
+# Gehölz: Kronen aus bDOM − DGM1 und NDVI im Gebiet der Gestalt; die Art vorerst aus den sechs der Hallig (F30 A).
+gehoelz.bdom        = Sylt\bDOM
+gehoelz.ndvi        = 0.15      # [G]
+gehoelz.hoehe       = 1.0       # m [G]
+
+# ---- U2c (F34–F38 A): Tide, Pegel, Antrieb, Wind, Seegang, Luft, Böe, Sediment; G0–G2 sind Hooges Gitter.
+#   java -Xmx12g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung ..\Sylt\gebiet\Sylt.rezept --schritte vorgabe,eot20,pegel,antrieb,wind,seegang,luft,boee,sediment
+#   weitere Zeiträume: --schritte antrieb,seegang,luft,boee --antrieb.zeitraum 202610 (Hooges Oktober) und 201312 (Xaver)
+# Brandungskanten: U5. Zonen der Salzwiese: nach U4.
+
+# Vorgabe der Tide am Rand von G2 und an den Pegeln (EasyGSH 2015, wie Hooge); Kampen ist der Bezugspegel der Szene (F36 A):
+# vor dem Kliff hinter dem Riff, Grund −3,6 m NHN (Stufe 10 m), in G4. List und Hörnum zum Vergleich (PEGELONLINE).
+vorgabe.gitter     = G2
+vorgabe.tide       = M2 28.9841042      # Name, Winkelgeschwindigkeit in °/h
+vorgabe.amplitude  = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_m2_amplitude.tif
+vorgabe.phase      = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_m2_phase.tif
+vorgabe.mittel     = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_mean_tide_level_50q.tif
+vorgabe.umkreis    = 2000      # m [G], wie Hooge
+pegel.Kampen       = 456300 6089500   # Bezugspegel der Szene (F36 A)
+pegel.Hoernum      = 454698 6068100   # PEGELONLINE 9570050 (wie Hooge)
+pegel.List         = 464219 6096776   # PEGELONLINE 9570070 (Lage aus station.json)
+lizenz.vorgabe     = EasyGSH-DB (BAW), Lizenz laut Datenrepository (prüfen)
+stand.vorgabe      = EasyGSH-DB Kennwerte 2015
+
+# Tide und Pegel (wie Hooge, Hooges Quellen)
+eot20.datei         = HalligHooge\gezeiten\eot20\EOT20.zip
+eot20.rand          = 0.5       # Grad über G0 hinaus [G]
+eot20.umkreis       = 2         # [G]
+pegelonline.ordner  = HalligHooge\gezeiten\pegelonline   # 22 Stationen, je 30 Tage bis 11.11.2026
+pegelonline.grenzen = -6 8      # m NHN [G]
+pegelonline.spitze  = 0.3       # m [G]
+pegelonline.fenster = 15        # Minuten [G]
+lizenz.eot20        = EOT20 (DGFI-TUM, Hart-Davis u. a. 2021), CC BY 4.0
+lizenz.pegelonline  = PEGELONLINE (WSV), DL-DE Zero 2.0
+stand.eot20         = EOT20 Version 1.0.0 (2021)
+
+# Antrieb aus ERA5 in Sylts Ordner (F34 A: 07/2026 geladen, 10/2026 und 12/2013 aus Hooges Ordner kopiert; tools\lauf_U2c0.cmd).
+# F35 A: in antrieb/ liegt der Juli 2026 (Sommerabend 20.07., live); 202610 und 201312 als Zeiträume in antrieb/<Zeitraum>/.
+antrieb.ordner      = Sylt\wetter\era5_cds
+antrieb.schub       = Sylt\wetter\era5_cds_schub
+antrieb.monat       = 202607
+seegang.ordner      = Sylt\wetter\era5_cds_seegang
+luft.ordner         = Sylt\wetter\era5_cds_luft
+boee.ordner         = Sylt\wetter\era5_cds_boee
+lizenz.antrieb      = ERA5 (Copernicus Climate Change Service, Hersbach u. a. 2023), Copernicus-Lizenz; enthält veränderte Copernicus-Informationen
+
+# Wind des DWD: List steht auf Sylt (Hooges Dateien, „akt“ reicht über 07/2026)
+wind.ordner         = HalligHooge\wetter\dwd_wind
+wind.station.Helgoland = 02115
+wind.station.List   = 03032
+
+# Sediment (EasyGSH-DB 2016, über G3). F37 A: fester Boden sind Hooges fünf Klassen (3 Fenne, 4 Salzwiese, 5 Deich,
+# 6 Warft und Bebauung, 8 Deckwerk), dazu 10 Heide, 12 Wiese, 13 Gehölz; lose: 1 Watt, 2 Sand, 9 Düne, 11 Kliff [G]
+sediment.quelle     = HalligHooge\sediment\easygsh_sediment\EasyGSH_DB_Sedimentologie_2016.zip
+sediment.vorgabe    = 2e-4 0.40 0   # [G], wie Hooge
+sediment.reichweite = 10            # [G], wie Hooge
+sediment.fest       = 3 4 5 6 8 10 12 13
+lizenz.sediment     = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0

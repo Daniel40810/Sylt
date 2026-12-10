@@ -1,0 +1,33 @@
+Status_U3a_3
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx4g -cp lib\Renderer.jar com.dan.lauf.demo.DatenUmzug --szenen src\szenen\Sylt.szenen --nach daten --ohne "gebiet\quellen\topography_2021_ger.tif;gebiet\geschlossen" --umstellen "src\szenen\Sylt.szenen;build\classes\szenen\Sylt.szenen"  --sicherung _to_delete\vorU3a
+DatenUmzug – Daten der App umziehen (Werkbuch HalligHooge 162, D1)
+  von  D:\Daten\Sylt
+  nach C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten
+  1 Teile: gebiet
+
+[1/5] Platz prüfen
+  gebiet                    2,5 GB
+  zusammen 2,5 GB, am neuen Ort rund 2,5 GB; frei 54,0 GB, Reserve 5 GB
+
+[2/5] Gebiet kopieren und Archive packen, jede Datei und jeden Stand prüfen
+  gebiet                 555 Dateien, 2.522 MB kopiert und geprüft
+  gepackt in diesem Durchgang: 0 MB → 0 MB, 0,3 min
+
+[3/5] Größe am neuen Ort
+  gebiet                   2,46 GB
+  zusammen 2,46 GB (vorher 2,46 GB)
+
+[4/5] Szenendateien auf den neuen Ort umstellen (Sicherung _to_delete\vorU3a)
+  src\szenen\Sylt.szenen: daten = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten
+  build\classes\szenen\Sylt.szenen: daten = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten
+
+[5/5] Einstellung „Ort der Daten“ der App
+  keine Einstellungsdatei
+
+Die App liest jetzt aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten. Der alte Ort D:\Daten\Sylt ist unverändert.
+
+Umzug fertig nach 0,5 min.
+
+Zeile daten in Sylt.szenen danach:
+daten                           = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten

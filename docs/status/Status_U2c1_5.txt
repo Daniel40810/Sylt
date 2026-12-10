@@ -1,0 +1,45 @@
+Status_U2c1_5
+
+>python tools\u2c_pruefung.py D:\Daten\Sylt\gebiet D:\Daten\HalligHooge\gebiet
+u2c_pruefung - Sylt 2, U2c: Tide, Pegel, Antrieb, Wind, Seegang, Luft, Sediment in D:\Daten\Sylt\gebiet (Vergleich D:\Daten\HalligHooge\gebiet)
+  ok     EOT20 (tide/eot20.f32): gleich  [Byte fuer Byte wie Hooge [G]]
+  ok     Randkanten von G2 ausser der Nordkante bei Sylt: 1530 von 1530 gleich (Sylt 1600, Hooge 1600 Kanten)  [alle wie Hooge [G]]
+  info   Nordkante O 448-462 km (Sylts DGM1 im Stapel): 70 von 70 gleich
+  ok     Bezugspegel Kampen, M2 aus EasyGSH gegen v1.0: 0.8232 m gegen 0.8214 m (+0.2 %); Mittelwasser 0.0502 m NHN, Phase 350.59 Grad, Abstand 0 m  [+- 15 % [G]]
+  ok     Pegel Hoernum in vorgabe.txt: 0.0837 0.9565 1.48 2 gegen Hooge 0.0837 0.9565 1.48 2  [wie Hooge [G]]
+  info   Pegel List (EasyGSH): Mittelwasser, M2, Phase, Abstand: 0.0690 0.7993 28.39 876
+  ok     Reihen der Pegel (pegel/*.f32): 22 von 22 gleich  [alle wie Hooge [G]]
+  ok     Kennwerte und Analyse (pegel/pegel.txt ohne Kopf): 411 gegen 411 Zeilen, gleich  [wie Hooge [G]]
+  info   PEGELONLINE HÖRNUM MThw: 1.043 m
+  info   PEGELONLINE HÖRNUM MTnw: -1.007 m
+  info   PEGELONLINE HÖRNUM M2: 0.93247 m
+  info   PEGELONLINE LIST_AUF_SYLT MThw: 0.916 m
+  info   PEGELONLINE LIST_AUF_SYLT MTnw: -0.874 m
+  info   PEGELONLINE LIST_AUF_SYLT M2: 0.81882 m
+  ok     Wind und Druck 07/2026 (antrieb/era5.txt): 2026-07-01T00:00:00Z 3600 744  [ab 01.07.2026 stuendlich, 744 Stunden [G]]
+  ok     Seegang 07/2026 (antrieb/seegang.txt): 2026-07-01T00:00:00Z 3600 744  [ab 01.07.2026 stuendlich, 744 Stunden [G]]
+  ok     Luft 07/2026 (antrieb/luft.txt): 2026-07-01T00:00:00Z 3600 744  [ab 01.07.2026 stuendlich, 744 Stunden [G]]
+  ok     Boee 07/2026 (antrieb/boee.txt): 2026-07-01T00:00:00Z 3600 744  [ab 01.07.2026 stuendlich, 744 Stunden [G]]
+  ok     Groessen in antrieb/era5.txt: u10 v10 msl iews inss charnock  [u10 v10 msl iews inss charnock]
+  ok     u10, v10, msl ohne Luecke: 0 NaN in 23241816 Werten  [keine [G]]
+  info   ERA5 vor Kampen (8.25 O, 55.00 N), 20.07.2026 18 UTC: Wind 10.0 m/s aus 331 Grad, Druck 1021.7 hPa
+  info   ERA5 vor Kampen (8.25 O, 55.00 N), 20.07.2026 20 UTC: Wind 9.1 m/s aus 343 Grad, Druck 1022.6 hPa
+  ok     antrieb/202610/era5.f32: gleich  [Byte fuer Byte wie Hooge [G]]
+  ok     antrieb/202610/seegang.f32: gleich  [Byte fuer Byte wie Hooge [G]]
+  ok     antrieb/202610/luft.f32: gleich  [Byte fuer Byte wie Hooge [G]]
+  ok     antrieb/201312/era5.f32: gleich  [Byte fuer Byte wie Hooge [G]]
+  ok     antrieb/201312/seegang.f32: gleich  [Byte fuer Byte wie Hooge [G]]
+  ok     antrieb/201312/luft.txt: 2013-12-01T00:00:00Z 3600 744  [ab 2013-12-01, 744 Stunden [G]]
+  ok     antrieb/201312/boee.txt: 2013-12-01T00:00:00Z 3600 744  [ab 2013-12-01, 744 Stunden [G]]
+  ok     antrieb/202610/luft.txt: 2026-10-01T00:00:00Z 3600 744  [ab 2026-10-01, 744 Stunden [G]]
+  ok     antrieb/202610/boee.txt: 2026-10-01T00:00:00Z 3600 744  [ab 2026-10-01, 744 Stunden [G]]
+  ok     Wind List (wind/List.csv): gleich  [Byte fuer Byte wie Hooge [G]]
+  ok     Wind Helgoland (wind/Helgoland.csv): gleich  [Byte fuer Byte wie Hooge [G]]
+  info   Wind List im Juli 2026: 4464 Zehnminutenwerte (voll: 4464)
+  info   sediment.txt: d50: 18102 von 24111 Pixeln aus der Quelle (Median 0,2826 mm), 4504 aus Nachbarn gefüllt, 1505 mit der Vorgabe 0,2000
+  info   sediment.txt: fest: aus den Rauheitsklassen (Klassen 3 4 5 6 8 10 12 13 aus sediment.fest); 5270 von 24111 Pixeln über die Hälfte fest, 5697 mit festem Anteil, 0,23 % der Punkte ohne Klasse
+  ok     Sediment deckt G3: O 447950-462050, N 6079950-6097050, 141 x 171 zu 100 m  [448-462 x 6080-6097 km]
+  ok     d50 aus der Quelle: 18102 von 24111 Pixeln (75 %)  [>= 60 % [G]]
+  ok     d50 vor dem Kliff (O 455,0-456,3, N 6088-6091 km), Median: 0.340 mm ueber 434 Pixel  [0.2-0.6 mm [G]]
+  FEHLT  fester Boden nach sediment.fest (reine Pixel, >= 90 % einer Klasse): 2781 von 2813 wie gesetzt; Heide fest 974/994, Wiese fest 1601/1606, Gehoelz fest 35/37, Duene lose 0/3, Sand lose 171/173, Kliff lose 0/0  [>= 99 % [G]]
+27 Pruefsteine. 1 Verstoesse.

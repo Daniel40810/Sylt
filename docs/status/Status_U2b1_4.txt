@@ -1,0 +1,158 @@
+Status_U2b1_4
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx8g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\gebiet\Sylt.rezept" --schritte gelaende,bauwerke,rauheit,grob,schliessen,backen
+Aufbereitung 0.6, Rezept C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\gebiet\Sylt.rezept, Schritte gelaende, bauwerke, rauheit, grob, schliessen, backen, 09.12.2026 21:30
+  name = Sylt
+  daten = D:\Daten
+  ziel = D:\Daten\Sylt\gebiet
+  grund.datei = HalligHooge\bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+  grund.gebiet = 428000 6011000 502000 6097000
+  grund.stufe = 10m
+  land.ordner = Sylt\DGM1
+  land.jahre = 2024
+  land.gebiet = 448000 6080000 462000 6097000
+  land.stufe = 1m
+  land.fuellwert = 1.30
+  land.toleranz = 0.002
+  land.flaeche = 100
+  naht.saum = 10
+  naht.saum.max = 40
+  naht.steigung = 0.2
+  g0.gebiet = -15 43 13 64
+  g0.zelle = 12 18
+  g0.teilung = 3
+  g1.gebiet = 6.0 53.2 9.1 55.8
+  g1.zelle = 1000
+  g1.fein = 10
+  g2.gebiet = 428000 6011000 502000 6097000
+  g2.zelle = 200
+  g2.fein = 20
+  g3.gebiet = 448000 6080000 462000 6097000
+  g3.zelle = 20
+  g3.fein = 20
+  g4.suedwest = 455600 6088800
+  g4.zelle = 2
+  g4.zellen = 1000
+  g4.fein = 2
+  grob.stufe = 100m
+  grob.emodnet = HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+  grob.gebco = HalligHooge\bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+  grob.unter = -0.5
+  grob.feld = 10000
+  grob.punkte = 100
+  natural_earth = HalligHooge\vektor\natural_earth\ne_10m_admin_0_countries.zip
+  schliessen.hoehe = 4.0
+  schliessen.luecke = 60
+  schliessen.auf = 10.0
+  zu.SyltOst = 460100 6081300
+  offen.Strand = 456640 6089500
+  bauwerke.osm = Sylt\vektor\osm_szene\osm_szene.json
+  bauwerke.deiche = man_made=dyke|embankment; embankment=yes
+  bauwerke.ohne = historic=*
+  bauwerke.korridor = 5
+  bauwerke.luecke = 60
+  siel.punkte = waterway=lock_gate|sluice_gate
+  siel.wege = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+  siel.bruecke = bridge=yes
+  siel.abstand = 20
+  siel.rinne = 0.5
+  siel.umgebung = 50
+  siel.a = 1.0
+  siel.mu = 0.6
+  rauheit.osm = Sylt\vektor\osm_szene\osm_szene.json; HalligHooge\vektor\osm_kueste\osm_kueste.json
+  rauheit.klassen = 9 Düne; 10 Heide; 11 Kliff; 12 Wiese; 13 Gehölz
+  rauheit.n = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035  0.030 0.040 0.035 0.032 0.080
+  rauheit.osm.9 = natural=dune
+  rauheit.osm.10 = natural=heath
+  rauheit.osm.12 = landuse=meadow|grass|farmland|village_green|recreation_ground; natural=grassland; leisure=park|pitch|playground|golf_course
+  rauheit.osm.13 = natural=wood|scrub; landuse=forest
+  rauheit.land.sonst = 12
+  rauheit.nass.sonst = 2
+  rauheit.deich.ueber = 12
+  rauheit.karte = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\kern\klasse.u8
+  rauheit.karte.lage = 454802 6091848 1 4096 4096
+  rauheit.karte.klassen = 3:2 4:2 5:11 6:9 7:10 8:13 9:12 10:6 12:9 13:6
+  rauheit.wasser.unter = -2.0
+  rauheit.sand.ueber = 1.0
+  rauheit.deich.breite = 8
+  rauheit.grob = 0.030
+  rauheit.grob.cd = 0.0025
+  rauheit.grob.tiefe = 1
+  lizenz.grund = TrilaWatt (BAW), CC BY 4.0
+  lizenz.land = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.osm = OpenStreetMap-Mitwirkende, ODbL 1.0
+  lizenz.emodnet = EMODnet Bathymetry Consortium, frei mit Namensnennung
+  lizenz.gebco = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+  lizenz.natural_earth = Natural Earth, gemeinfrei
+  stand.grund = TrilaWatt Topographie 2021
+  stand.emodnet = EMODnet DTM über WCS, geladen 11.11.2026
+  stand.gebco = GEBCO 2025
+Schritt gelaende
+Grund: topography_2021_ger.tif: 21501 × 21501, 1 × 32 Bit (Format 3), Streifen zu 8 Zeilen, Kompression 1, Prädiktor 1, MM, EPSG 25832, Ecke 312995,0000 / 6113005,0000, Schritt 10,0000 / -10,0000, leer –
+  10m: Zelle 10 m, 8 × 9 Kacheln zu 1000 ab O 427995, N 6007005, 2,3 s
+Land: 84 Kacheln (Jahre [2024]), gelesen in 5,0 s
+  Füllwert 1,30 m: 25 Flächen ab 100 m² mit 32183880 Pixeln entfernt; 103170 kleinere Flächen mit 159835 Pixeln behalten
+  Landstufe: 81 Kacheln, 51816120 Pixel Land, 663904 Saum, 689876 Hof; 528551 Pixel des Grunds mit Mittel; größte Verschiebung im Saum 4,894 m; 7,4 s
+  Schritt gelaende in 15,2 s.
+Schritt bauwerke
+  OSM: 6528 Punkte, 15781 Wege, 10165 Flächen (0 Multipolygone mit offenen Ringen); Stand [osm_szene.json: 2026-12-08T21:21:32Z (Geofabrik)]
+  G3 UTM 32, O 448000–462000, N 6080000–6097000, Zelle 20 m, 700 × 850; Linien aus OSM: 21, 14,4 km
+  Lücken zwischen Linien: 11 geschlossen, 2 offen
+    geschlossen: way/73913960–way/132152700: 20.6 m bei O 457733 N 6081842, Krone 5.86 m (Enden 6.13 / 5.84 m)
+    offen: way/116948670–way/233936810: 9.4 m bei O 455943 N 6083320, Krone 3.31 m (Enden 4.14 / 4.39 m)
+    geschlossen: way/233936809–way/482438981: 12.3 m bei O 455976 N 6083925, Krone 4.50 m (Enden 4.72 / 4.57 m)
+    offen: way/233936810–way/116948670: 9.4 m bei O 455943 N 6083311, Krone 3.33 m (Enden 4.27 / 4.33 m)
+    geschlossen: way/482438981–way/233936809: 12.3 m bei O 455987 N 6083931, Krone 3.97 m (Enden 4.70 / 4.41 m)
+    geschlossen: way/1456028342–way/1456028343: 29.0 m bei O 456884 N 6088683, Krone 20.57 m (Enden 20.58 / 21.13 m)
+    geschlossen: way/1456028342–way/1456028343: 5.5 m bei O 456882 N 6088707, Krone 20.79 m (Enden 20.80 / 21.13 m)
+    geschlossen: way/1456028343–way/1456028342: 5.5 m bei O 456880 N 6088712, Krone 20.82 m (Enden 21.09 / 20.82 m)
+    geschlossen: way/1456028343–way/1456028344: 6.8 m bei O 456877 N 6088738, Krone 21.33 m (Enden 21.33 / 21.42 m)
+    geschlossen: way/1456028344–way/1456028345: 6.5 m bei O 456874 N 6088744, Krone 21.45 m (Enden 21.45 / 23.07 m)
+    geschlossen: way/1456028344–way/1456028345: 17.6 m bei O 456873 N 6088767, Krone 21.09 m (Enden 21.10 / 22.46 m)
+    geschlossen: way/1456028345–way/1456028343: 12.9 m bei O 456866 N 6088716, Krone 21.89 m (Enden 23.06 / 21.90 m)
+    geschlossen: way/1456028345–way/1456028344: 19.6 m bei O 456853 N 6088761, Krone 21.15 m (Enden 23.50 / 21.16 m)
+  Kanten: 854 (davon 1 mit Siel); Siele: 1
+    Siel1: Kante 60647 bei O 455217 N 6081749, Sohle 2,70 m, Krone geschlossen 4,44 m; Rinne_2.70_m
+    niedrige Stelle ohne Siel: way/116949263: Krone 4.36 m bei O 456320 N 6083475 (Umgebung 7.15 m, Fuß 3.29 / 1.75 m) und 7 weitere Stellen
+    niedrige Stelle ohne Siel: way/233936809: Krone 3.46 m bei O 455995 N 6083544 (Umgebung 4.43 m, Fuß 3.01 / 1.91 m)
+    niedrige Stelle ohne Siel: way/482438981: Krone 3.88 m bei O 456361 N 6083921 (Umgebung 4.60 m, Fuß 3.87 / 3.11 m) und 1 weitere Stellen
+    niedrige Stelle ohne Siel: way/911313721: Krone 4.36 m bei O 456319 N 6083473 (Umgebung 7.13 m, Fuß 3.29 / 1.67 m) und 6 weitere Stellen
+    niedrige Stelle ohne Siel: way/911313722: Krone 4.37 m bei O 456322 N 6083477 (Umgebung 7.16 m, Fuß 1.99 / 3.29 m) und 3 weitere Stellen
+    niedrige Stelle ohne Siel: way/1456028345: Krone 22.45 m bei O 456857 N 6088759 (Umgebung 23.08 m, Fuß 24.13 / 20.68 m)
+    niedrige Stelle ohne Siel: Lücke:way/1456028344-way/1456028345: Krone 21.45 m bei O 456874 N 6088744 (Umgebung 22.93 m, Fuß 20.30 / 23.12 m)
+    niedrige Stelle ohne Siel: Lücke:way/1456028345-way/1456028343: Krone 21.89 m bei O 456873 N 6088723 (Umgebung 22.77 m, Fuß 20.12 / 23.02 m)
+  Schritt bauwerke in 1,3 s.
+Schritt rauheit
+  OSM: 9082 Punkte, 74836 Wege, 17877 Flächen (0 Multipolygone mit offenen Ringen); Stand [osm_szene.json: 2026-12-08T21:21:32Z (Geofabrik), osm_kueste.json: 2026-11-11T14:43:51Z]
+  Karte klasse.u8: 4096 × 4096 zu 1,0 m, Nordwestecke O 454802 N 6091848
+  81 Kacheln 1 m (davon 0 mit DTK5), 59 Kacheln 10 m (über der Stufe 10m)
+  Fläche je Klasse (1 m / 10 m): Watt 12,03 / 1211,0 km²; Sand 3,88 / 227,0 km²; Fenne 0,00 / 0,0 km²; Salzwiese 4,08 / 70,1 km²; Deich 0,22 / 0,2 km²; Warft und Bebauung 8,18 / 8,4 km²; Wasser 12,55 / 3543,7 km²; Deckwerk und Lahnung 0,01 / 0,0 km²; Düne 1,17 / 1,2 km²; Heide 14,31 / 15,7 km²; Kliff 0,03 / 0,0 km²; Wiese 22,20 / 38,2 km²; Gehölz 2,34 / 2,4 km²
+  weitere Klassen: 8219578 Pixel aus der Karte, 0 aus Bändern
+  Schritt rauheit in 13,5 s.
+Schritt grob
+  G1 UTM 32, O 299000–507000, N 5894000–6188000, Zelle 1000 m, 208 × 294, Feinpixel 100.0 m
+  Natural Earth: 258 Länder; Land in der Hülle 16286 km²
+  EMODnet: 4 Kacheln, 2976 × 2496 Pixel zu 0,001042°, 6,00–9,10° O, 53,20–55,80° N; GEBCO: 3361 × 2521 Pixel zu 0,008333°
+  6115200 Pixel: 3081259 ganz aus TrilaWatt, 11774 teilweise, 3022167 ohne; Ersatz aus EMODnet 1274269, GEBCO im Meer 224903, GEBCO an Land 1534769
+  Korrektur EMODnet: Grad 2 aus 346 Feldern (2755788 Punkte); Rest im Median 0,144 m, 95 % 1,093 m; an den Feldern 0,31 bis 2,26 m
+  Korrektur GEBCO: Grad 2 aus 346 Feldern (2755876 Punkte); Rest im Median 0,285 m, 95 % 1,847 m; an den Feldern 0,90 bis 2,61 m
+  Schritt grob in 9,1 s.
+Schritt schliessen
+  Raster von TrilaWatt 19401 × 21501 Pixel ab Spalte 0, Zeile 0; Wand 10919 km², geschlossen 10950 km², erreicht 30313 km²; geschlossen mit TrilaWatt 390,3 km², ohne 10842,3 km²
+  G1: geschlossen (Anteil ab ½) 15850 km² von 61152 km²
+  Sonde zu.SyltOst bei O 460100 N 6081300: geschlossen
+  Sonde offen.Strand bei O 456640 N 6089500: offen
+  Schritt schliessen in 15,3 s.
+Schritt backen
+  Kette: G1 UTM 32, O 299000–507000, N 5894000–6188000, Zelle 1000 m, 208 × 294 · G2 UTM 32, O 428000–502000, N 6011000–6097000, Zelle 200 m, 370 × 430 · G3 UTM 32, O 448000–462000, N 6080000–6097000, Zelle 20 m, 700 × 850 · G4 UTM 32, O 455600–457600, N 6088800–6090800, Zelle 2 m, 1000 × 1000; Verhältnisse 5, 10, 10
+  Stapel: 1m: Zelle 1 m, 14 × 17 Kacheln zu 1000 ab O 448000, N 6080000 · 10m: Zelle 10 m, 8 × 9 Kacheln zu 1000 ab O 427995, N 6007005 · 100m: Zelle 100 m, 3 × 3 Kacheln zu 1000 ab O 299000, N 5888000
+  Rauheit G0 und G1: Manning-n aus der Tiefe für C_d = 0,0025 (rauheit.grob.cd), Tiefe ab 1,0 m (rauheit.grob.tiefe)
+  G0 geographisch, -15.000–13.000° O, 43.000–64.000° N, Zelle 0.08333° × 0.05556°, 336 × 378: 75064 Zellen ganz nass, 6322 teilweise, 45622 an Land; 1100088 Teile aus der Stufe 100 m; 0,4 s
+  G0 geographisch, -15.000–13.000° O, 43.000–64.000° N, Zelle 0.08333° × 0.05556°, 336 × 378, fein 10 (Subgrid): 1,6 s; Packung 30 MB
+  G1 UTM 32, O 299000–507000, N 5894000–6188000, Zelle 1000 m, 208 × 294, fein 10: 0,5 s; geschlossen 15849,6 km², gehoben 0,000 km²; Packung 14 MB
+  G2 UTM 32, O 428000–502000, N 6011000–6097000, Zelle 200 m, 370 × 430, fein 20: 3,9 s; geschlossen 1675,1 km², gehoben 0,000 km²; Packung 38 MB
+  G3 UTM 32, O 448000–462000, N 6080000–6097000, Zelle 20 m, 700 × 850, fein 20: 8,6 s; geschlossen 0,0 km², gehoben 0,066 km²; Packung 141 MB
+  G4 UTM 32, O 455600–457600, N 6088800–6090800, Zelle 2 m, 1000 × 1000, fein 2 (zur Probe, nicht abgelegt): 0,71 s
+  Inventar: 93 Quellen, 10 Ablagen, SHA-256 in 2,4 s
+  gebiet.txt geschrieben; Schritt backen in 35,3 s.
+Fertig in 89,7 s.

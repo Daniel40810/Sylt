@@ -1,0 +1,72 @@
+Nachlauf U3a2 (Sylt 2: Sommerabend mit Wetter, Start 12 UTC), gestartet 10.12.2026  0:32:11,69
+[10.12.2026  0:32:11,70] Start  0 Sylt schliessen
+[10.12.2026  0:32:13,24] Ende   0 Sylt schliessen  - Exit 0
+[10.12.2026  0:32:13,24] Start  1 ant jar
+[10.12.2026  0:32:16,38] Ende   1 ant jar  - Exit 0
+[10.12.2026  0:32:16,39] Start  2 Ansicht am_kliff, 280 s
+[10.12.2026  0:37:04,62] Ende   2 Ansicht am_kliff, 280 s  - Exit 0
+[10.12.2026  0:37:04,64] Start  2 Ansicht treppe, 280 s
+[10.12.2026  0:42:05,96] Ende   2 Ansicht treppe, 280 s  - Exit 0
+[10.12.2026  0:42:05,98] Start  2 Ansicht kliffkante, 280 s
+[10.12.2026  0:46:54,44] Ende   2 Ansicht kliffkante, 280 s  - Exit 2
+[10.12.2026  0:46:54,45] Start  2 Ansicht spuelsaum, 280 s
+[10.12.2026  0:51:42,24] Ende   2 Ansicht spuelsaum, 280 s  - Exit 2
+[10.12.2026  0:51:42,25] Start  2 Ansicht quermarkenfeuer, 280 s
+[10.12.2026  0:56:30,73] Ende   2 Ansicht quermarkenfeuer, 280 s  - Exit 0
+[10.12.2026  0:56:30,74] Start  2 Ansicht leuchtturm, 280 s
+[10.12.2026  1:01:17,90] Ende   2 Ansicht leuchtturm, 280 s  - Exit 0
+[10.12.2026  1:01:17,91] Start  2 Ansicht uwe_duene, 280 s
+[10.12.2026  1:06:05,05] Ende   2 Ansicht uwe_duene, 280 s  - Exit 2
+[10.12.2026  1:06:05,05] Start  2 Ansicht bohlenweg, 280 s
+[10.12.2026  1:10:52,54] Ende   2 Ansicht bohlenweg, 280 s  - Exit 0
+[10.12.2026  1:10:52,55] Start  2 Ansicht vogelauge, 280 s
+[10.12.2026  1:15:39,69] Ende   2 Ansicht vogelauge, 280 s  - Exit 2
+
+--- Ansichten
+[am_kliff]
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 40,8 Bilder/s, 54,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe am_kliff (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_am_kliff.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_am_kliff.png
+Exit der App: 0
+[treppe]
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 31,0 Bilder/s, 41,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe treppe (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_treppe.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_treppe.png
+Exit der App: 0
+[kliffkante]
+  FEHLT  Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 25,3 Bilder/s, 33,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe kliffkante (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_kliffkante.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_kliffkante.png
+Exit der App: 2
+[spuelsaum]
+  FEHLT  Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 20,2 Bilder/s, 26,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe spuelsaum (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_spuelsaum.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_spuelsaum.png
+Exit der App: 2
+[quermarkenfeuer]
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 35,3 Bilder/s, 46,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe quermarkenfeuer (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_quermarkenfeuer.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_quermarkenfeuer.png
+Exit der App: 0
+[leuchtturm]
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 41,7 Bilder/s, 55,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe leuchtturm (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_leuchtturm.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_leuchtturm.png
+Exit der App: 0
+[uwe_duene]
+  FEHLT  Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 28,6 Bilder/s, 38,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe uwe_duene (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_uwe_duene.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_uwe_duene.png
+Exit der App: 2
+[bohlenweg]
+  ok     Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 37,9 Bilder/s, 50,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe bohlenweg (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_bohlenweg.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_bohlenweg.png
+Exit der App: 0
+[vogelauge]
+  FEHLT  Prüfstein 4: Sommerabend live ab 20.07.2026, 14:00 Uhr, Bild 1890 × 702: 23,7 Bilder/s, 31,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 280 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+﻿Probe vogelauge (sommerabend, 280 s, Aufnahme nach 250 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a2_2_vogelauge.properties" --sekunden 280
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a2_vogelauge.png
+Exit der App: 2
+
+ENDE 10.12.2026  1:15:40,28

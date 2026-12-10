@@ -1,6 +1,73 @@
 # Sylt Werkbuch 2 — Umstieg auf den neuen Kern und das Steuerhaus
 
-**Stand: 09.12.2026, Entwurf 13: U2a abgenommen (18:01), F25 A entschieden und gebaut; U2b freigegeben und begonnen mit Befund, Zuschnitt und den Fragen F26–F31. Für U2b ist noch nichts gebaut** (Abschnitt 9, U2).
+**Stand: 10.12.2026, Entwurf 24: F45–F47 alle A (00:29); nachgebessert – Wetter des Sommerabends als Regiebuch nach ERA5, Start 12:00 UTC, Messlatte 20 Bilder/s. Auf dem Ryzen steht der Nachlauf `tools\lauf_U3a2.cmd` aus (rund 45 min)** (Abschnitt 9, U3).
+
+- **Bei Claude geprüft:** `wetter/sommerabend.wetter` liest sich mit `Dateiablage.szenarioAus` (5 Schritte, Ort Kampen (Sylt), SOMMER); `Sylt.szenen` mit `Szenen.lies` (Start 12:00 UTC, Pfad des Wetters aufgelöst); `Buehne.setzeWetter` setzt das Regiebuch (Art Szenario, der Wind im Bild kommt aus dem Lauf).
+- **Nicht geprüft:** das Bild mit dem neuen Wetter, die Tide am Abend, Bilder/s nach 4 min Lauf.
+
+**Entwurf 23 (10.12.2026):** Lauf U3a (09.12., 23:46–23:58) ausgewertet. Sylt 2 baut, startet und zeichnet; die Daten liegen in `Sylt\daten`, die App läuft ohne `D:\Daten`; Menüleiste offen, HUD aus; je Ansicht ein Bild und Bilder/s. Alle Prüfsteine von U3a halten. Im Bild drei Befunde (Wetter, Tide, Farbe) und die Messlatte: Fragen F45–F47 vor der Sichtprüfung U3b (Abschnitt 9, U3).
+
+- **Wetter:** ohne Zeile `wetter` nimmt ein Live-Szenario das Wetter von heute an der Hallig Hooge (BrightSky): 6 °C, aufziehend, Sicht 9 km – darum der graue Himmel im Juli.
+- **Tide:** Pegel Kampen 80 min lang ±0,00 m. Der Live-Lauf startet aus der Ruhe, die Tide läuft über 3 h weich an und braucht dann noch bis vor Kampen.
+- **Bilder/s:** 22,3 bis 43,0 im Bild 1 890 × 702 (Mittel 33,2); vier Ansichten unter 30.
+
+**Entwurf 22 (09.12.2026):** F39–F44 alle A (23:33); U3a gebaut – Hauptklasse, Manifest, Szenendatei mit den neun Ansichten und dem Sommerabend live, Start von Sylt 2 und Sylt klassisch, Ortsnamen, Umzug der Daten, Probe-Skript. Auf dem Ryzen ist nichts gebaut oder gestartet: `tools\lauf_U3a.cmd` stand aus (Abschnitt 9, U3).
+
+- **Bei Claude geprüft:** `Sylt.java` übersetzt gegen `Steuerhaus.jar`; `Sylt.szenen` und `Sylt.steuerhaus` lesen sich mit `com.dan.lauf.Szenen` und `com.dan.steuerhaus.Manifest` (9 Ansichten, Szenario live, Fenster 250 200 400 500, Pegel Kampen); `orte.py` findet im Auszug 21 Namen.
+- **Nicht geprüft:** der Bau, der Umzug, jedes Bild, Bilder/s, das Aufnahme-Skript (PowerShell gibt es in Claudes Umgebung nicht).
+
+**Entwurf 21 (09.12.2026):** U2 abgenommen (23:27), mit den bekannten Abweichungen (Kliff 88,3 % in U2b1, fester Boden 98,9 % in U2c). U3 (Gerüst) freigegeben und begonnen mit Befund, Zuschnitt und den Fragen F39–F44. Für U3 war noch nichts gebaut (Abschnitt 9, U3).
+
+- **Befund:** Das Gerüst ist klein (eine Hauptklasse, zwei Szenendateien), Hooge ist die Vorlage. Offen sind der Ort des Gebiets (es liegt in `D:\Daten`, das nach Abschluss auf die Wechselplatte soll), das erste Szenario (es gibt noch kein Archiv, also „live“), die Größe des Laufs auf der Radeon und welche der neun Ansichten aus v1.0 schon Sinn ergeben.
+- **Nicht geprüft:** alles am Bild.
+
+**Entwurf 20 (09.12.2026):** Läufe U2c0 (22:41–23:15) und U2c1 (23:15–23:22) ausgewertet. ERA5 ist geladen, Tide, Pegel, Antrieb (Juli, Oktober, Xaver), Wind, Seegang, Luft, Böe und Sediment sind gebacken; Hooge backt Byte für Byte wie vorher. 26 von 27 Prüfsteinen halten; einer wird um 0,1 Punkte verfehlt, weil der Prüfstein anders zählt als der Schritt. U2c stand zur Abnahme (Abschnitt 9, U2).
+
+- **Wie Hooge:** EOT20, alle 22 Pegelreihen, Oktober und Xaver, Wind List und Helgoland, Hörnum und alle Randkanten von G2 (auch die Nordkante bei Sylt): Byte für Byte bzw. Wert für Wert gleich.
+- **Kampen:** M2 aus EasyGSH 0,823 m gegen 0,821 m aus v1.0 (+0,2 %).
+- **Abweichung:** fester Boden 2 781 von 2 813 reinen Pixeln wie gesetzt (98,9 %, Grenze 99 %). Nachgerechnet: `Korn` rechnet richtig; der Prüfstein nahm die Reinheit aus der Stufe 10 m, `Korn` zählt in der Stufe 1 m, dort sind die 32 Pixel gemischt.
+- **Zur Kenntnis für U4:** Der 20.07.2026 ist abends frisch (10 m/s aus NNW, Hs 1,3 m); ruhige Sommerabende hat der Juli vom 10. bis 16.
+
+**Entwurf 19 (09.12.2026):** F34–F38 alle A (22:29); U2c gebaut – feste Klassen im Sediment (Renderer), Rezept, zwei Läufe, Prüfprogramm. Auf dem Ryzen ist nichts geladen oder gebacken: erst `tools\lauf_U2c0.cmd` (ERA5, dein CDS-Konto), dann `tools\lauf_U2c1.cmd` (Abschnitt 9, U2).
+
+- **Renderer:** `Korn.fest` nimmt die festen Klassen als Liste, `Aufbereitung` liest sie aus `sediment.fest`. Ohne den Schlüssel rechnet der Schritt wie vorher; das prüft der Lauf an Hooge. Bei Claude gegen das Jar vom Ryzen übersetzt.
+- **Sylt:** Rezept für `vorgabe, eot20, pegel, antrieb, wind, seegang, luft, boee, sediment`; Bezugspegel Kampen bei O 456 300, N 6 089 500 (Grund −3,6 m NHN, hinter dem Riff, in G4).
+- **Prüfprogramm** `tools/u2c_pruefung.py`: 27 Prüfsteine, an einem aus Hooges Ablagen nachgestellten Gebiet erprobt.
+- **Nicht geprüft:** der Abruf beim CDS, der Bau auf dem Ryzen, alle Ergebnisse für Sylt.
+
+**Entwurf 18 (09.12.2026):** U2b2 abgenommen (22:23), F33 A. U2c (Tide, Pegel, Antrieb, Wind, Seegang, Luft, Sediment) freigegeben und begonnen mit Befund, Zuschnitt und den Fragen F34–F38. Für U2c war noch nichts gebaut (Abschnitt 9, U2).
+
+- **Befund:** G0–G2 sind Hooges Gitter. EOT20, Hooges ERA5 (10/2026, 12/2013), Seegang, Luft, die Pegel Hörnum und List, der Wind von List und Helgoland und EasyGSH (Vorgabe, Sediment) decken Sylt schon. Neu fehlen ERA5 für 07/2026 (der Abruf ist seit U2a vorbereitet, aber noch nicht gelaufen), ein Bezugspegel vor dem Kliff und die Frage, welche Klassen von Sylt fester Boden sind.
+- **Nicht geprüft:** alles, was ein Lauf zeigen müsste.
+
+**Entwurf 17 (09.12.2026):** Lauf U2b2 (22:03–22:11) ausgewertet. Luftbild, Häuser, Gestalt und Gehölz für Sylt sind gebacken, Hooge backt Byte für Byte wie vorher; alle 13 Prüfsteine halten. U2b2 stand zur Abnahme; offen war F33 (Abschnitt 9, U2).
+
+- **Hooge:** `luftbild/` (19 Dateien), `gestalt/` (49), `bau/` (1) mit altem und neuem Jar Byte für Byte gleich; der Probeordner ist entfernt.
+- **Häuser:** 3 930 aus `D:\Daten\LOD2` gegen 3 931 in v1.0. Bei Claude nachgeprüft: alle 3 930 tragen dieselbe Kennung wie in v1.0, die Mitte aus v1.0 liegt bei allen im Grundriss; das eine fehlende Haus ist die Brücke, die K5 auslässt.
+- **Eichung:** Rest 39 / 32 / 35 % (Hooge 21 / 15 / 22 %). Gegen Sentinel-2 nachgemessen: Wiese, Salzwiese und Sand stimmen, **Heide ist 60–80 % zu hell, Gehölz rund 50 %**, Düne 15 % zu dunkel. Mit anderen Eichklassen lässt sich das nicht beheben (F33).
+- **Nicht geprüft:** Bilder (kommt mit U3), Speicher (12 GB Halde reichten), die Last der 74 211 Gehölze im Bild.
+
+**Entwurf 16 (09.12.2026):** U2b1 abgenommen (21:41, mit der Abweichung am Kliff); U2b2 gebaut – Luftbild, Häuser, Gestalt und Gehölz für Sylt, dazu die Anpassungen im Renderer. Auf dem Ryzen ist davon noch nichts gebaut oder gebacken: `tools\lauf_U2b2.cmd` stand aus (Abschnitt 9, U2).
+
+- **Renderer:** `Luftbild`, `Gestaltkarte` und `core.szene.Boden` nehmen beliebig viele Klassen; drei neue Schlüssel (`luftbild.gebiet`, `luftbild.eichklassen`, `gestalt.klassen`). Ohne sie rechnen die Schritte wie vorher; das prüft der Lauf an Hooge.
+- **Befund LoD2:** `D:\Daten\Sylt\LOD2` trägt 108-mal dieselben zwei Dateien (eine Kachel bei Wenningstedt, eine bei List). Die Häuser liegen in `D:\Daten\LOD2`; das Rezept zeigt jetzt dorthin. Claude konnte den Ordner nicht einsehen (nicht freigegeben).
+- **Bei Claude geprüft** an verkleinerten echten Daten von vier Kacheln bei Kampen: alle vier Schritte laufen mit den 13 Klassen durch.
+- **Nicht geprüft:** der Bau auf dem Ryzen, Hooges Vergleich dort, die Häuser im Gebiet F28 A (erwartet rund 3 931 wie in v1.0), Rechenzeit und Speicher mit 94 Kacheln DOP20.
+
+**Entwurf 15 (09.12.2026):** Lauf U2b1 (21:25–21:32) ausgewertet, F32 A entschieden (21:36). Die Klassen von Sylt sind gebacken, Hooge backt Byte für Byte wie vorher. U2b1 stand zur Abnahme, mit einer Abweichung am Prüfstein zum Kliff (Abschnitt 9, U2).
+
+- **Hooge:** Schritt `rauheit` mit altem und neuem Jar: 181 Dateien gleich; auch gleich mit Hooges bestehendem Gebiet.
+- **Sylt:** 13 Klassen; Heide 14,3 km², Wiese 22,2, Düne 1,2, Gehölz 2,3, Kliff 0,03; Salzwiese 4,1 statt 41,4 km². `U2Profile` 13 von 13.
+- **Abweichung:** Kliff an der Wand ab 15 m in 88,3 % der Zeilen, Grenze 90 %. Die Lücken sind kurz (höchstens 12 m); dort ist die steile Wand Düne oder Heide.
+
+**Entwurf 14 (09.12.2026):** F26–F31 entschieden (alle A, 21:02); U2b1 gebaut – weitere Rauheitsklassen im Renderer, Rezept, Prüfprogramm, Lauf. Auf dem Ryzen ist noch nichts gebaut oder gebacken: `tools\lauf_U2b1.cmd` stand aus; offen war F32 (Abschnitt 9, U2).
+
+- **Renderer:** `Rauheit` und der Schritt `rauheit` nehmen weitere Klassen aus dem Rezept an. Ohne den Schlüssel `rauheit.klassen` läuft nichts davon; bei Claude gab der Schritt mit altem und neuem Code 90 Dateien Byte für Byte gleich.
+- **Sylt:** fünf Klassen (Düne, Heide, Kliff, Wiese, Gehölz) aus OpenStreetMap und, im Kern, aus `klasse.u8` von v1.0; der nasse Strand ist Sand statt Watt.
+- **Abweichung von F27 A:** Das Kliff als Band aus `kante.csv` ist abgeschaltet. Die Probe zeigt es 49 m breit und zackig; gebaut ist die rote, kahle Wand aus der Karte (69 % der Länge). Entscheidung: F32.
+- **Nicht geprüft:** der Bau auf dem Ryzen, Hooges Vergleich dort, `backen` mit 13 Klassen (bei Claude lief nur der Schritt `rauheit`, auf einem Fenster von 16 Landkacheln).
+
+**Entwurf 13 (09.12.2026):** U2a abgenommen (18:01), F25 A entschieden und gebaut; U2b freigegeben und begonnen mit Befund, Zuschnitt und den Fragen F26–F31. Für U2b war noch nichts gebaut (Abschnitt 9, U2).
 
 - **F25 A:** Der Ausweich über Geofabrik schreibt Flächen mit Löchern jetzt als Multipolygon, mit echten Nummern und dem Datum des Auszugs. Nachlauf `tools\lauf_U2a2.cmd` (ohne Netz, rund 4 min) steht aus.
 - **Befund U2b:** Der neue Kern kennt das Land nur als Hallig: acht Klassen (Watt, Sand, Fenne, Salzwiese, Deich, Warft, Wasser, Deckwerk), Gras nach diesen Klassen, sechs Gehölzarten der Hallig. Düne, Heide, Kliff und Geest fehlen.
@@ -571,6 +638,259 @@ Was die Schritte der Aufbereitung für das Land tun und was Sylt davon tragen ka
 - **F30 Gehölz:** A Kronen aus bDOM und NDVI im Gebiet der Häuser; die Art vorerst aus den sechs vorhandenen nach der Höhe (Platzhalter), Kiefer und Kartoffelrose kommen mit dem Bewuchs in U6 · B Kiefer und Kartoffelrose jetzt in Kern und Bild · C kein Gehölz in U2b.
 - **F31 Zuschnitt:** A wie oben (Brandungskanten nach U5, Zonen nach U4, Heide als Bewuchs nach U6) · B alle Schritte aus Abschnitt 6 schon in U2b.
 
+**F26–F31: alle A (09.12.2026 21:02).**
+
+**U2b1 gebaut, 09.12.2026 (Lauf offen)**
+
+*Renderer* (`src/com/dan/aufbereitung/`; README dort ergänzt):
+
+- `Rauheit`: `klassen(…)` hängt Klassen ab 9 an (Namen, Manning-n); `osmKlasse` (Flächen aus OSM, eingereiht nach Bebauung und Wasser, vor Sand, Watt und Grünland); `karte` (Codes zu 1 m, gilt über gemessenem Land vor OSM); `band` (Streifen je Meter Nord, gilt zuletzt); `landSonst` (gemessenes Land ohne Angabe); `nassSonst` (zwischen den Höhengrenzen ohne Angabe, nur Stufe 1 m); `deichUeber`. Die Zählfelder und die Mehrheit in der Stufe 10 m richten sich nach der Zahl der Klassen.
+- `Aufbereitung.rauheit()`: neue Schlüssel `rauheit.klassen`, `rauheit.osm.<Nr>`, `rauheit.land.sonst`, `rauheit.nass.sonst`, `rauheit.deich.ueber`, `rauheit.karte` mit `.lage` und `.klassen`, `rauheit.band.<Nr>`. Ohne `rauheit.klassen` läuft der alte Zweig.
+- Nicht angefasst: `Luftbild`, `Korn`, `Gestaltkarte` – sie werden mit ihren Schritten in U2b2 angepasst und dort an Daten geprüft (Änderung am Zuschnitt: im Befund standen sie bei U2b1).
+
+*Sylt:*
+
+| Datei | Inhalt |
+|---|---|
+| `gebiet/Sylt.rezept` | Klassen 9 Düne (n 0,030), 10 Heide (0,040), 11 Kliff (0,035), 12 Wiese (0,032), 13 Gehölz (0,080) [G]; OSM-Filter je Klasse; `rauheit.land.sonst = 12`, `rauheit.nass.sonst = 2`, `rauheit.deich.ueber = 12`; Karte `daten\kern\klasse.u8` (4 096² zu 1 m, Nordwestecke O 454 802, N 6 091 848) mit 3, 4 → Sand · 5 → Kliff · 6, 12 → Düne · 7 → Heide · 8 → Gehölz · 9 → Wiese · 10, 13 → Bebauung; 1 See, 2 Watt, 11 Weg ohne Eintrag. Die Zeile `rauheit.band.11` steht auskommentiert |
+| `tools/U2Klassen.java`, `tools/klassen/U2Klassen.class` | Prüfprogramm: Liste der Klassen, Fläche je Klasse, Kliff an `kante.csv`, nasser Strand an drei Profilen; Bilder `Status_U2b1_klassen.png` (G3, 10 m) und `_kliff.png` (600 × 600 m, 0,5 m) |
+| `tools/vergleich.py` | zwei Ordner Datei für Datei (SHA-256) |
+| `tools/lauf_U2b1.cmd` | 0 App schließen, altes Jar sichern · 1 `bauen.cmd` · 2 Hooge: Schritt `rauheit` mit altem und neuem Jar in `D:\Daten\Sylt\_probe`, Vergleich · 3 `osm-pbf` (F25 A; ersetzt den Nachlauf U2a2) · 4 Aufbereitung Sylt · 5 `U2Profile` · 6 `U2Klassen` |
+
+**Probe bei Claude** (Schritt `rauheit` mit dem Jar vom Ryzen und den geänderten Klassen davor; Gelände: die gebackenen Kacheln; Land: 16 DGM1-Kacheln 455–458 × 6 087–6 091; OSM: der neue Ausschnitt):
+
+| Prüfung | Ergebnis |
+|---|---|
+| ohne die neuen Schlüssel, alter gegen neuen Code | 90 Dateien (`klassen.txt`, 1 m, 10 m) Byte für Byte gleich |
+| Rezept vom Gerät mit den übertragenen Quellen | dieselben 90 Dateien wie die Probe |
+| Fläche im Fenster der Probe (1 m) | Düne 1,17 · Heide 14,31 · Kliff 0,03 · Wiese 19,21 · Gehölz 2,34 · Salzwiese 4,10 · Bebauung 8,18 km² (auf dem Ryzen mit allen Landkacheln mehr) |
+| aus der Karte gesetzt | 8,2 Mio. Pixel |
+| nasser Strand an den drei Profilen | Sand; 30 m seewärts Sand bei −1,26 / −0,77 / −0,39 m NHN |
+| Kliff an `kante.csv`, Grenze ≥ 90 % der Zeilen [G] | **Karte: 68,9 %**, mittlere Breite 6,2 m – **Grenze verfehlt**; Band: 100 %, 48,7 m |
+
+**Befund zum Kliff (Frage F32)**
+
+- Das Band zwischen `ost_fuss` und `ost_kante` ist der ganze Hang: im Mittel 49 m breit (5 % bis 95 %: 16 bis 89 m), mit Schuttfuß und Bewuchs; die Kante springt an 188 von 3 073 Zeilen um mehr als 10 m. Als Klasse für Farbe und Wand taugt es nicht.
+- Die Karte von v1.0 führt als Kliff, was steil (Neigung > 0,6), kahl und rot ist: die Wand. Sie fehlt in 31 % der Zeilen, zusammenhängend bei N 6 087 777–6 087 833 und N 6 090 870–6 091 722 (908 m). Dort ist die Wand niedrig (Median 8,8 m gegen 19,7 m) und der Hang Düne (63 %), Heide (21 %), Sand (14 %).
+- Steil (Neigung > 0,6) ist der Hang im Band in jeder Zeile, im Mittel 12,4 m breit.
+- Die Grenze von 90 % stand vor der Messung fest und setzt voraus, dass das Kliff auf ganzer Länge Kliff ist. Sie bleibt im Lauf stehen und wird dort mit der Karte verfehlt, bis F32 entschieden ist.
+- **F32 Kliff:** A die rote, kahle Wand aus der Karte (gebaut; im Norden Düne und Heide, wie v1.0 es sah; der Prüfstein wird auf „Kliff, wo die Wand über 15 m hoch ist“ gefasst) · B das Band wie in F27 A (eine Zeile im Rezept) · C die steile Wand im Band, Neigung > 0,6 aus dem Gelände, auf ganzer Länge und ohne Blick auf die Farbe (kleine Ergänzung an `band`).
+
+**Was die Probe sonst zeigt**
+
+- Am Rand der Karte von v1.0 (N 6 087 752) wechselt die Körnung: innen Klassen je Meter, außen die groben Flächen aus OSM. F27 C wäre die einheitliche Lösung; ob die Naht im Bild stört, zeigt U2b2 (die Struktur kommt je Pixel aus dem Luftbild, nur die Farbe aus der Klasse).
+- Im Ort setzt die Karte helle Wege und Einfahrten als Düne; „Weg“ bleibt ohne Klasse und fällt an OSM oder Wiese.
+- `rauheit.nass.sonst` wirkt nur in der Stufe 1 m: G2 außerhalb von G3 bleibt bei Hooges Klassen (F19 A).
+
+**Erwartung an den Lauf U2b1:** Hooge alt gegen neu Byte für Byte gleich; `osm-pbf` wie bei Claude (6 533 Punkte, 15 781 Wege, 97 Relationen); Aufbereitung Exit 0; `U2Profile` 13 von 13; `U2Klassen` 9 von 10 (das Kliff, F32). Das Jar „von vorher“ ist das, was beim ersten Start in `Renderer\dist` liegt; wurde der Renderer davor schon in NetBeans neu gebaut, vergleicht Schritt 2 neu mit neu – dann gilt nur 2d (neu gegen Hooges Gebiet).
+
+**Lauf U2b1, 09.12.2026 21:25–21:32 (7 min)**
+
+| Schritt | Ergebnis |
+|---|---|
+| 0, 1 Bauen | Exit 0 in 2 min 46 s. `Renderer.jar` vorher 84 475 967 Bytes (15:34), neu 84 486 413 Bytes (21:27) |
+| 2 Hooge, `rauheit` alt gegen neu | je 181 Dateien, 712 000 665 Bytes: **Byte für Byte gleich**. Ebenso neu gegen `D:\Daten\HalligHooge\gebiet\rauheit` |
+| 3 `osm-pbf` (F25 A) | 6 533 Punkte, 15 781 Wege, 97 Relationen mit 161 Löchern, keine erfundene Nummer, Stand 2026-12-08T21:21:32Z – wie bei Claude; die Aufbereitung liest 10 165 Flächen ohne offene Ringe |
+| 4 Aufbereitung Sylt | Exit 0 in 89,7 s. Bauwerke wie in U2a (21 Linien, 14,4 km, 854 Kanten, 1 Siel). Fläche je Klasse (1 m): Watt 12,03 · Sand 3,88 · Fenne 0 · Salzwiese 4,08 · Deich 0,22 · Warft und Bebauung 8,18 · Wasser 12,55 · Deckwerk 0,01 · **Düne 1,17 · Heide 14,31 · Kliff 0,03 · Wiese 22,20 · Gehölz 2,34 km²**; 8,2 Mio. Pixel aus der Karte. `backen` mit 13 Klassen ohne Fehler |
+| 5 `U2Profile` | 13 von 13, alle Werte wie in U2a; läuft auf dem Ryzen aus `tools\klassen` (Abweichung 1 von U2a erledigt) |
+| 6 `U2Klassen` | 9 von 10: Liste, die fünf neuen Klassen, nasser Strand an drei Profilen in Ordnung; das Kliff über alle Zeilen 68,9 % (wie erwartet) |
+
+**F32: A (09.12.2026 21:36)** – die rote, kahle Wand aus der Karte von v1.0. Die Zeile `rauheit.band.11` bleibt auskommentiert; `Rauheit.band` bleibt im Renderer, ungenutzt.
+
+**Prüfstein zum Kliff nach F32 A** (`U2Klassen`, `Status_U2b1_6b.txt`; bei Claude auf Kopien der gebackenen Kacheln am Kliff):
+
+- Gefasst vor der Messung: wo die Wand nach `kante.csv` mindestens 15 m hoch ist (1 894 von 3 074 Zeilen), liegt zwischen Fuß und Kante Kliff, in mindestens 90 % der Zeilen [G].
+- **Gemessen: 88,3 % – verfehlt um 1,7 Punkte.** Die 222 Zeilen ohne Kliff liegen in 108 kurzen Lücken (die längste 12 m, bei N 6 088 083–6 088 094). Die steilen Pixel dort sind Düne (69 %: kahl, aber nicht rot) und Heide (30 %: bewachsen).
+- Zur Kenntnis, nach der Messung gerechnet: ab 18 m Wand 90,3 %, ab 20 m 92,4 %. Die Grenze bleibt, wie sie gesetzt war.
+- Einordnung: Die Klasse folgt der Farbe im Luftbild von 2024; an der hohen Wand wechseln rote, helle und bewachsene Stücke im Abstand weniger Meter. Für Albedo und Manning-n ist das richtig. Das Netz der Wand (U7, `render.kliff`) nimmt seine Form aus dem Gelände und `kante.csv`, nicht aus dieser Klasse. Vorschlag: als bekannte Abweichung abnehmen.
+
+**Was das Klassenbild zeigt** (`Status_U2b1_klassen.png`): der Strand im Westen durchgehend Sand; Heide nördlich von Kampen und südlich von Wenningstedt; Westerland als Bebauung; die Marsch im Süden Wiese (Fenne gibt es nicht mehr, weil gemessenes Land ohne Angabe Wiese ist); im Osten Watt und Salzwiese. Die Naht am Rand der Karte von v1.0 ist zu sehen (innen Klassen je Meter, außen Flächen aus OSM).
+
+**U2b1 abgenommen (09.12.2026 21:41), mit der bekannten Abweichung am Prüfstein zum Kliff (88,3 % statt 90 %).**
+
+**U2b2 gebaut, 09.12.2026 (Lauf offen)**
+
+*Berichtigung zum Befund U2 und U2b:* Dort stand „LoD2: 108 ZIPs“ als vorhanden. Gezählt war nur die Zahl der Dateien. Ihr Inhalt: 64-mal `LoD2_32_455_6085_1_SH.xml` (1 097 Häuser, 22,5 MB) und 44-mal `LoD2_32_464_6100_1_SH.xml` – das hatte v1.0 am 27.10.2026 schon festgestellt (`daten/aufbereitung.log`). Die 65 einzeln nachgeladenen Kacheln las v1.0 aus einem zweiten Ordner `…\Daten\LOD2`; ihn gibt es als `D:\Daten\LOD2`. Er ist für Claude nicht freigegeben, sein Inhalt ist nicht eingesehen.
+
+*Renderer* (README der Aufbereitung ergänzt):
+
+- `core/szene/Boden.albedo`: das Feld wächst mit der höchsten Klasse in `albedo.txt` (vorher fest 9 – mit 13 Zeilen wäre die App beim Laden gescheitert).
+- `aufbereitung/Luftbild`: Zähler und Namen nach der Zahl der Klassen; die Eichklassen sind einstellbar (`bestaendig`, Vorgabe Fenne, Salzwiese, Deich).
+- `aufbereitung/Gestaltkarte`: `klasse(Rauheitsklasse, Art)` – weitere Klassen sind Land mit einer Art des Grunds oder ohne eigene Art; dort entsteht die Kachel, das Gelände bleibt, wie es ist, und trägt Wege und Wasser.
+- `Aufbereitung`: `luftbild.gebiet` (nur die DOP20-Kacheln im Rechteck; ohne ihn liest der Schritt den ganzen Ordner, bei Sylt 258 Kacheln zu je 24 MB Speicher), `luftbild.eichklassen`, `gestalt.klassen`.
+- `Korn` bleibt bis U2c (Schritt `sediment`), der Bewuchs bis U6.
+
+*Sylt:*
+
+| Datei | Inhalt |
+|---|---|
+| `gebiet/Sylt.rezept` | `luftbild.*`: DOP20 aus `Sylt\DOP20`, Sentinel-2 aus Hooges Ordner (Szene 01.05.2026), Gebiet G3, Eichklassen 4 5 10 12 (Salzwiese, Deich, Heide, Wiese) [G] · `gebaeude.*`: `LOD2`, Gebiet 455 000–459 000 × 6 086 000–6 093 000 (F28 A), `ausnahmen = farbe` (F29 A) · `gestalt.*`: dasselbe Gebiet, `gestalt.klassen = 9:0 10:0 11:0 12:1 13:0` (Wiese trägt die Art Fenne) [G] · `gehoelz.*`: `Sylt\bDOM`, NDVI 0,15, Höhe 1,0 m [G] |
+| `tools/u2b2_pruefung.py` | Prüfsteine ohne Fremdpakete: Eichung und Albedo je Klasse, Häuser gegen v1.0, Arten der Gestalt, Gehölz |
+| `tools/lauf_U2b2.cmd` | 0 App schließen, altes Jar sichern · 1 `bauen.cmd` · 2 Hooge: `luftbild` und `gestalt` mit altem und neuem Jar in `D:\Daten\Sylt\_probe`, drei Vergleiche · 3 Aufbereitung Sylt `luftbild, gebaeude, gestalt, gehoelz` · 4 Prüfung |
+
+**Prüfsteine U2b2** (vor dem Lauf gesetzt, [G]): mindestens 1 000 Paare mit Sentinel-2 · eine Zeile je Klasse 1–13, Albedo zwischen 0 und 1 · Kliff Rot über Blau, Heide dunkler als Sand, Wiese Grün über Rot · Häuser im Gebiet gegen v1.0 (3 931 aus `bauten.bin`) ± 5 % · Boden der Häuser gegen das Gelände im Mittel ≤ 0,5 m · Gestalt: Kacheln da, keine vorläufigen Arten, Wiese als Fenne, Wege · Gehölze vorhanden. Hooge: `luftbild/`, `gestalt/`, `bau/` alt gegen neu Byte für Byte.
+
+**Probe bei Claude** – die Übertragung großer Dateien brach ab (100 MB in sechs Minuten nicht), darum verkleinert auf dem Gerät: DOP20 als Mittel je Meter, bDOM als Höchstwert je 0,4 m, Sentinel-2 als Ausschnitt; daraus bei Claude wieder GeoTIFFs in der Form der Originale. Vier Kacheln 456–457 × 6 089–6 090 (Kampen), Häuser aus der einen vorhandenen Kachel 455_6085.
+
+| Schritt | Ergebnis der Probe |
+|---|---|
+| `luftbild` | 4 von 5 Kacheln im Gebiet; 8 607 Paare; gilt sRGB, g = 0,380 / 0,334 / 0,372, **Rest 48 / 43 / 51 %** (Hooge: 21 / 15 / 22 %, linear, 41 377 Paare). Albedo trocken: Sand 0,308 / 0,266 / 0,269 · Düne 0,183 / 0,158 / 0,146 · Kliff 0,190 / 0,153 / 0,131 · Heide 0,058 / 0,051 / 0,036 · Wiese 0,041 / 0,053 / 0,029 · Gehölz 0,038 / 0,046 / 0,028 · Bebauung 0,127 / 0,112 / 0,111 |
+| `gebaeude` | CityGML aus Schleswig-Holstein wird gelesen: 1 097 Häuser (v1.0 in dieser Kachel: 1 100), 41 890 Dreiecke; OSM 614 von 651 getroffen; Ecken gegen Gelände im Mittel 0,38 m, größte 4,22 m; 274 flach, 74 der Farbe nach Ziegel, 94 ohne Messung |
+| `gestalt` | 13 Kacheln; Wiese als Fenne 37,4 ha, Warft 9,0 ha, Wege 5,9 ha (darunter Holz 0,1 ha: Bohlenwege); keine vorläufige Art übrig; 1 Brücke mit Deck von 7; **11 „Lahnungen“ mit 2 020 Pfählen** |
+| `gehoelz` | 8 084 Gehölze in einer Kachel (Esche 1 652, Eberesche 1 752, Holunder 2 303, Hundsrose 2 377); Pflanzen ab 2 m unter einer Krone 97,6 % |
+
+**Was die Probe zeigt und der Lauf klären muss**
+
+- **Eichung:** Der Rest ist in der Probe doppelt so groß wie bei Hooge. Mögliche Gründe: die verkleinerten Daten, nur vier Kacheln, Heide als Eichklasse (Schatten, Blüte), zwei Jahre zwischen Luftbild und Szene. Der Lauf rechnet mit 94 Kacheln; bleibt der Rest so groß, sind die Eichklassen neu zu wählen.
+- **Buhnen:** OSM führt in G3 44 `groyne` und 13 `breakwater`, alle ohne Material. Die Gestaltkarte baut aus `groyne` ohne Material die Lahnung der Hallig (zwei Pfahlreihen, Buschwerk dazwischen) – am Weststrand von Sylt sind es Pfahl- und Betonbuhnen. Die Körper entstehen so, wie die Regel sie baut; richtig gefasst werden sie mit dem Strand in U5.
+- **Gehölz:** 8 084 Kronen auf einem Quadratkilometer in Kampen; Hooge hat rund 550 im Ganzen. Für das Gebiet F28 A (28 km², viel Heide) ist mit einigen Zehntausend zu rechnen. Was das Bild trägt, zeigt U3; die Schwellen (`gehoelz.hoehe`) sind [G].
+- **Sand und Nässe:** `Luftbild` rechnet Watt und Sand als halb nass im Flug (Faktor 1 / (1 − 0,45 · 0,5)). Für den trockenen Strand von Sylt ist das zu viel; der Schlüssel `luftbild.nass` steht bereit, bleibt aber, bis das Bild es zeigt (U5).
+- **DOP20:** acht Kacheln bei Westerland und Wenningstedt tragen den Zusatz `_bw` im Namen; die Schritte lesen sie wie die anderen.
+
+**Lauf U2b2, 09.12.2026 22:03–22:11 (8 min statt der erwarteten 25)**
+
+| Schritt | Ergebnis |
+|---|---|
+| 0, 1 Bauen | Exit 0 in 2 min 39 s. `Renderer.jar` vorher 84 486 413 Bytes (21:27), neu 84 489 694 Bytes (22:06); Steuerhaus, HalligHooge und Abbild neu gebaut |
+| 2 Hooge alt gegen neu | `luftbild/` 19 Dateien, `gestalt/` 49, `bau/` 1: **Byte für Byte gleich**. Eichung wie bisher (41 377 Paare, linear). `D:\Daten\Sylt\_probe` entfernt |
+| 3 `luftbild` | 94 von 258 Kacheln DOP20 im Gebiet (die mit `_bw` eingeschlossen), Eichklassen 4 5 10 12; 359 602 Paare; **gilt linear, g = 0,174 / 0,169 / 0,152, Rest 38,7 / 31,5 / 35,1 %** (sRGB: Rest 37 / 32 / 42 %); 124 s |
+| 3 `gebaeude` | 65 Dateien CityGML aus `D:\Daten\LOD2`, **3 930 Häuser**, 129 210 Dreiecke, keine Fläche verworfen, 30 innere Ringe weggelassen; OSM 2 308 von 2 423 getroffen; Ecken gegen Gelände im Mittel 0,39 m, größte 5,69 m; 774 flach, 27 der Farbe nach Ziegel, 47 Reet ohne Messung, 354 Zwerchgiebel; 1 Brücke ausgelassen (K5); 35 s |
+| 3 `gestalt` | 75 Kacheln zu 500 m (150 MB); 1 491 Wege, 5 Priele, 33 Fethinge (96,6 % Wasser, zwei unter 90 %); 39 „Lahnungen“ mit 8 324 Pfählen, 10 Steinbuhnen, 4 Brücken mit Deck von 12; 3 s |
+| 3 `gehoelz` | 21 Kacheln, **74 211 Gehölze** (Esche 13 902, Schwarzerle 44, Eberesche 10 104, Salweide 217, Holunder 22 903, Hundsrose 27 041); Pflanzen ab 2 m unter einer Krone 97,3 %, Krone ohne Pflanze 11,4 %; 47 s |
+| 4 `u2b2_pruefung.py` | **13 von 13 Prüfsteinen** |
+
+Albedo je Klasse (linear, trocken; R / G / B): Watt 0,111 / 0,104 / 0,085 · Sand 0,153 / 0,147 / 0,123 · Salzwiese 0,069 / 0,069 / 0,048 · Deich 0,074 / 0,075 / 0,052 · Bebauung 0,081 / 0,082 / 0,064 · Wasser 0,042 / 0,045 / 0,033 · Deckwerk 0,103 / 0,099 / 0,081 · Düne 0,123 / 0,119 / 0,098 · Heide 0,073 / 0,071 / 0,051 · Kliff 0,125 / 0,117 / 0,093 · Wiese 0,069 / 0,073 / 0,048 · Gehölz 0,053 / 0,061 / 0,039. Fläche je Klasse wie in U2b1. Gestalt, Fläche je Art: ohne Art 1 152 ha (Düne, Heide, Kliff, Gehölz), Fenne (Wiese) 469 ha, Warft 175, Salzwiese 34, Asphalt 20,5, Klinker 7,7, Fething 6,2, Schotter 5,5, Grasweg 3,5, Beton und Holz je 0,5 ha.
+
+**Nachprüfung bei Claude nach dem Lauf** (auf dem Gerät, gelesen aus `D:\Daten\Sylt\gebiet`, nichts geändert):
+
+- **Häuser, Lage gegen v1.0** (im Zuschnitt verlangt, in `u2b2_pruefung.py` nur die Zahl): `bau/gebaeude.bin` gegen `daten/bauten/bauten.bin` über die Kennung des LoD2. 3 930 gemeinsam, 0 nur neu, 1 nur in v1.0 (`DESH3A0900001ggS` bei O 456 770, N 6 086 886: die Brücke, way/32916909). Abstand der Mitten im Median 0,40 m; 57 Häuser über 5 m, alle innerhalb der halben Diagonale ihres Grundrisses (v1.0 nahm eine andere Mitte). Die Mitte aus v1.0 liegt bei **3 930 von 3 930** im Grundriss des neuen Hauses. Boden neu gegen Grund v1.0 im Median +0,10 m. **Zahl und Lage stimmen.**
+- **Albedo gegen Sentinel-2** (Szene 01.05.2026, Reflexion L2A; nur reine 10-m-Blöcke der Klassen zu 1 m, SCL klar; Median):
+
+| Klasse | Sentinel-2 R / G / B | Luftbild im Flug R / G / B | Luftbild / S2 (R) |
+|---|---|---|---|
+| Wiese (191 642 Blöcke) | 0,064 / 0,075 / 0,046 | 0,069 / 0,073 / 0,048 | 1,08 |
+| Salzwiese (35 745) | 0,072 / 0,067 / 0,047 | 0,069 / 0,069 / 0,048 | 0,96 |
+| Bebauung (73 422) | 0,070 / 0,073 / 0,055 | 0,081 / 0,082 / 0,064 | 1,16 |
+| Sand (31 841) | 0,095 / 0,108 / 0,079 | 0,119 / 0,114 / 0,095 | 1,25 |
+| Düne (639) | 0,147 / 0,128 / 0,105 | 0,123 / 0,119 / 0,098 | 0,84 |
+| **Heide** (113 096) | 0,046 / 0,039 / 0,029 | 0,073 / 0,071 / 0,051 | **1,59** (G 1,82, B 1,76) |
+| **Gehölz** (12 478) | 0,033 / 0,044 / 0,026 | 0,053 / 0,061 / 0,039 | **1,62** |
+
+**Befund zur Eichung**
+
+- Wiese und Salzwiese, die den größten Teil der Paare tragen, treffen Sentinel-2 auf wenige Prozent. Sand liegt im Flug über S2 (der Strand ist bei S2 teils nass); die Düne darunter.
+- Die Heide ist **im Luftbild von 2024 im Verhältnis zur Wiese heller** (R: 1,06 : 1) als bei Sentinel-2 am 01.05.2026 (0,72 : 1). Das ist ein Unterschied zwischen den Aufnahmen (Jahreszeit, Blüte, Sonnenstand), keiner der Verstärkung: ein Faktor je Band ändert das Verhältnis der Klassen nicht. **Andere Eichklassen helfen darum nicht** – der Satz „sind die Eichklassen neu zu wählen“ im Abschnitt „Was die Probe zeigt“ ist damit beantwortet. Die Heide macht den größten Teil des Rests aus.
+- v1.0 nahm die Farben unmittelbar aus dem DOP20; im Verhältnis der Klassen sieht Sylt 2 damit aus wie v1.0. Ein Prüfstein gegen Sentinel-2 je Klasse stand vor dem Lauf nicht fest; die Tabelle ist zur Kenntnis.
+
+**F33 Farbe der Heide und des Gehölzes** (A ist die Empfehlung)
+
+- **A** so lassen: Albedo aus dem DOP20 wie gebacken, Verhältnis der Klassen wie in v1.0. Entschieden wird am Bild in U3 („Kampen von oben“ neben v1.0 und neben dem Luftbild); kein Eingriff jetzt.
+- **B** Albedo je Klasse aus Sentinel-2 (wie in der Tabelle), das DOP20 gibt nur die Struktur je Pixel: neuer Schlüssel in `Luftbild`, Hooge unberührt; die Heide sieht dann aus wie Anfang Mai.
+- **C** nur für Heide und Gehölz einen Faktor aus dem Verhältnis zu Sentinel-2 im Rezept (`luftbild.faktor.<Nr>`), sonst wie A.
+
+**Weiteres aus dem Lauf**
+
+- **Rechenzeit:** Aufbereitung 209 s statt der geschätzten 20 min; `luftbild` mit 94 Kacheln 124 s.
+- **Gehölz:** 74 211 Kronen auf 28 km² (Hooge rund 550). Ob das Bild sie trägt, zeigt U3; `gehoelz.hoehe` und die Arten sind Platzhalter bis U6.
+- **Buhnen:** 39 „Lahnungen“ mit 8 324 Pfählen und 10 Steinbuhnen – wie erwartet nach der Regel der Hallig gebaut; gefasst werden sie in U5.
+- **Fethinge:** 33 Teiche aus OSM, zwei zu weniger als 90 % Wasser; bei Hooge Prüfstein 11, für Sylt nur zur Kenntnis.
+- **Häuser, Boden:** die größte Abweichung einer Ecke 5,69 m (Prüfstein ist das Mittel, 0,39 m); Hänge am Kliff und an Dünen.
+
+**F33: A (09.12.2026 22:23)** – Albedo aus dem DOP20 wie gebacken; Heide und Gehölz werden am Bild in U3 beurteilt.
+
+**U2b2 abgenommen (09.12.2026 22:23). U2c freigegeben.**
+
+**Befund U2c, 09.12.2026 (gelesen, nichts gebaut)**
+
+| Schritt | Was er macht | Quelle bei Hooge | Für Sylt |
+|---|---|---|---|
+| `vorgabe` | Mittelwasser, Amplitude und Phase von M2 am Rand von G2 und an den Pegeln aus EasyGSH 2015 (100 m) | `gezeiten\easygsh_kennwerte\2015` | G2 ist Hooges G2: die Randkanten kommen gleich heraus. Neu sind nur die Pegel des Rezepts |
+| `eot20` | 17 Partialtiden über G0 und 0,5° darüber hinaus | `gezeiten\eot20\EOT20.zip` | G0 ist Hooges G0: `tide/eot20.f32` sollte Byte für Byte gleich sein |
+| `pegel` | PEGELONLINE je Station: Reihe auf 60 s, harmonische Analyse, MThw, MTnw | `gezeiten\pegelonline`, 22 Stationen, je 30 Tage bis 11.11.2026 | **Hörnum** (9570050; O 454 698, N 6 068 100) und **List** (9570070; O 464 219, N 6 096 776) liegen in G2, beide außerhalb von G3. Einen Pegel Westerland oder Kampen führt PEGELONLINE nicht; v1.0 nahm die Gezeitentafel „Kampen (West)“ |
+| `antrieb` | ERA5 `u10`, `v10`, `msl`, dazu Schub und Charnock, stündlich über G0 | `wetter\era5_cds`, `_schub`: 202610 und 201312 | Hooges Dateien decken G0 und damit Sylt. **07/2026 fehlt**: `tools\lauf_U2_era5.cmd` ist seit U2a fertig, aber noch nicht gelaufen (`D:\Daten\Sylt\wetter` gibt es nicht) |
+| `wind` | DWD, 10 Minuten | `wetter\dwd_wind`: Helgoland 02115, **List 03032** | List steht auf Sylt; „akt“ reicht über 07/2026 |
+| `seegang` | ERA5-Seegang (0,5°) für den Rand von `physics.waves` | `era5_cds_seegang`: 202610, 201312 | gleiches Gebiet; 07/2026 fehlt |
+| `luft` | ERA5 Luft, Strahlung, SST über G1 + 0,5° | `era5_cds_luft`: nur 202610 | G1 deckt Sylt; 07/2026 fehlt, **für Xaver (12/2013) gibt es keine Luft**, auch bei Hooge nicht |
+| `sediment` | d50, Porosität, Schlick aus EasyGSH 2016 (100 m) über G3; fester Boden aus den Rauheitsklassen | `sediment\easygsh_sediment` (Zip 4,8 GB) | gemessen an Hooges entpacktem GeoTIFF: in G3 haben 17 880 von 23 800 Pixeln einen Wert, alle über See; d50 im Median 0,28 mm, vor dem Kliff 0,34–0,44 mm, draußen bis 0,64 mm. Land bekommt Nachbarwerte oder die Vorgabe 0,2 mm. **`Korn` kennt als festen Boden nur Hooges fünf Klassen** (Fenne, Salzwiese, Deich, Warft, Deckwerk); Düne, Heide, Kliff, Wiese und Gehölz gälten als lose |
+
+- **Szenarien (F12) brauchen:** Sommerabend am 20.07.2026 und live (wie bei Hooge: ein Lauf aus der Ruhe mit ERA5, kein Echtzeitwetter) → 07/2026; Xaver → 12/2013. Hooges Oktober (Sturmflut 25.10.2026) gäbe es ohne Abruf dazu.
+- **Ohne Eingriff im Renderer** gehen alle Schritte außer `sediment` (feste Klassen). Der Eingriff in `Korn` war seit U2b vorgemerkt.
+- **Nicht in U2c** (F31 A): `zonen` (nach U4), `brandung` (U5), `sentinel` (Schwebstoff, nur Prüfung).
+
+**Zuschnitt U2c** (Vorschlag, gilt mit den Antworten)
+
+- **U2c0 Abruf (Ryzen, dein CDS-Konto):** ERA5 07/2026, alle vier Quellen, dazu Luft 12/2013; Hooges GRIB für 10/2026 und 12/2013 werden nach `D:\Daten\Sylt\wetter` kopiert, nicht neu geladen. Der Abruf kann in der Warteschlange des CDS Stunden dauern.
+- **U2c1 Aufbereitung:** `Korn` lernt die festen Klassen aus dem Rezept; Rezept für `vorgabe, eot20, pegel, antrieb, wind, seegang, luft, sediment` und die Zeiträume; Prüfprogramm; Lauf. Hooge: `sediment` mit altem und neuem Jar Byte für Byte.
+- **Prüfsteine** (Vorschlag, werden vor dem Lauf festgelegt [G]): `tide/eot20.f32` gleich Hooges · Randkanten in `vorgabe.txt` gleich Hooges · Hörnum und List in `pegel.txt` gleich Hooges · ERA5 07/2026 lückenlos (744 Stunden), der 20.07. da · `antrieb/202610` gleich Hooges `antrieb/` · Bezugspegel Kampen gefunden, M2 gegen die Tafel von v1.0 ± 15 % · Sediment: Werte über See in G3, d50 vor dem Kliff 0,2–0,6 mm, Düne lose, Heide fest.
+
+**Fragen F34–F38** (A ist die Empfehlung)
+
+- **F34 ERA5:** A Hooges Dateien für 10/2026 und 12/2013 nach `D:\Daten\Sylt\wetter` kopieren, nur 07/2026 und Luft 12/2013 neu laden; Sylts Daten liegen damit an einem Ort (wichtig für den späteren Umzug auf die Wechselplatte) · B nur 07/2026 laden, Oktober und Xaver entfallen bis U4 · C alles neu laden.
+- **F35 Monat in `antrieb/`:** A 07/2026 (Sommerabend und live), dazu 10/2026 und 12/2013 als Zeiträume in `antrieb/<Zeitraum>/` · B 10/2026 wie Hooge, der Sommer als Zeitraum.
+- **F36 Pegel:** A Bezugspegel „Kampen“ vor dem Kliff (O 456 300, N 6 089 500; die Regel sucht die nächste Zelle unter Niedrigwasser), zum Vergleich Hörnum und List aus Hooges Reihen und für Kampen die Gezeitentafel aus v1.0 · B dazu frische 30 Tage PEGELONLINE für Hörnum und List (zweiter Zeitraum, Netz nötig).
+- **F37 Fester Boden:** A neuer Schlüssel `sediment.fest`: fest sind Hooges fünf Klassen, Bebauung, Heide, Wiese und Gehölz; lose sind Watt, Sand, Düne und Kliff (der Sturzkegel ist Sand); Hooge unberührt · B kein Eingriff: alle neuen Klassen lose (Heide und Wiese würden als loser Sand gerechnet).
+- **F38 Zuschnitt:** A wie oben, U2c0 und U2c1; die Zeiträume Oktober und Xaver jetzt mit · B nur Juli jetzt, die Zeiträume mit U4.
+
+**F34–F38: alle A (09.12.2026 22:29).**
+
+**U2c gebaut, 09.12.2026 (Läufe offen)**
+
+*Renderer* (README der Aufbereitung ergänzt):
+
+- `aufbereitung/Korn`: `fest(…, int[] festeKlassen)`; die alte Form ruft sie mit `FEST_HALLIG` (Fenne, Salzwiese, Deich, Warft, Deckwerk).
+- `aufbereitung/Aufbereitung.sediment()`: Schlüssel `sediment.fest` (Nummern der Klassen). Ohne ihn dieselbe Zeile in `sediment.txt` wie bisher.
+- Bei Claude: beide Dateien gegen `Renderer.jar` vom Ryzen (22:06) übersetzt, ohne Fehler. Ausgeführt ist der Schritt nicht (EasyGSH ist 4,8 GB und liegt nur auf dem Ryzen); das tut der Lauf, mit Hooge als Gegenprobe.
+
+*Sylt:*
+
+| Datei | Inhalt |
+|---|---|
+| `gebiet/Sylt.rezept` | Abschnitt U2c: `vorgabe.*` wie Hooge (EasyGSH 2015 aus Hooges Ordner); `pegel.Kampen = 456300 6089500` (Bezugspegel, F36 A), `pegel.Hoernum` wie Hooge, `pegel.List = 464219 6096776`; `eot20.*`, `pegelonline.*` wie Hooge mit Hooges Quellen; `antrieb.ordner`, `antrieb.schub`, `seegang.ordner`, `luft.ordner`, `boee.ordner` unter `Sylt\wetter`, `antrieb.monat = 202607` (F35 A); `wind.*` aus Hooges Ordner (List, Helgoland); `sediment.*` wie Hooge, dazu `sediment.fest = 3 4 5 6 8 10 12 13` (F37 A) |
+| `tools/lauf_U2c0.cmd` | ersetzt `lauf_U2_era5.cmd`. 1 Hooges GRIB für 10/2026 und 12/2013 nach `D:\Daten\Sylt\wetter` kopieren (Wind und Druck, Schub, Seegang, Luft, Böe) · 2 aus dem CDS laden: 07/2026 für alle fünf, Luft 12/2013 · Bestand: 15 Dateien. Ein neuer Start holt nur, was fehlt. Netz und `.cdsapirc` nötig |
+| `tools/lauf_U2c1.cmd` | 0 App schließen, altes Jar sichern (`_transfer\Renderer_vor_U2c.jar`) · 1 `bauen.cmd` · 2 Hooge: `sediment` mit altem und neuem Jar in `D:\Daten\Sylt\_probe`, alt gegen neu und neu gegen Hooges Gebiet · 3 Aufbereitung Sylt `vorgabe, eot20, pegel, antrieb, wind, seegang, luft, boee, sediment` · 4 Zeiträume 202610 und 201312 (`antrieb, seegang, luft, boee`) · 5 Prüfung. Bricht ab, wenn ERA5 07/2026 fehlt |
+| `tools/u2c_pruefung.py` | 27 Prüfsteine ohne Fremdpakete, Sylt gegen Hooge |
+
+**Prüfsteine U2c** (vor dem Lauf gesetzt, [G]):
+
+- **Wie Hooge, Byte für Byte** (gleiche Gitter G0–G2, gleiche Quellen): `tide/eot20.f32`; die 22 Reihen in `pegel/` und `pegel.txt` ohne Kopf; `antrieb/202610/` `era5`, `seegang`, `luft` gegen Hooges `antrieb/`; `antrieb/201312/` `era5`, `seegang`; `wind/List.csv`, `Helgoland.csv`; der Pegel Hörnum in `vorgabe.txt`; alle Randkanten von G2 außer der Nordkante bei O 448–462 km (dort liegt Sylts DGM1 im Stapel; nur gezählt).
+- **Kampen:** M2 aus EasyGSH gegen `Tide.westerland()` von v1.0 (0,8214 m) ± 15 %. Zur Kenntnis: PEGELONLINE List hat M2 0,819 m, Hörnum 0,932 m.
+- **Juli 2026:** Wind und Druck, Seegang, Luft, Böe ab 01.07. stündlich, 744 Stunden; `era5.txt` mit Schub und Charnock; u10, v10, msl ohne NaN. Zur Kenntnis: Wind und Druck vor Kampen am 20.07. um 18 und 20 UTC.
+- **Zeiträume:** Luft und Böe für 202610 und 201312 je 744 Stunden.
+- **Sediment:** deckt G3; d50 aus der Quelle ≥ 60 % der Pixel; d50 vor dem Kliff (O 455,0–456,3, N 6 088–6 091 km) im Median 0,2–0,6 mm; reine Pixel (≥ 90 % einer Klasse in der Stufe 10 m): Heide, Wiese, Gehölz fest, Sand, Düne, Kliff lose, in ≥ 99 % der Pixel.
+- **Hooge:** `sediment/` alt gegen neu und neu gegen Hooges Gebiet Byte für Byte.
+
+**Probe bei Claude** (auf dem Gerät, ohne Java-Lauf): `u2c_pruefung.py` gegen ein Gebiet aus Hooges Ablagen (verlinkt), Juli nur im Kopf von `era5.txt` umbenannt, Sediment über G3 aus Hooges entpacktem GeoTIFF und Sylts Klassen nachgestellt. 21 von 27 Prüfsteinen halten; die sechs, die fehlen, sind die, die es im Nachbau nicht gibt (Seegang, Luft, Böe im Juli; Luft 201312; Böe in beiden Zeiträumen). Am Sediment: d50 vor dem Kliff 0,34 mm über 434 Pixel; 2 813 reine Pixel, alle wie gesetzt (Heide 994, Wiese 1 606, Gehölz 37, Sand 173, Düne 3; Kliff ist nirgends rein, zu schmal). Zwei Fehler im Programm dabei gefunden und behoben: Lage der Zelle am Kachelrand, 0,9 als float32.
+
+**Erwartung an die Läufe:** U2c0 legt 15 Dateien ab, die Dauer hängt an der Warteschlange des CDS. U2c1: Hooge Byte für Byte gleich; Aufbereitung Exit 0; 27 von 27. Unsicher sind die Randkanten (ob die Regel „Gelände unter Niedrigwasser“ irgendwo außerhalb der Nordkante an Sylts Stapel hängt) und M2 bei Kampen (EasyGSH gegen eine Gezeitentafel).
+
+**Lauf U2c0, 09.12.2026 22:41–23:15 (33 min)**
+
+- Kopiert aus Hooges Ordner: 202610 und 201312 für Wind und Druck, Schub, Seegang, Böe; Luft 202610. Geladen beim CDS: 202607 für alle fünf Quellen und Luft 201312 (Warteschlange je Auftrag zwei bis neun Minuten). **Alle 15 Dateien da.** `D:\Daten\Sylt\wetter` 472 MB.
+
+**Lauf U2c1, 09.12.2026 23:15–23:22 (7 min)**
+
+| Schritt | Ergebnis |
+|---|---|
+| 0, 1 Bauen | Exit 0 in 2 min 44 s. `Renderer.jar` vorher 84 489 694 Bytes (22:06), neu 84 490 914 Bytes (23:17) |
+| 2 Hooge, `sediment` | alt gegen neu: 5 Dateien **Byte für Byte gleich**; neu gegen Hooges Gebiet ebenso. Probeordner entfernt |
+| 3 Aufbereitung Sylt (70 s, Exit 0) | `vorgabe`: Kampen Mittelwasser 0,050 m NHN, **M2 0,823 m**, Phase 350,6°, Pixel am Ort; Hörnum 0,957 m (wie Hooge); List 0,799 m, 876 m entfernt (PEGELONLINE List 0,819 m). `eot20` 16 s. `pegel` 22 Stationen. `antrieb` 07/2026: 744 Stunden, 117 × 89 Punkte. `wind` 2 Stationen. `seegang`, `luft`, `boee` je 744 Stunden. `sediment`: d50 18 102 von 24 111 Pixeln aus der Quelle (Median 0,28 mm), 4 504 aus Nachbarn, 1 505 mit der Vorgabe; fest 5 270 Pixel über die Hälfte |
+| 4 Zeiträume | 202610 und 201312: `antrieb`, `seegang`, `luft`, `boee`, Exit 0 |
+| 5 `u2c_pruefung.py` | **26 von 27** |
+
+**Die Abweichung: fester Boden** (98,9 % statt ≥ 99 %)
+
+- Verfehlt in 32 von 2 813 Pixeln: Heide 974/994, Wiese 1 601/1 606, Gehölz 35/37, Sand 171/173, Düne 0/3.
+- Nachgeprüft bei Claude: Der Prüfstein nimmt „rein“ aus der Stufe 10 m (≥ 90 von 100 Zellen einer Klasse) und verlangt fest ≥ 0,9 bzw. ≤ 0,1. `Korn.fest` zählt die Klasse an 10 × 10 Punkten der Stufe 1 m. In der Stufe 1 m sind die 32 Pixel gemischt: Heide am Kliff mit 9–22 % Düne, Düne mit 7–25 % Heide und Wiese, Wiese mit 11 % Wasser. Ihr Wert für fest ist in allen 32 Fällen genau der Anteil fester Klassen in der Stufe 1 m (etwa Düne 0,14–0,25, Heide 0,78–0,89).
+- Über alle 7 801 Pixel, die ganz in der Stufe 1 m liegen: fest gegen den nachgezählten Anteil im Mittel 0,0025 daneben, 98,5 % innerhalb 0,03 (der Rest an Grenzen der Kacheln, wo die Punkte auf eine Pixelkante fallen).
+- Einordnung: Der Schritt tut, was F37 A verlangt; der Prüfstein war gröber gefasst als der Schritt rechnet. Die Grenze bleibt, wie sie gesetzt war. Vorschlag: als bekannte Abweichung abnehmen.
+
+**Zur Kenntnis für U4: der Sommerabend** (ERA5 vor Kampen, 8,25° O, 55,0° N, je 19 UTC)
+
+- 20.07. (F22 A): 9,8 m/s aus 336°, 1 022 hPa, Hs 1,3 m – ein frischer Abend mit auflandigem Wind und Brandung.
+- Ruhig unter Hochdruck (1 018–1 023 hPa) sind 10. bis 16.07.: 1,6 bis 6,8 m/s, Hs 0,4 bis 1,0 m; am ruhigsten der 12.07. (2,6 m/s) und der 16.07. (1,6 m/s).
+- Welcher Abend es wird, gehört zu U4. Gebacken ist der ganze Monat; ein anderer Tag braucht keinen neuen Abruf.
+
+
 **Lieferumfang:** `gebiet/Sylt.rezept`; das gebackene Gebiet unter `${daten}\gebiet`; Prüfbilder; `docs/QUELLEN.md`.
 
 **Abnahme:** Querprofile bei N 6 088 000, 6 089 500 und 6 091 000 gegen die Werte aus v1.0 (Wasserlinie bei O ≈ 456 000, 456 650, 457 200; Oberkante NHN +17 bis +21 m und +23 bis +32 m; 8 km vor der Küste −13,2 bis −13,7 m); Kante des Kliffs gegen `kante.csv`; Häuser gegen `bauten.bin` (Zahl und Lage); die App startet mit umbenanntem `D:\Daten`.
@@ -580,6 +900,137 @@ Was die Schritte der Aufbereitung für das Land tun und was Sylt davon tragen ka
 **Lieferumfang:** `Sylt.steuerhaus` (Titel, Unterzeile, Thema Nautik, Arbeitsbereich Betrachten, `menue.start = offen`, `einblendung.start = aus`, Quellen, Katalog), `Sylt.szenen` (Pegel, die neun Ansichten in UTM, ein erstes Szenario), Hauptklasse `com.dan.sylt.Sylt`, Ant-Ziel `klassisch` für v1.0, `Sylt.bat` auf die neue Hauptklasse.
 
 **Abnahme:** Gelände, Wasser und Himmel im Steuerhaus; je Ansicht ein Bild neben dem aus U0; Bilder/s; beide Wünsche in Sylt zu sehen.
+
+**U2 abgenommen (09.12.2026 23:27)** mit den bekannten Abweichungen (Kliff an der Wand 88,3 % statt 90 %, U2b1; fester Boden 98,9 % statt 99 %, U2c). Der Punkt „die App startet mit umbenanntem `D:\Daten`“ geht in die Abnahme von U3 über. **U3 freigegeben.**
+
+**Befund U3, 09.12.2026 (gelesen, nichts gebaut)**
+
+| Teil | Bei Hooge | Für Sylt |
+|---|---|---|
+| Hauptklasse | `com.dan.hallighooge.HalligHooge`: eine Zeile, `Szenenapp.starten(MANIFEST, args)`; dazu `--vorschau` (Bilder des Katalogs ohne Fenster), `--szenario`, `--sekunden` | `com.dan.sylt.Sylt` genauso; `--vorschau` gibt die Bilder für den Vergleich mit U0 |
+| Manifest | `Hooge.steuerhaus` (339 Zeilen): Titel, Logo, Thema, Arbeitsbereich, Quellen (11), Katalog, Minikarte, Ortsnamen, Regie, Zu Fuß, Lesezeichen | für U3: Titel, Unterzeile, Thema Nautik, Betrachten, `menue.start = offen`, `einblendung.start = aus`, Quellen, Katalog, Minikarte. Regie, Zu Fuß, Atlas, Lesezeichen kommen mit ihren Stufen |
+| Szenendatei | `Hooge.szenen` (654 Zeilen): `daten`, `gebiet`, Pegel, Ansichten, Szenarien, Schwimmer | `daten`, `gebiet`, Pegel Kampen (aus U2c), die Ansichten, ein Szenario; keine Schwimmer (F15 A) |
+| Ort der Daten | Aufbereitung nach `D:\Daten\HalligHooge\gebiet`, die App liest `HalligHooge\daten\gebiet` (2,8 GB): umgezogen mit `lauf.demo.DatenUmzug` (D1), ohne `quellen\topography…tif` und `geschlossen`, jede Datei geprüft, `daten =` umgestellt | das Gebiet liegt nur in `D:\Daten\Sylt\gebiet` (5,3 GB, davon `quellen` 1,9 und `geschlossen` 0,8 GB nur für die Aufbereitung). **`D:\Daten` soll nach Abschluss auf die Wechselplatte** – die App darf dort nicht lesen |
+| Szenario ohne Archiv | `live`: der Lauf rechnet neben dem Bild, aus der Ruhe mit 3 h Anlauf; `stufen = G0 \| G1 \| G2 G3`, `fenster3` = G3 als Fenster um Hooge (500 × 400 Zellen), Zeitraffer 100 | ein Archiv gibt es erst mit U4; U3 braucht `live`. G3 von Sylt hat 700 × 850 Zellen (595 000; Hooges Fenster 200 000), G4 1 000² zu 2 m |
+| Start | `HalligHooge.cmd`, Abbild als `.exe` | `Sylt.bat` startet heute v1.0 (`-Xmx6g`, JOGL-Schalter); NetBeans `main.class = com.dan.sylt.app.SyltApp` |
+
+- **Die neun Ansichten aus v1.0** (`camera/Ansichten.java`, Szenenkoordinaten um O 457 600, N 6 091 170): Am Kliff, Treppe, Kliffkante, Spülsaum, Quermarkenfeuer, Kampener Leuchtturm, Uwe-Düne, Bohlenweg, Vogelauge; Vergleichsbilder `U0_v10_*.png`. Leuchtturm und Quermarkenfeuer (U9), Treppe und Bohlenweg (U9) zeigen in Sylt 2 bis dahin nur Gelände, Wasser und Himmel; das Kliff ist bis U7 Höhenfeld mit Luftbild.
+- **Tempo (U0):** v1.0 38–72 Bilder/s in Full HD auf Mittel; Hooge 58 ruhig, 29 mit Seegang im kleinen Fenster. Eine Zusage gibt es erst nach der Messung (Abschnitt 10).
+- **Abende im Juli 2026** vor Kampen (ERA5, 19 UTC; Sonnenuntergang gegen 20 UTC): 20.07. klar (6 % Wolken), 18 °C, 9,8 m/s aus NNW, Hs 1,3 m · 14.07. klar, 21 °C, 6,8 m/s aus N, Hs 0,8 m · 15.07. wolkenlos, 20 °C, 4,6 m/s aus NNO, Hs 0,7 m · 12.07. fast klar, 19 °C, 2,6 m/s, Hs 1,0 m.
+
+**Zuschnitt U3** (Vorschlag, gilt mit den Antworten)
+
+- **U3a Gerüst und Daten:** `com.dan.sylt.Sylt`, `Sylt.steuerhaus`, `Sylt.szenen`; `main.class` auf Sylt 2, Ant-Ziel `klassisch` und `Sylt_klassisch.bat` für v1.0, `Sylt.bat` auf Sylt 2; Umzug des Gebiets; Lauf mit Start, Vorschau der Ansichten, Bilder/s und der Probe mit umbenanntem `D:\Daten`.
+- **U3b Sichtprüfung** bei dir: Menüleiste (F10), HUD aus beim Start, je Ansicht das Bild neben dem aus U0; danach die Messlatte für Bilder/s (Abschnitt 10).
+
+**Fragen F39–F44** (A ist die Empfehlung)
+
+- **F39 Ort des Gebiets:** A wie Hooge: `DatenUmzug` nach `Sylt\daten\gebiet` (ohne `quellen` und `geschlossen`, rund 2,6 GB; neben den Daten von v1.0, die bis v2.0 bleiben); `daten =` zeigt dorthin, die Aufbereitung schreibt weiter nach `D:\Daten\Sylt\gebiet`, nach jeder neuen Aufbereitung wird umgezogen · B bis U12 aus `D:\Daten\Sylt` lesen und erst am Schluss umziehen (die Probe mit umbenanntem `D:\Daten` dann erst in U12).
+- **F40 Erstes Szenario:** A „live“ am Sommerabend 20.07.2026, ab 16:00 UTC mit 3 h Anlauf: klar, auflandiger Wind, 1,3 m Brandung – das Projekt der Brandung · B „live“ am 15.07.2026: wolkenlos, ruhig, 0,7 m · C beide als Szenarien.
+- **F41 Größe des Laufs:** A wie Hooge: `G0 | G1 | G2 G3`, G3 als Fenster um Kampen (O 453–461 km, N 6 084–6 094 km: 400 × 500 Zellen, so groß wie Hooges); G4 kommt mit der Brandung in U5 · B ganz G3 (700 × 850), Tempo messen · C mit G4 schon jetzt.
+- **F42 Ansichten:** A alle neun aus v1.0, nach UTM umgerechnet (Ort, Höhe, Richtung, Neigung, Bildwinkel), im Katalog nach Kliff, Strand, Türme, Überblick; was fehlt (Türme, Treppe, Bohlenweg), kommt mit seiner Stufe · B nur die fünf, die schon zeigen, was sie heißen (Am Kliff, Kliffkante, Spülsaum, Uwe-Düne, Vogelauge).
+- **F43 Einblendungen:** A Minikarte über G3 jetzt; Ortsnamen aus OpenStreetMap (`orte.txt`, Werkzeug von Hooge) jetzt, aus dem vorhandenen Auszug ohne Netz · B nur die Minikarte, Ortsnamen mit Atlas und Startseite in U11.
+- **F44 Messlatte:** A in U3 nur messen (je Ansicht, Full HD, Mittel, gegen die Tabelle aus U0); die Messlatte schlage ich nach der Messung vor, du entscheidest bei der Abnahme · B jetzt festlegen: 30 Bilder/s auf Mittel in jeder Ansicht.
+
+**F39–F44: alle A (09.12.2026 23:33).**
+
+**U3a gebaut, 09.12.2026 (Lauf offen)**
+
+| Datei in Sylt | Inhalt |
+|---|---|
+| `src/com/dan/sylt/Sylt.java` | Hauptklasse von Sylt 2: `Szenenapp.starten(src/szenen/Sylt.steuerhaus, args)` wie Hooge |
+| `src/szenen/Sylt.steuerhaus` | Titel „Sylt“, Unterzeile „Rotes Kliff bei Kampen – das Projekt der Brandung“, Fassung 2.0-U3, Logo HARBOR, Symbol `Sylt.png` (aus `ui/icon/sylt_256.png`, dazu `Sylt.ico`), Thema Nautik, Betrachten, `menue.start = offen`, `einblendung.start = aus`, `einblendung.umfang = alles`; Minikarte über dem Fenster des Laufs; Ortsnamen (Insel, Ort, Kirche; „Kampen (Sylt)“ → „Kampen“; dazu Kampener Leuchtturm, Quermarkenfeuer, Uwe-Düne, Rotes Kliff mit den Lagen aus v1.0); neun Quellen; Katalog Kliff, Strand, Türme und Dünen, Überblick |
+| `src/szenen/Sylt.szenen` | `daten = D:\Daten\Sylt` (der Umzug stellt um), `gebiet = ${daten}\gebiet`; Pegel Kampen 456 300 / 6 089 500, Umkreis 300 m; die neun Ansichten (Tabelle unten); Szenario `sommerabend`: live ab 20.07.2026 16:00 UTC, `G0 \| G1 \| G2 G3`, Fenster `250 200 400 500`, Zeitraffer 100, Ansicht Am Kliff, Wetter aus ERA5 |
+| `nbproject/project.properties` | `main.class = com.dan.sylt.Sylt`; `run.jvmargs` wie Hooge (`-Xmx12g --enable-native-access=ALL-UNNAMED -Dorg.lwjgl.system.stackSize=256`) |
+| `build.xml` | Ziel `klassisch`: v1.0 (`SyltApp`) mit seinen alten Schaltern |
+| `Sylt.bat`, `Sylt_Konsole.bat` | starten Sylt 2 (Optionen des Steuerhauses gehen durch); `Sylt_Verknuepfung.bat` zeigt damit auch auf Sylt 2 |
+| `Sylt_klassisch.bat` | startet v1.0 (`-cp dist\Sylt.jar com.dan.sylt.app.SyltApp`, Schalter wie bisher) |
+| `tools/orte/orte.py` | Kopie aus HalligHooge; mit `--gebietsname sylt_szene` und `--osm …\osm_szene.json` ohne Netz |
+| `tools/app_schliessen.ps1` | schließt Sylt (Sylt.jar oder SyltApp) vor dem Bau |
+| `tools/u3_probe.ps1` | eine Probe: frische Einstellungen (Szenario, Ansicht, Qualität Mittel, maximiert, Ton aus), `dist\Sylt.jar --sekunden 60`, Aufnahme des Fensters nach 50 s als PNG |
+| `tools/lauf_U3a.cmd` | 0 Sylt und Hooge schließen · 1 `ant jars`, `ant clean jar` · 2 Ortsnamen · 3 `DatenUmzug` nach `Sylt\daten` (ohne `quellen\topography_2021_ger.tif` und `geschlossen`, wie Hooge), stellt `daten =` um · 4 Probe Am Kliff mit umbenanntem `D:\Daten` (`D:\Daten_U3a`), Menüprobe, erwartet Menüleiste offen, HUD aus, keine Kacheln · 5 die neun Ansichten je 60 s mit Aufnahme |
+
+Gesichert vor dem Ändern: `_transfer\vorU3a\` (`Sylt.bat`, `Sylt_Konsole.bat`, `build.xml`, `project.properties`).
+
+*Die neun Ansichten* (aus `camera/Ansichten.java`; Lage aus der Wasserlinie bzw. den Orten in `scene/Site.java`; Neigung im Kern positiv nach oben, in v1.0 positiv nach unten):
+
+| Schlüssel | Name | Ost / Nord | Höhe | Richtung | Neigung |
+|---|---|---|---|---|---|
+| `am_kliff` | Am Kliff | 456 548 / 6 089 300 | 1,7 m über Grund | 18° | +10° |
+| `treppe` | Treppe | 456 819 / 6 089 900 | 1,7 m | 192° | −8° |
+| `kliffkante` | Kliffkante | 456 748 / 6 089 500 | 1,7 m | 258° | −24° |
+| `spuelsaum` | Spülsaum | 456 390 / 6 089 000 | 0,6 m | 292° | −2° |
+| `quermarkenfeuer` | Quermarkenfeuer | 457 518 / 6 091 089 | 1,7 m | 45° | +6° |
+| `leuchtturm` | Kampener Leuchtturm | 457 510 / 6 089 007 | 1,7 m | 90° | +7° |
+| `uwe_duene` | Uwe-Düne | 457 133 / 6 089 904 | 1,7 m | 270° | −6° |
+| `bohlenweg` | Bohlenweg | 457 763 / 6 090 984 | 1,7 m | 320° | +2° |
+| `vogelauge` | Vogelauge | 453 470 / 6 089 200 | 600 m NHN | 74° | −11° |
+
+Alle Bildwinkel 55° senkrecht wie in v1.0. Alle Orte liegen im Fenster des Laufs.
+
+*Warum ein eigenes Probe-Skript:* `--vorschau` des Steuerhauses rechnet nur Szenarien aus einem Archiv („Live-Szenarien bekommen kein Bild“), und ein Archiv gibt es erst mit U4. Die Probe nimmt darum die App selbst (gemerkte Ansicht aus der Einstellungsdatei, `--sekunden` misst Bilder/s) und nimmt das Fenster vom Bildschirm auf.
+
+**Prüfsteine U3a** (vor dem Lauf gesetzt, [G]):
+
+- Bau Exit 0; `dist\Sylt.jar` startet Sylt 2.
+- Ortsnamen: mindestens 10 Orte in `orte.txt`.
+- Umzug Exit 0, jede Datei gegen das Original geprüft; `daten =` zeigt auf `Sylt\daten`; `Sylt\daten\gebiet` rund 2,6 GB.
+- **Probe ohne `D:\Daten`:** die Bühne öffnet, das erste Bild kommt, kein Fehler; Prüfstein 6 des Steuerhauses: Menüleiste offen, Einblendungen aus, keine Kacheln; Menüprobe U1-3 (Befehl, Griff, Alt, Kinoblick) in Ordnung.
+- **Neun Ansichten:** je ein Bild; Bilder/s gemessen (der Prüfstein 4 des Steuerhauses verlangt 30; unter 30 gibt die App Exit 2 – das zählt hier als Messung, nicht als Abbruch, F44 A).
+
+**Erwartung:** Gelände mit Luftbild, Wasser und Himmel am Sommerabend; das Kliff als Höhenfeld (Netz der Wand erst U7); keine Türme, keine Treppe, kein Bohlenweg (U9); Brandung nur so weit, wie der Kern sie ohne G4 zeigt (U5). Bilder/s: unbekannt; Hooge im gleich großen Fenster 58 ruhig, 29 mit Seegang.
+
+**Lauf U3a, 09.12.2026 23:46–23:58 (12 min)**
+
+| Schritt | Ergebnis |
+|---|---|
+| 0, 1 Bauen | `ant jars` und `ant clean jar` Exit 0 in 11 s; `dist\Sylt.jar` 1 750 400 Bytes, `lib\Renderer.jar` 84 490 914 Bytes (23:17) |
+| 2 Ortsnamen | 21 Orte; in der App 24 (mit den vier aus dem Manifest, „Kampen“ umbenannt) |
+| 3 Umzug | 555 Dateien, 2,46 GB kopiert und geprüft (31 s); `daten = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten` in `src` und `build` |
+| 4 Probe ohne `D:\Daten` | `D:\Daten` hieß während der Probe `D:\Daten_U3a`, danach wieder `D:\Daten`. Bühne offen nach 3,5 s, erstes Bild nach 12,8 s; **Prüfstein 6: Menüleiste offen, Einblendungen aus, 0 Kacheln**; **U1-3: Menüleiste klappt über F10, Griff, Alt, Kinoblick**; 35,7 Bilder/s; kein Fehler |
+| 5 Neun Ansichten | je 60 s, je eine Aufnahme 1 920 × 1 020 (`U3a_<Ansicht>.png`), kein Fehler |
+
+Bilder/s je Ansicht (Mittel der zweiten Hälfte von 60 s, Bild 1 890 × 702, Qualität Mittel, Sommerabend live; daneben v1.0 aus U0, Full HD Mittel = 1 498 × 842):
+
+| Ansicht | Sylt 2 | v1.0 | Ansicht | Sylt 2 | v1.0 |
+|---|---|---|---|---|---|
+| Am Kliff | 43,0 | 59 | Kampener Leuchtturm | 41,3 | 72 |
+| Treppe | 34,3 | 49 | Uwe-Düne | 29,9 | 42 |
+| Kliffkante | 26,0 | 38 | Bohlenweg | 34,2 | 44 |
+| Spülsaum | 22,3 | 56 | Vogelauge | 24,0 | 68 |
+| Quermarkenfeuer | 35,8 | 48 | Mittel | 33,2 | 53 |
+
+Die Werte schwanken in jeder Probe zwischen rund 30 und 60 (im Takt der Physik). Sylt 2 ist im Mittel ein Drittel langsamer als v1.0, mit Seegang, Physik und Brandung des Kerns; die Bühne rechnet den Lauf neben dem Bild.
+
+**Was die Bilder zeigen** (gegen `U0_v10_*.png`)
+
+- Die Blicke stimmen: Am Kliff die Wand rechts, die See links, der Strand die Küste entlang; Treppe mit dem Hang links; Kliffkante hinunter über Dünen auf die See; Spülsaum in die Sonne; Uwe-Düne über die Dünen.
+- **Wetter:** grauer, diesiger Himmel, flaches Licht. Ursache: Ohne Zeile `wetter` gilt im Live-Szenario das **Live-Wetter von heute an der Hallig Hooge** (`Buehne.setzeWetter`, `Ort.HOOGE`; Zeile der App: „Live Hallig Hooge: aufziehend, Bft 4, Sicht 9 km, 6 °C“). Die Physik rechnet mit ERA5 vom Juli, das Bild aber mit dem Dezember.
+- **Farbe:** Gelände und Strand grau bis graubraun, das Kliff nicht rot. Die Albedo kommt richtig mit allen 13 Klassen an (`core.szene.Boden`). Die Farben aus dem DOP20 sind blass (F33), dazu das trübe Licht. Das rote Kliff macht `render.kliff` (U7).
+- **Tide:** Pegel Kampen ±0,00 m über die ganzen 80 min Szenenzeit. `physics.tide`: der Antrieb wächst ab dem Start über 3 h von 0 auf 1 (`anteil`), dann braucht die Gezeit aus G0 noch, bis sie vor Kampen steht. Hooges Live-Lauf startet darum um 03:00 UTC.
+- **Vogelauge:** fast nur Grau – 600 m über der See in der Sicht von 9 km des Live-Wetters.
+- **Spülsaum:** die „Lahnungen“ aus U2b2 stehen als schwarze Pfahlreihe im Wasser (bekannt, U5).
+- Der helle Streifen über Strand und Dünen (Am Kliff, Kliffkante) ist ein Weg der Gestalt (Asphalt, Klinker).
+
+**Fragen F45–F47** (A ist die Empfehlung)
+
+- **F45 Wetter des Sommerabends:** A eine Wetterdatei `src/szenen/wetter/sommerabend.wetter` nach dem Muster von Hooges `ruhig.wetter`: klar, Werte aus ERA5 vor Kampen am 20.07. (18 °C, 9,8 m/s aus NNW, kaum Wolken) · B eine Zeile `wetter = lage KLAR` (Werte der Lage) · C Live-Wetter von Sylt statt Hooge (`live <Ort>`, der Ort fehlt noch in `Orte`) – passt zu „live“, nicht zum Sommerabend.
+- **F46 Start des Laufs:** A Start 20.07. 12:00 UTC (Anlauf bis 15 UTC, um 17 UTC liegt die Tide vor Kampen; mit Zeitraffer 100 nach rund 3 min); in U4 wird der Sommerabend ein Archiv und „live“ ein eigenes Szenario · B so lassen bis U4.
+- **F47 Messlatte Bilder/s** (F44 A, nach der Messung): A im Live-Lauf ≥ 20 in jeder Ansicht auf Mittel (heute 22–43); ≥ 30 wird nach U4 mit Archiv neu gemessen (dort rechnet die Bühne keinen Lauf) · B ≥ 30 jetzt (vier Ansichten verfehlen) · C keine Messlatte bis U5.
+
+**F45–F47: alle A (10.12.2026 00:29).** Messlatte im Live-Lauf: ≥ 20 Bilder/s in jeder Ansicht auf Mittel; ≥ 30 wird nach U4 mit Archiv neu gemessen.
+
+**Nachbesserung U3a2, 10.12.2026 (Nachlauf offen)**
+
+| Datei | Änderung |
+|---|---|
+| `src/szenen/wetter/sommerabend.wetter` (neu) | Regiebuch nach Hooges `ruhig.wetter`, Werte aus ERA5 vor Kampen am 20.07.2026: 12–14 UTC Haufenwolken 5,5/8, Nordwest 9 m/s, 18 °C, 63 % · 14–16 UTC es klart auf (3/8) · 16–19 UTC klar (1,8/8), 9,7 m/s aus 327° · 19–24 UTC wolkenlos, 9 m/s aus 343°, 77 % · danach klare Nacht; Sicht 30 km, 1 021–1 023 hPa |
+| `src/szenen/Sylt.szenen` | Sommerabend: Start 2026-07-20T12:00Z (Name „… ab 20.07.2026, 14:00 Uhr“), `wetter = datei wetter\sommerabend.wetter` |
+| `tools/lauf_U3a2.cmd` (neu) | 0 Sylt schließen · 1 `ant jar` · 2 die neun Ansichten je 280 s, Aufnahme nach 250 s (mit Zeitraffer 100 rund 19 UTC, eine Stunde vor Sonnenuntergang), `U3a2_<Ansicht>.png` |
+
+**Erwartung an den Nachlauf:** klarer, warmer Himmel und Abendlicht statt Dezembergrau; die Pegelkurve von Kampen bewegt sich nach dem Anlauf (Tidenhub vor Kampen rund 1,6 m); Bilder/s im Mittel der zweiten Hälfte von 280 s ≥ 20 in jeder Ansicht. Die Farbe von Gelände und Kliff bleibt, wie sie ist (F33 A, U7).
+
+
 
 ### U4 bis U12 — Umriss
 
@@ -612,13 +1063,23 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 
 ## 11. Offene Punkte
 
-- **F26–F31 beantworten** (Abschnitt 9, U2); danach baut Claude U2b1.
-- **Nachlauf `tools\lauf_U2a2.cmd`** starten (F25 A; ohne Netz, rund 4 min).
+- **Nachlauf `tools\lauf_U3a2.cmd`** starten (rund 45 min, ohne Netz, Fenster der App nicht verdecken); danach die Sichtprüfung U3b.
+- Erledigt: F45–F47 alle A (00:29).
+- Erledigt: Lauf U3a (23:46–23:58), alle Prüfsteine von U3a halten.
+- Erledigt: F39–F44 alle A (23:33).
+- Erledigt: U2 abgenommen (23:27).
+- Erledigt: Läufe U2c0 (15 Dateien ERA5) und U2c1 (23:15–23:22, 26 von 27).
+- `lauf_U2_era5.cmd` ist durch `lauf_U2c0.cmd` überholt und kann weg, ebenso `lauf_U2a2.cmd`.
+- Erledigt: F34–F38 alle A (22:29).
+- Erledigt: U2b2 abgenommen (22:23), F33 A (Heide und Gehölz am Bild in U3).
+- Erledigt: Lauf U2b2 (22:03–22:11); `D:\Daten\LOD2` trägt die 65 Kacheln von v1.0 (3 930 Häuser, alle Kennungen wie in v1.0).
+- **Buhnen am Weststrand** (U5) und **Zahl der Gehölze** (U3) im Blick behalten.
+- `lauf_U2a2.cmd` ist überholt (der Lauf U2b1 enthielt ihn) und kann weg.
+- **`Korn`** an die Klassenliste anpassen: mit U2c (Schritt `sediment`).
 - **U6** um den Bewuchs von Heide und Düne erweitern (Vorschlag aus dem Befund U2b), wenn die Stufe beginnt.
 - Erledigt: Lauf U2a (zweiter Lauf 17:32–17:49), ausgewertet.
-- **ERA5 für 07/2026** laden (`tools\lauf_U2_era5.cmd`); eilt nicht, gebraucht ab U2c.
 - **Netz:** OpenStreetMap und ERA5 lädt das Kartenwerkzeug auf dem Ryzen; Claudes Umgebung kommt an diese Dienste nicht.
-- **Nicht committet:** die Änderungen in Steuerhaus (sechs Dateien) und Renderer (eine Datei), in Sylt die Läufe U1 und U1b, ihre Statusdateien, die Dateien von U2a (`gebiet/`, `tools/kartenmaterial/`, `tools/U2Profile.java`, `tools/klassen/`, `tools/lauf_U2a.cmd`, `lauf_U2a2.cmd`, `lauf_U2_era5.cmd`), ihre Statusdateien und das Werkbuch.
+- **Nicht committet:** die Änderungen in Steuerhaus (sechs Dateien) und Renderer (eine Datei), in Sylt die Läufe U1 und U1b, ihre Statusdateien, die Dateien von U2a (`gebiet/`, `tools/kartenmaterial/`, `tools/U2Profile.java`, `tools/klassen/`, `tools/lauf_U2a.cmd`, `lauf_U2a2.cmd`, `lauf_U2_era5.cmd`), ihre Statusdateien und das Werkbuch; von U2b1 in Sylt `gebiet/Sylt.rezept`, `tools/U2Klassen.java`, `tools/klassen/U2Klassen.class`, `tools/vergleich.py`, `tools/lauf_U2b1.cmd`, im Renderer `aufbereitung/Rauheit.java`, `Aufbereitung.java`, `README.md`; von U2b2 in Sylt `tools/u2b2_pruefung.py`, `tools/lauf_U2b2.cmd`, `tools/lauf_U2b1.cmd` und die Statusdateien, im Renderer dazu `aufbereitung/Luftbild.java`, `Gestaltkarte.java`, `core/szene/Boden.java`. Von U2c in Sylt `gebiet/Sylt.rezept`, `tools/lauf_U2c0.cmd`, `tools/lauf_U2c1.cmd`, `tools/u2c_pruefung.py`, im Renderer `aufbereitung/Korn.java`, `Aufbereitung.java`, `README.md`. Von U3a in Sylt `src/com/dan/sylt/Sylt.java`, `src/szenen/` (`Sylt.steuerhaus`, `Sylt.szenen`, `Sylt.png`, `Sylt.ico`), `nbproject/project.properties`, `build.xml`, `Sylt.bat`, `Sylt_Konsole.bat`, `Sylt_klassisch.bat`, `tools/orte/orte.py`, `tools/app_schliessen.ps1`, `tools/u3_probe.ps1`, `tools/lauf_U3a.cmd`. Von U3a2 `src/szenen/wetter/sommerabend.wetter`, `tools/lauf_U3a2.cmd`.
 - **Bekannte Abweichung von Sylt klassisch** (mit U0 abgenommen): „Uwe-Düne: Brandung fern“ in `ant pruefung`. `SoundscapeCheck` ist seit dem Lauf U1 erledigt.
 - **Commits macht Daniel selbst** (entschieden 09.12.). Claude committet und pusht nichts.
 - **Datenbank:** `ant startdaten` schreibt nur die Datei `db/sql/04_startdaten.sql` neu. Ein bestehendes Schema SYLT behält die 956 alten Presetwerte, bis die Startdaten dort neu eingespielt werden; das ist Sache von U11.
@@ -646,3 +1107,17 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 | 09.12.2026 | U2a | zweiter Lauf (17:32–17:49): OSM über Geofabrik/GDAL statt Overpass (Ausweich nicht von Claude); Aufbereitung Exit 0 in 127,5 s, G0–G3 gebacken; `U2Profile` startete auf dem Ryzen nicht, bei Claude auf Kopien 13 von 13 Prüfsteinen. **Zur Abnahme** | 09.12.2026, MD5 `536abb85…` | unverändert |
 | 09.12.2026 | U2a | **abgenommen** (18:01); F25 A gebaut (Löcher als Multipolygon, Datum des Auszugs, Befehl `osm-pbf`), Nachlauf `lauf_U2a2.cmd` offen | unverändert | unverändert |
 | 09.12.2026 | U2b | freigegeben; Befund (der Kern kennt nur die acht Klassen der Hallig), Zuschnitt U2b1/U2b2, Fragen F26–F31 offen; nichts gebaut | unverändert | unverändert |
+| 09.12.2026 | U2b1 | F26–F31 alle A (21:02); Renderer: weitere Rauheitsklassen aus dem Rezept; Sylt: fünf Klassen, Karte von v1.0, nasser Strand als Sand; bei Claude: alter Zweig bytegleich, Probe am Kliff; Abweichung von F27 A (Band abgeschaltet), F32 offen; Lauf U2b1 offen | wird im Lauf neu gebaut | wird im Lauf neu gebaut |
+| 09.12.2026 | U2b1 | Lauf U2b1 (21:25–21:32): Hooge Byte für Byte gleich; Sylt mit 13 Klassen gebacken; `U2Profile` 13 von 13; F32 A; Kliff an der Wand ab 15 m 88,3 % statt 90 %. **Zur Abnahme** | 09.12.2026 21:27, 84 486 413 Bytes | 09.12.2026, im Lauf neu gebaut |
+| 09.12.2026 | U2b1 | **abgenommen** (21:41) mit der Abweichung am Kliff | 09.12.2026 21:27 | unverändert |
+| 09.12.2026 | U2b2 | gebaut: `Luftbild`, `Gestaltkarte`, `Boden` für beliebig viele Klassen; Rezept für Luftbild, Häuser, Gestalt, Gehölz; Befund LoD2 (Häuser in `D:\Daten\LOD2`); bei Claude an verkleinerten Daten geprobt; Lauf U2b2 offen | wird im Lauf neu gebaut | wird im Lauf neu gebaut |
+| 09.12.2026 | U2b2 | Lauf U2b2 (22:03–22:11): Hooge Byte für Byte gleich; Sylt: Luftbild (94 Kacheln, Rest 39 / 32 / 35 %), 3 930 Häuser (Kennung und Lage wie v1.0), Gestalt 75 Kacheln, 74 211 Gehölze; 13 von 13 Prüfsteinen; Heide und Gehölz gegen Sentinel-2 zu hell, F33 offen. **Zur Abnahme** | 09.12.2026 22:06, 84 489 694 Bytes | 09.12.2026, im Lauf neu gebaut |
+| 09.12.2026 | U2b2 | **abgenommen** (22:23); F33 A | 09.12.2026 22:06 | unverändert |
+| 09.12.2026 | U2c | freigegeben; Befund (G0–G2 und die Quellen sind Hooges; neu fehlen ERA5 07/2026, ein Bezugspegel vor dem Kliff und die festen Klassen im Sediment); Zuschnitt U2c0/U2c1; Fragen F34–F38 offen; nichts gebaut | unverändert | unverändert |
+| 09.12.2026 | U2c | F34–F38 alle A (22:29); gebaut: `sediment.fest` im Renderer, Rezept U2c, `lauf_U2c0.cmd` (ERA5), `lauf_U2c1.cmd`, `u2c_pruefung.py` (27 Prüfsteine, am Nachbau erprobt); Läufe offen | wird im Lauf neu gebaut | wird im Lauf neu gebaut |
+| 09.12.2026 | U2c | Läufe U2c0 (15 Dateien ERA5) und U2c1 (23:15–23:22): Hooge Byte für Byte gleich; Sylt: Tide, Pegel, Antrieb 07/2026 mit 10/2026 und 12/2013, Wind, Seegang, Luft, Böe, Sediment; Kampen M2 0,823 m (v1.0 0,821); 26 von 27, fester Boden 98,9 % statt 99 % (Prüfstein zählt in 10 m, der Schritt in 1 m). **Zur Abnahme** | 09.12.2026 23:17, 84 490 914 Bytes | 09.12.2026, im Lauf neu gebaut |
+| 09.12.2026 | U2 | **abgenommen** (23:27) mit den bekannten Abweichungen; U3 freigegeben | 09.12.2026 23:17 | unverändert |
+| 09.12.2026 | U3 | Befund (Gerüst nach Hooge; Gebiet nur in `D:\Daten`; erstes Szenario nur „live“; G3 dreimal so groß wie Hooges Fenster); Zuschnitt U3a/U3b; Fragen F39–F44 offen; nichts gebaut | unverändert | unverändert |
+| 09.12.2026 | U3a | F39–F44 alle A (23:33); gebaut: `com.dan.sylt.Sylt`, `Sylt.steuerhaus`, `Sylt.szenen` (neun Ansichten, Sommerabend live), Start von Sylt 2 und klassisch, Ortsnamen, Umzug, Probe-Skript; Lauf U3a offen | unverändert | unverändert |
+| 10.12.2026 | U3a | Lauf U3a (09.12., 23:46–23:58): Bau, 21 Orte, Umzug 2,46 GB nach `Sylt\daten`, Probe ohne `D:\Daten` mit Menüleiste offen und HUD aus, neun Ansichten mit Bild; 22–43 Bilder/s (v1.0 38–72). Befunde: Live-Wetter von Hooge, Tide im Anlauf, blasse Farbe; F45–F47 offen | 09.12.2026 23:17 (lib) | im Lauf kopiert |
+| 10.12.2026 | U3a2 | F45–F47 alle A (00:29); Wetter des Sommerabends als Regiebuch nach ERA5, Start 12:00 UTC, Messlatte ≥ 20 Bilder/s; Nachlauf U3a2 offen | unverändert | unverändert |

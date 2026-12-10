@@ -1,0 +1,321 @@
+Status_U2b2_2
+
+
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx12g -cp "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\_transfer\Renderer_vor_U2b2.jar" com.dan.aufbereitung.Aufbereitung "C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\gebiet\Hooge.rezept" --schritte luftbild,gestalt --ziel D:\Daten\Sylt\_probe\hooge
+Aufbereitung 0.6, Rezept C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\gebiet\Hooge.rezept, Schritte luftbild, gestalt, 09.12.2026 22:07
+  name = HalligHooge
+  daten = D:\Daten\HalligHooge
+  ziel = D:\Daten\Sylt\_probe\hooge
+  grund.datei = bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+  grund.gebiet = 428000 6011000 502000 6097000
+  grund.stufe = 10m
+  land.ordner = hoehe\dgm1
+  land.jahre = 2024
+  land.gebiet = 454000 6025000 478000 6057000
+  land.stufe = 1m
+  land.fuellwert = 1.30
+  land.toleranz = 0.002
+  land.flaeche = 100
+  naht.saum = 10
+  naht.saum.max = 40
+  naht.steigung = 0.2
+  g0.gebiet = -15 43 13 64
+  g0.zelle = 12 18
+  g0.teilung = 3
+  g1.gebiet = 6.0 53.2 9.1 55.8
+  g1.zelle = 1000
+  g1.fein = 10
+  g2.gebiet = 428000 6011000 502000 6097000
+  g2.zelle = 200
+  g2.fein = 20
+  g3.gebiet = 454000 6025000 478000 6057000
+  g3.zelle = 20
+  g3.fein = 20
+  g4.suedwest = 469900 6045600
+  g4.zelle = 2
+  g4.zellen = 1000
+  g4.fein = 2
+  grob.stufe = 100m
+  grob.emodnet = bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+  grob.gebco = bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+  grob.unter = -0.5
+  grob.feld = 10000
+  grob.punkte = 100
+  natural_earth = vektor\natural_earth\ne_10m_admin_0_countries.zip
+  schliessen.hoehe = 4.0
+  schliessen.luecke = 60
+  schliessen.auf = 10.0
+  zu.Pellworm = 478500 6043500
+  zu.Foehr = 470000 6066000
+  zu.SyltOst = 460100 6081300
+  offen.Hooge = 470779 6047148
+  bauwerke.osm = vektor\osm_szene\osm_szene.json
+  bauwerke.deiche = man_made=dyke|embankment; embankment=yes
+  bauwerke.ohne = historic=*
+  bauwerke.korridor = 5
+  bauwerke.luecke = 60
+  siel.punkte = waterway=lock_gate|sluice_gate
+  siel.wege = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+  siel.bruecke = bridge=yes
+  siel.abstand = 20
+  siel.rinne = 0.5
+  siel.umgebung = 50
+  siel.a = 1.0
+  siel.mu = 0.6
+  ring.Hooge = 470779 6047148
+  rauheit.osm = vektor\osm_szene\osm_szene.json; vektor\osm_kueste\osm_kueste.json
+  rauheit.dtk5 = karten\dtk5\kacheln
+  rauheit.n = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035
+  rauheit.wasser.unter = -2.0
+  rauheit.sand.ueber = 1.0
+  rauheit.deich.breite = 8
+  rauheit.grob = 0.030
+  rauheit.grob.cd = 0.0025
+  rauheit.grob.tiefe = 1
+  lizenz.grund = TrilaWatt (BAW), CC BY 4.0
+  lizenz.land = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.osm = OpenStreetMap-Mitwirkende, ODbL 1.0
+  lizenz.dtk5 = DTK5 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.emodnet = EMODnet Bathymetry Consortium, frei mit Namensnennung
+  lizenz.gebco = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+  lizenz.natural_earth = Natural Earth, gemeinfrei
+  stand.grund = TrilaWatt Topographie 2021
+  stand.emodnet = EMODnet DTM über WCS, geladen 11.11.2026
+  stand.gebco = GEBCO 2025
+  stand.dtk5 = DTK5 Ausgabe 2025
+  vorgabe.gitter = G2
+  vorgabe.tide = M2 28.9841042
+  vorgabe.amplitude = gezeiten\easygsh_kennwerte\2015\2015_100m_m2_amplitude.tif
+  vorgabe.phase = gezeiten\easygsh_kennwerte\2015\2015_100m_m2_phase.tif
+  vorgabe.mittel = gezeiten\easygsh_kennwerte\2015\2015_100m_mean_tide_level_50q.tif
+  vorgabe.umkreis = 2000
+  pegel.Hooge = 470410 6048090
+  pegel.Wittduen = 460232 6053990
+  pegel.Pellworm = 480703 6039297
+  pegel.Hoernum = 454698 6068100
+  pegel.Dagebuell = 479842 6064848
+  lizenz.vorgabe = EasyGSH-DB (BAW), Lizenz laut Datenrepository (prüfen)
+  stand.vorgabe = EasyGSH-DB Kennwerte 2015
+  eot20.datei = gezeiten\eot20\EOT20.zip
+  eot20.rand = 0.5
+  eot20.umkreis = 2
+  pegelonline.ordner = gezeiten\pegelonline
+  pegelonline.grenzen = -6 8
+  pegelonline.spitze = 0.3
+  pegelonline.fenster = 15
+  antrieb.ordner = wetter\era5_cds
+  antrieb.schub = wetter\era5_cds_schub
+  antrieb.monat = 202610
+  wind.ordner = wetter\dwd_wind
+  wind.station.Helgoland = 02115
+  wind.station.List = 03032
+  seegang.ordner = wetter\era5_cds_seegang
+  luft.ordner = wetter\era5_cds_luft
+  lizenz.eot20 = EOT20 (DGFI-TUM, Hart-Davis u. a. 2021), CC BY 4.0
+  lizenz.pegelonline = PEGELONLINE (WSV), DL-DE Zero 2.0
+  lizenz.antrieb = ERA5 (Copernicus Climate Change Service, Hersbach u. a. 2023), Copernicus-Lizenz; enthält veränderte Copernicus-Informationen
+  stand.eot20 = EOT20 Version 1.0.0 (2021)
+  sediment.quelle = sediment\easygsh_sediment\EasyGSH_DB_Sedimentologie_2016.zip
+  sediment.vorgabe = 2e-4 0.40 0
+  sediment.reichweite = 10
+  lizenz.sediment = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0
+  gebaeude.ordner = gebaeude\lod2
+  gebaeude.gebiet = 461000 6043000 475000 6051000
+  gebaeude.ausnahmen = keine
+  gestalt.gebiet = 461000 6043000 475000 6051000
+  gestalt.osm = vektor\osm_szene\osm_szene.json
+  gestalt.unter_ufer = 0.3
+  gestalt.anleger = 2.6
+  zonen.ueberflutung = _p13\ueberflutung
+  zonen.pionier = -0.40
+  zonen.oben = 0.35
+  zonen.fenne = ohne_tide
+  gehoelz.bdom = hoehe\bdom
+  gehoelz.ndvi = 0.15
+  gehoelz.hoehe = 1.0
+Schritt luftbild
+  Eichung gegen die Bänder B04, B03, B02: Reflexion = Wert · 1.0E-4 + 0.0
+  22 Kacheln DOP20 aus D:\Daten\HalligHooge\luftbild\dop20, Eichung gegen S2B_32UMF_20260501_0_L2A
+  Bänder B04, B03, B02; 41377 Paare; d linear: g = 0,149 / 0,164 / 0,138, Rest 21,3 / 14,6 / 21,7 %; d sRGB: g = 0,285 / 0,316 / 0,314, Rest 29,9 / 24,3 / 36,4 %; gilt linear
+  Klasse 1 Watt: Albedo trocken 0,091 / 0,093 / 0,068, 8119784 Pixel
+  Klasse 2 Sand: Albedo trocken 0,082 / 0,086 / 0,073, 3589 Pixel
+  Klasse 3 Fenne: Albedo trocken 0,081 / 0,090 / 0,059, 4807790 Pixel
+  Klasse 4 Salzwiese: Albedo trocken 0,084 / 0,091 / 0,066, 174706 Pixel
+  Klasse 5 Deich: Albedo trocken 0,087 / 0,095 / 0,068, 208400 Pixel
+  Klasse 6 Warft und Bebauung: Albedo trocken 0,069 / 0,077 / 0,055, 83893 Pixel
+  Klasse 7 Wasser: Albedo trocken 0,069 / 0,071 / 0,052, 3569775 Pixel
+  Klasse 8 Deckwerk und Lahnung: Albedo trocken 0,077 / 0,079 / 0,061, 32063 Pixel
+  Schritt luftbild in 35,2 s.
+Schritt gestalt
+  46 Kacheln zu 500 m (92.0 MB), 131 Fethinge, 426 Gräben, 117 Priele, 323 Wege; Körper: 46 Lahnungen (14308 Pfähle), 45 Steinbuhnen, 9 Anleger und Stege, 15 Brücken mit Deck (von 43 in OSM), 198304 Dreiecke; Prüfstein 7: Mittellinie der Gräben im Wasser 99.9 %; Prüfstein 11: Fethinge zu 100.0 % Wasser (unter 90 %: 0); Prüfstein 14: Fuß der Pfähle 0.30 m unter dem Gelände
+  Schritt gestalt in 6,7 s.
+Fertig in 42,0 s.
+        1 Verzeichnis(se) wurde(n) verschoben.
+        1 Verzeichnis(se) wurde(n) verschoben.
+        1 Verzeichnis(se) wurde(n) verschoben.
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx12g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung "C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\gebiet\Hooge.rezept" --schritte luftbild,gestalt --ziel D:\Daten\Sylt\_probe\hooge
+Aufbereitung 0.6, Rezept C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\gebiet\Hooge.rezept, Schritte luftbild, gestalt, 09.12.2026 22:07
+  name = HalligHooge
+  daten = D:\Daten\HalligHooge
+  ziel = D:\Daten\Sylt\_probe\hooge
+  grund.datei = bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+  grund.gebiet = 428000 6011000 502000 6097000
+  grund.stufe = 10m
+  land.ordner = hoehe\dgm1
+  land.jahre = 2024
+  land.gebiet = 454000 6025000 478000 6057000
+  land.stufe = 1m
+  land.fuellwert = 1.30
+  land.toleranz = 0.002
+  land.flaeche = 100
+  naht.saum = 10
+  naht.saum.max = 40
+  naht.steigung = 0.2
+  g0.gebiet = -15 43 13 64
+  g0.zelle = 12 18
+  g0.teilung = 3
+  g1.gebiet = 6.0 53.2 9.1 55.8
+  g1.zelle = 1000
+  g1.fein = 10
+  g2.gebiet = 428000 6011000 502000 6097000
+  g2.zelle = 200
+  g2.fein = 20
+  g3.gebiet = 454000 6025000 478000 6057000
+  g3.zelle = 20
+  g3.fein = 20
+  g4.suedwest = 469900 6045600
+  g4.zelle = 2
+  g4.zellen = 1000
+  g4.fein = 2
+  grob.stufe = 100m
+  grob.emodnet = bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+  grob.gebco = bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+  grob.unter = -0.5
+  grob.feld = 10000
+  grob.punkte = 100
+  natural_earth = vektor\natural_earth\ne_10m_admin_0_countries.zip
+  schliessen.hoehe = 4.0
+  schliessen.luecke = 60
+  schliessen.auf = 10.0
+  zu.Pellworm = 478500 6043500
+  zu.Foehr = 470000 6066000
+  zu.SyltOst = 460100 6081300
+  offen.Hooge = 470779 6047148
+  bauwerke.osm = vektor\osm_szene\osm_szene.json
+  bauwerke.deiche = man_made=dyke|embankment; embankment=yes
+  bauwerke.ohne = historic=*
+  bauwerke.korridor = 5
+  bauwerke.luecke = 60
+  siel.punkte = waterway=lock_gate|sluice_gate
+  siel.wege = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+  siel.bruecke = bridge=yes
+  siel.abstand = 20
+  siel.rinne = 0.5
+  siel.umgebung = 50
+  siel.a = 1.0
+  siel.mu = 0.6
+  ring.Hooge = 470779 6047148
+  rauheit.osm = vektor\osm_szene\osm_szene.json; vektor\osm_kueste\osm_kueste.json
+  rauheit.dtk5 = karten\dtk5\kacheln
+  rauheit.n = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035
+  rauheit.wasser.unter = -2.0
+  rauheit.sand.ueber = 1.0
+  rauheit.deich.breite = 8
+  rauheit.grob = 0.030
+  rauheit.grob.cd = 0.0025
+  rauheit.grob.tiefe = 1
+  lizenz.grund = TrilaWatt (BAW), CC BY 4.0
+  lizenz.land = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.osm = OpenStreetMap-Mitwirkende, ODbL 1.0
+  lizenz.dtk5 = DTK5 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.emodnet = EMODnet Bathymetry Consortium, frei mit Namensnennung
+  lizenz.gebco = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+  lizenz.natural_earth = Natural Earth, gemeinfrei
+  stand.grund = TrilaWatt Topographie 2021
+  stand.emodnet = EMODnet DTM über WCS, geladen 11.11.2026
+  stand.gebco = GEBCO 2025
+  stand.dtk5 = DTK5 Ausgabe 2025
+  vorgabe.gitter = G2
+  vorgabe.tide = M2 28.9841042
+  vorgabe.amplitude = gezeiten\easygsh_kennwerte\2015\2015_100m_m2_amplitude.tif
+  vorgabe.phase = gezeiten\easygsh_kennwerte\2015\2015_100m_m2_phase.tif
+  vorgabe.mittel = gezeiten\easygsh_kennwerte\2015\2015_100m_mean_tide_level_50q.tif
+  vorgabe.umkreis = 2000
+  pegel.Hooge = 470410 6048090
+  pegel.Wittduen = 460232 6053990
+  pegel.Pellworm = 480703 6039297
+  pegel.Hoernum = 454698 6068100
+  pegel.Dagebuell = 479842 6064848
+  lizenz.vorgabe = EasyGSH-DB (BAW), Lizenz laut Datenrepository (prüfen)
+  stand.vorgabe = EasyGSH-DB Kennwerte 2015
+  eot20.datei = gezeiten\eot20\EOT20.zip
+  eot20.rand = 0.5
+  eot20.umkreis = 2
+  pegelonline.ordner = gezeiten\pegelonline
+  pegelonline.grenzen = -6 8
+  pegelonline.spitze = 0.3
+  pegelonline.fenster = 15
+  antrieb.ordner = wetter\era5_cds
+  antrieb.schub = wetter\era5_cds_schub
+  antrieb.monat = 202610
+  wind.ordner = wetter\dwd_wind
+  wind.station.Helgoland = 02115
+  wind.station.List = 03032
+  seegang.ordner = wetter\era5_cds_seegang
+  luft.ordner = wetter\era5_cds_luft
+  lizenz.eot20 = EOT20 (DGFI-TUM, Hart-Davis u. a. 2021), CC BY 4.0
+  lizenz.pegelonline = PEGELONLINE (WSV), DL-DE Zero 2.0
+  lizenz.antrieb = ERA5 (Copernicus Climate Change Service, Hersbach u. a. 2023), Copernicus-Lizenz; enthält veränderte Copernicus-Informationen
+  stand.eot20 = EOT20 Version 1.0.0 (2021)
+  sediment.quelle = sediment\easygsh_sediment\EasyGSH_DB_Sedimentologie_2016.zip
+  sediment.vorgabe = 2e-4 0.40 0
+  sediment.reichweite = 10
+  lizenz.sediment = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0
+  gebaeude.ordner = gebaeude\lod2
+  gebaeude.gebiet = 461000 6043000 475000 6051000
+  gebaeude.ausnahmen = keine
+  gestalt.gebiet = 461000 6043000 475000 6051000
+  gestalt.osm = vektor\osm_szene\osm_szene.json
+  gestalt.unter_ufer = 0.3
+  gestalt.anleger = 2.6
+  zonen.ueberflutung = _p13\ueberflutung
+  zonen.pionier = -0.40
+  zonen.oben = 0.35
+  zonen.fenne = ohne_tide
+  gehoelz.bdom = hoehe\bdom
+  gehoelz.ndvi = 0.15
+  gehoelz.hoehe = 1.0
+Schritt luftbild
+  Eichung gegen die Bänder B04, B03, B02: Reflexion = Wert · 1.0E-4 + 0.0
+  22 Kacheln DOP20 aus D:\Daten\HalligHooge\luftbild\dop20, Eichung gegen S2B_32UMF_20260501_0_L2A
+  Bänder B04, B03, B02; 41377 Paare; d linear: g = 0,149 / 0,164 / 0,138, Rest 21,3 / 14,6 / 21,7 %; d sRGB: g = 0,285 / 0,316 / 0,314, Rest 29,9 / 24,3 / 36,4 %; gilt linear
+  Klasse 1 Watt: Albedo trocken 0,091 / 0,093 / 0,068, 8119784 Pixel
+  Klasse 2 Sand: Albedo trocken 0,082 / 0,086 / 0,073, 3589 Pixel
+  Klasse 3 Fenne: Albedo trocken 0,081 / 0,090 / 0,059, 4807790 Pixel
+  Klasse 4 Salzwiese: Albedo trocken 0,084 / 0,091 / 0,066, 174706 Pixel
+  Klasse 5 Deich: Albedo trocken 0,087 / 0,095 / 0,068, 208400 Pixel
+  Klasse 6 Warft und Bebauung: Albedo trocken 0,069 / 0,077 / 0,055, 83893 Pixel
+  Klasse 7 Wasser: Albedo trocken 0,069 / 0,071 / 0,052, 3569775 Pixel
+  Klasse 8 Deckwerk und Lahnung: Albedo trocken 0,077 / 0,079 / 0,061, 32063 Pixel
+  Schritt luftbild in 22,6 s.
+Schritt gestalt
+  46 Kacheln zu 500 m (92.0 MB), 131 Fethinge, 426 Gräben, 117 Priele, 323 Wege; Körper: 46 Lahnungen (14308 Pfähle), 45 Steinbuhnen, 9 Anleger und Stege, 15 Brücken mit Deck (von 43 in OSM), 198304 Dreiecke; Prüfstein 7: Mittellinie der Gräben im Wasser 99.9 %; Prüfstein 11: Fethinge zu 100.0 % Wasser (unter 90 %: 0); Prüfstein 14: Fuß der Pfähle 0.30 m unter dem Gelände
+  Schritt gestalt in 6,9 s.
+Fertig in 29,5 s.
+
+>python tools\vergleich.py D:\Daten\Sylt\_probe\hooge\luftbild_alt D:\Daten\Sylt\_probe\hooge\luftbild
+A D:\Daten\Sylt\_probe\hooge\luftbild_alt: 19 Dateien, 68001268 Bytes
+B D:\Daten\Sylt\_probe\hooge\luftbild: 19 Dateien, 68001268 Bytes
+19 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.
+
+>python tools\vergleich.py D:\Daten\Sylt\_probe\hooge\gestalt_alt D:\Daten\Sylt\_probe\hooge\gestalt
+A D:\Daten\Sylt\_probe\hooge\gestalt_alt: 49 Dateien, 92004594 Bytes
+B D:\Daten\Sylt\_probe\hooge\gestalt: 49 Dateien, 92004594 Bytes
+49 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.
+
+>python tools\vergleich.py D:\Daten\Sylt\_probe\hooge\bau_alt D:\Daten\Sylt\_probe\hooge\bau
+A D:\Daten\Sylt\_probe\hooge\bau_alt: 1 Dateien, 28575680 Bytes
+B D:\Daten\Sylt\_probe\hooge\bau: 1 Dateien, 28575680 Bytes
+1 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.

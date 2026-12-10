@@ -1,0 +1,287 @@
+Status_U2c1_3
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx12g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\gebiet\Sylt.rezept" --schritte vorgabe,eot20,pegel,antrieb,wind,seegang,luft,boee,sediment
+Aufbereitung 0.6, Rezept C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\gebiet\Sylt.rezept, Schritte vorgabe, eot20, pegel, antrieb, wind, seegang, luft, boee, sediment, 09.12.2026 23:20
+  name = Sylt
+  daten = D:\Daten
+  ziel = D:\Daten\Sylt\gebiet
+  grund.datei = HalligHooge\bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+  grund.gebiet = 428000 6011000 502000 6097000
+  grund.stufe = 10m
+  land.ordner = Sylt\DGM1
+  land.jahre = 2024
+  land.gebiet = 448000 6080000 462000 6097000
+  land.stufe = 1m
+  land.fuellwert = 1.30
+  land.toleranz = 0.002
+  land.flaeche = 100
+  naht.saum = 10
+  naht.saum.max = 40
+  naht.steigung = 0.2
+  g0.gebiet = -15 43 13 64
+  g0.zelle = 12 18
+  g0.teilung = 3
+  g1.gebiet = 6.0 53.2 9.1 55.8
+  g1.zelle = 1000
+  g1.fein = 10
+  g2.gebiet = 428000 6011000 502000 6097000
+  g2.zelle = 200
+  g2.fein = 20
+  g3.gebiet = 448000 6080000 462000 6097000
+  g3.zelle = 20
+  g3.fein = 20
+  g4.suedwest = 455600 6088800
+  g4.zelle = 2
+  g4.zellen = 1000
+  g4.fein = 2
+  grob.stufe = 100m
+  grob.emodnet = HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+  grob.gebco = HalligHooge\bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+  grob.unter = -0.5
+  grob.feld = 10000
+  grob.punkte = 100
+  natural_earth = HalligHooge\vektor\natural_earth\ne_10m_admin_0_countries.zip
+  schliessen.hoehe = 4.0
+  schliessen.luecke = 60
+  schliessen.auf = 10.0
+  zu.SyltOst = 460100 6081300
+  offen.Strand = 456640 6089500
+  bauwerke.osm = Sylt\vektor\osm_szene\osm_szene.json
+  bauwerke.deiche = man_made=dyke|embankment; embankment=yes
+  bauwerke.ohne = historic=*
+  bauwerke.korridor = 5
+  bauwerke.luecke = 60
+  siel.punkte = waterway=lock_gate|sluice_gate
+  siel.wege = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+  siel.bruecke = bridge=yes
+  siel.abstand = 20
+  siel.rinne = 0.5
+  siel.umgebung = 50
+  siel.a = 1.0
+  siel.mu = 0.6
+  rauheit.osm = Sylt\vektor\osm_szene\osm_szene.json; HalligHooge\vektor\osm_kueste\osm_kueste.json
+  rauheit.klassen = 9 Düne; 10 Heide; 11 Kliff; 12 Wiese; 13 Gehölz
+  rauheit.n = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035  0.030 0.040 0.035 0.032 0.080
+  rauheit.osm.9 = natural=dune
+  rauheit.osm.10 = natural=heath
+  rauheit.osm.12 = landuse=meadow|grass|farmland|village_green|recreation_ground; natural=grassland; leisure=park|pitch|playground|golf_course
+  rauheit.osm.13 = natural=wood|scrub; landuse=forest
+  rauheit.land.sonst = 12
+  rauheit.nass.sonst = 2
+  rauheit.deich.ueber = 12
+  rauheit.karte = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\kern\klasse.u8
+  rauheit.karte.lage = 454802 6091848 1 4096 4096
+  rauheit.karte.klassen = 3:2 4:2 5:11 6:9 7:10 8:13 9:12 10:6 12:9 13:6
+  rauheit.wasser.unter = -2.0
+  rauheit.sand.ueber = 1.0
+  rauheit.deich.breite = 8
+  rauheit.grob = 0.030
+  rauheit.grob.cd = 0.0025
+  rauheit.grob.tiefe = 1
+  lizenz.grund = TrilaWatt (BAW), CC BY 4.0
+  lizenz.land = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.osm = OpenStreetMap-Mitwirkende, ODbL 1.0
+  lizenz.emodnet = EMODnet Bathymetry Consortium, frei mit Namensnennung
+  lizenz.gebco = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+  lizenz.natural_earth = Natural Earth, gemeinfrei
+  stand.grund = TrilaWatt Topographie 2021
+  stand.emodnet = EMODnet DTM über WCS, geladen 11.11.2026
+  stand.gebco = GEBCO 2025
+  luftbild.dop = Sylt\DOP20
+  luftbild.s2 = HalligHooge\luftbild\sentinel2\S2B_32UMF_20260501_0_L2A
+  luftbild.gebiet = 448000 6080000 462000 6097000
+  luftbild.eichklassen = 4 5 10 12
+  gebaeude.ordner = LOD2
+  gebaeude.gebiet = 455000 6086000 459000 6093000
+  gebaeude.ausnahmen = farbe
+  gestalt.gebiet = 455000 6086000 459000 6093000
+  gestalt.osm = Sylt\vektor\osm_szene\osm_szene.json
+  gestalt.klassen = 9:0 10:0 11:0 12:1 13:0
+  gestalt.unter_ufer = 0.3
+  gehoelz.bdom = Sylt\bDOM
+  gehoelz.ndvi = 0.15
+  gehoelz.hoehe = 1.0
+  vorgabe.gitter = G2
+  vorgabe.tide = M2 28.9841042
+  vorgabe.amplitude = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_m2_amplitude.tif
+  vorgabe.phase = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_m2_phase.tif
+  vorgabe.mittel = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_mean_tide_level_50q.tif
+  vorgabe.umkreis = 2000
+  pegel.Kampen = 456300 6089500
+  pegel.Hoernum = 454698 6068100
+  pegel.List = 464219 6096776
+  lizenz.vorgabe = EasyGSH-DB (BAW), Lizenz laut Datenrepository (prüfen)
+  stand.vorgabe = EasyGSH-DB Kennwerte 2015
+  eot20.datei = HalligHooge\gezeiten\eot20\EOT20.zip
+  eot20.rand = 0.5
+  eot20.umkreis = 2
+  pegelonline.ordner = HalligHooge\gezeiten\pegelonline
+  pegelonline.grenzen = -6 8
+  pegelonline.spitze = 0.3
+  pegelonline.fenster = 15
+  lizenz.eot20 = EOT20 (DGFI-TUM, Hart-Davis u. a. 2021), CC BY 4.0
+  lizenz.pegelonline = PEGELONLINE (WSV), DL-DE Zero 2.0
+  stand.eot20 = EOT20 Version 1.0.0 (2021)
+  antrieb.ordner = Sylt\wetter\era5_cds
+  antrieb.schub = Sylt\wetter\era5_cds_schub
+  antrieb.monat = 202607
+  seegang.ordner = Sylt\wetter\era5_cds_seegang
+  luft.ordner = Sylt\wetter\era5_cds_luft
+  boee.ordner = Sylt\wetter\era5_cds_boee
+  lizenz.antrieb = ERA5 (Copernicus Climate Change Service, Hersbach u. a. 2023), Copernicus-Lizenz; enthält veränderte Copernicus-Informationen
+  wind.ordner = HalligHooge\wetter\dwd_wind
+  wind.station.Helgoland = 02115
+  wind.station.List = 03032
+  sediment.quelle = HalligHooge\sediment\easygsh_sediment\EasyGSH_DB_Sedimentologie_2016.zip
+  sediment.vorgabe = 2e-4 0.40 0
+  sediment.reichweite = 10
+  sediment.fest = 3 4 5 6 8 10 12 13
+  lizenz.sediment = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0
+Schritt vorgabe
+  Raster: 2015_100m_m2_amplitude.tif: 720 × 850, 1 × 32 Bit (Format 3), Kacheln 512 × 512, Kompression 1, Prädiktor 1, MM, EPSG 25832, Ecke 428050,0000 / 6095950,0000, Schritt 100,000 / -100,000, leer –
+  West: 430 Kanten mit Pixel im Umkreis, 0 übernommen, 0 ohne
+  Ost: 0 Kanten mit Pixel im Umkreis, 0 übernommen, 430 ohne
+  Süd: 305 Kanten mit Pixel im Umkreis, 65 übernommen, 0 ohne
+  Nord: 243 Kanten mit Pixel im Umkreis, 127 übernommen, 0 ohne
+  108 Pixel mit Werten verworfen: Gelände über dem Niedrigwasser (Mittel − Amplitude)
+  Rand von G2: Mittelwasser 0,011 … 0,105 m, Amplitude 0,644 … 1,468 m, Phase 25,5 … 353,4°
+  Pegel Kampen (O 456300, N 6089500): Mittelwasser 0,050 m, Amplitude 0,823 m, Phase 350,6°, Pixel 0 m entfernt
+  Pegel Hoernum (O 454698, N 6068100): Mittelwasser 0,084 m, Amplitude 0,957 m, Phase 1,5°, Pixel 2 m entfernt
+  Pegel List (O 464219, N 6096776): Mittelwasser 0,069 m, Amplitude 0,799 m, Phase 28,4°, Pixel 876 m entfernt
+  D:\Daten\Sylt\gebiet\vorgabe.txt geschrieben; 0,5 s
+Schritt eot20
+  EOT20 K2 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 SSA: [1441, 2881] float64 LE @99683149, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 SA : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 P1 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 2N2: [1441, 2881] float64 LE @99683149, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 J1 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 M2 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 Q1 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 K1 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 M4 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 S1 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 MF : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 O1 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 S2 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 N2 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 MM : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  EOT20 T2 : [1441, 2881] float64 LE @99683146, 15892 von 41241 Punkten an Land; 0,0 s
+  Ausschnitt: 233 × 177 Punkte zu 0,1250° × 0,1250°, -15,500–13,500° O, 42,500–64,500° N, Tiden [2N2, J1, K1, K2, M2, M4, MF, MM, N2, O1, P1, Q1, S1, S2, SA, SSA, T2]
+  M2-Minimum in der Nordsee (wie Befund 2): 52,500° N, 2,875° O, 6,8 cm, Umlauf der Phase +1
+  M2-Minimum in der Nordsee (wie Befund 2): 54,750° N, 10,875° O, 1,6 cm, Umlauf der Phase +0
+  M2-Minimum in der Nordsee (wie Befund 2): 55,375° N, 9,750° O, 3,7 cm, Umlauf der Phase +0
+  M2-Minimum in der Nordsee (wie Befund 2): 55,500° N, 5,375° O, 1,3 cm, Umlauf der Phase +1
+  M2-Minimum in der Nordsee (wie Befund 2): 55,875° N, 8,125° O, 1,1 cm, Umlauf der Phase +0
+  M2-Minimum in der Nordsee (wie Befund 2): 58,250° N, 6,000° O, 0,9 cm, Umlauf der Phase +0
+  M2-Minimum in der Nordsee (wie Befund 2): 58,750° N, 10,875° O, 11,2 cm, Umlauf der Phase +0
+  M2-Minimum in der Nordsee (wie Befund 2): 60,000° N, 5,875° O, 4,0 cm, Umlauf der Phase +0
+  M2-Minimum in der Nordsee (wie Befund 2): 61,125° N, 6,250° O, 1,7 cm, Umlauf der Phase +0
+  Rand von G0, West: 378 Kanten an Zellen mit Wasser; EOT20 bilinear 378, nächster Punkt (≤ 2) 0, ohne 0
+  Rand von G0, Ost: 63 Kanten an Zellen mit Wasser; EOT20 bilinear 57, nächster Punkt (≤ 2) 6, ohne 0
+  Rand von G0, Süd: 160 Kanten an Zellen mit Wasser; EOT20 bilinear 159, nächster Punkt (≤ 2) 1, ohne 0
+  Rand von G0, Nord: 310 Kanten an Zellen mit Wasser; EOT20 bilinear 305, nächster Punkt (≤ 2) 5, ohne 0
+  D:\Daten\Sylt\gebiet\tide\eot20.f32 geschrieben (6 MB); Schritt eot20 in 16,2 s.
+Schritt pegel
+  D:\Daten\HalligHooge\gezeiten\pegelonline; Grenzen -6,0 … 8,0 m NHN, Spitze 0,30 m gegen den Median über ±15 min; Kandidaten der Analyse [M2, S2, N2, K2, 2N2, MU2, NU2, K1, O1, P1, Q1, M4, MS4, MN4, M6] (Rayleigh 1)
+  BAKE_A (9510063, 8,31514° O, 53,98442° N, Pegelnull -5,087 m NHN): 43193 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:26:00Z; 1 Dateien, 0 doppelt, 3355 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,33 m NHN am 2026-10-25T22:45:00Z
+    Analyse: Mittel 0,084 m NHN, M2 1,330 m 310,7°, S2 0,412 m 0,5°, Rest 0,480 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,41, MTnw -1,47 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,432 m 317,8° (+8 %, +7,0°); in G1 Zelle 156, 88 (Grund -16,46 m NHN)
+  BAKE_Z (9510066, 8,31460° O, 54,01352° N, Pegelnull -5,031 m NHN): 31228 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-03T07:01:00Z; 1 Dateien, 0 doppelt, 4159 Lücken; verworfen 0 außerhalb, 1 Spitzen; höchster 3,35 m NHN am 2026-10-25T22:49:00Z; Spitzen: 2026-10-13T14:27:00Z 0,39 m (Median 0,70)
+    Analyse: Mittel 0,156 m NHN, M2 1,220 m 306,4°, S2 0,350 m 12,4°, Rest 0,537 m RMS; 8 Tiden, ausgelassen [P1, N2, K2, Q1, NU2, 2N2, MN4]; MThw 1,41, MTnw -1,44 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,426 m 317,6° (+17 %, +11,2°); in G1 Zelle 156, 91 (Grund -9,83 m NHN)
+  BORKUM_FISCHERBALJE (9340020, 6,74790° O, 53,55744° N, Pegelnull -5,040 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 97 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 2,94 m NHN am 2026-10-25T21:45:00Z
+    Analyse: Mittel 0,040 m NHN, M2 1,069 m 274,9°, S2 0,317 m 321,7°, Rest 0,426 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,16, MTnw -1,23 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,025 m 259,2° (-4 %, -15,8°); in G1 Zelle 51, 42 (Grund -2,21 m NHN)
+  BORKUM_SÜDSTRAND (9340030, 6,66142° O, 53,57685° N, Pegelnull -5,020 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 2,96 m NHN am 2026-10-25T21:20:00Z
+    Analyse: Mittel 0,012 m NHN, M2 1,059 m 265,7°, S2 0,316 m 310,5°, Rest 0,438 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,07, MTnw -1,24 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,016 m 257,1° (-4 %, -8,5°); in G1 Zelle 46, 44 (Grund -10,35 m NHN)
+  BÜSUM (9510095, 8,85910° O, 54,12176° N, Pegelnull -5,019 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,82 m NHN am 2026-10-25T22:48:00Z
+    Analyse: Mittel 0,143 m NHN, M2 1,499 m 331,5°, S2 0,481 m 24,6°, Rest 0,551 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,61, MTnw -1,56 m NHN (2011-11-01–2020-10-31)
+    EOT20 M2 1,458 m 335,3° (-3 %, +3,7°); in G1 Zelle 191, 103 (Grund 2,32 m NHN)
+  DAGEBÜLL (9570040, 8,68697° O, 54,73051° N, Pegelnull -5,005 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 1687 Lücken; verworfen 6 außerhalb, 74 Spitzen; höchster 3,80 m NHN am 2026-10-26T00:28:00Z; Spitzen: 2026-10-12T16:24:00Z 3,15 m (Median 2,85) 2026-10-14T00:54:00Z 2,47 m (Median 1,61) 2026-10-14T00:55:00Z 2,47 m (Median 1,63)
+    Analyse: Mittel 0,224 m NHN, M2 1,300 m 12,7°, S2 0,368 m 71,5°, Rest 0,565 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,42, MTnw -1,59 m NHN (2011-11-01–2020-10-31)
+    EOT20 M2 1,232 m 336,8° (-5 %, -35,9°); in G2 Zelle 259, 269 (Grund -2,09 m NHN)
+  EIDER-SPERRWERK_AP (9530010, 8,84213° O, 54,26592° N, Pegelnull -5,020 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,96 m NHN am 2026-10-25T22:03:00Z
+    Analyse: Mittel 0,197 m NHN, M2 1,375 m 343,1°, S2 0,423 m 36,2°, Rest 0,590 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,56, MTnw -1,47 m NHN (2011-11-01–2020-10-31)
+    EOT20 M2 1,414 m 335,3° (+3 %, -7,8°); in G2 Zelle 308, 10 (Grund -6,96 m NHN)
+  EIDER-SPERRWERK_BP (9520081, 8,84959° O, 54,26587° N, Pegelnull -5,020 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 136 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 1,78 m NHN am 2026-10-14T14:57:00Z
+    Analyse: Mittel -0,096 m NHN, M2 0,902 m 1,8°, S2 0,220 m 83,4°, Rest 0,657 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,10, MTnw -1,44 m NHN (2005-11-01–2015-10-31)
+    EOT20 M2 1,414 m 335,3° (+57 %, -26,5°); in G2 Zelle 311, 10 (Grund -6,08 m NHN)
+  HELGOLAND_BINNENHAFEN (9510070, 7,88990° O, 54,17889° N, Pegelnull -5,015 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 4 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,01 m NHN am 2026-10-25T22:16:00Z
+    Analyse: Mittel 0,049 m NHN, M2 1,057 m 310,1°, S2 0,328 m 357,0°, Rest 0,438 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,17, MTnw -1,20 m NHN (2011-11-01–2020-10-31)
+    EOT20 M2 1,125 m 310,6° (+6 %, +0,5°); in G1 Zelle 128, 109 (Grund -3,30 m NHN)
+  HELGOLAND_SÜDHAFEN (9510075, 7,89431° O, 54,17497° N, Pegelnull -5,013 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 4 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,08 m NHN am 2026-10-25T22:19:00Z
+    Analyse: Mittel 0,044 m NHN, M2 1,052 m 310,4°, S2 0,326 m 357,2°, Rest 0,434 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw NaN, MTnw NaN m NHN (–––)
+    EOT20 M2 1,129 m 310,6° (+7 %, +0,2°); in G1 Zelle 128, 109 (Grund -3,30 m NHN)
+  HUSUM (9530020, 9,02477° O, 54,47228° N, Pegelnull -5,004 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,86 m NHN am 2026-10-25T23:45:00Z
+    Analyse: Mittel 0,187 m NHN, M2 1,534 m 355,5°, S2 0,487 m 54,7°, Rest 0,561 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,72, MTnw -1,78 m NHN (2011-11-01–2020-10-31)
+    EOT20 M2 1,319 m 337,1° (-14 %, -18,4°); in G2 Zelle 368, 125 (Grund 8,21 m NHN)
+  HÖRNUM (9570050, 8,29604° O, 54,75809° N, Pegelnull -4,997 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,28 m NHN am 2026-10-25T23:56:00Z
+    Analyse: Mittel 0,150 m NHN, M2 0,932 m 359,9°, S2 0,264 m 50,0°, Rest 0,495 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,04, MTnw -1,01 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 0,954 m 338,1° (+2 %, -21,8°); in G2 Zelle 133, 285 (Grund -2,39 m NHN)
+  LANGEOOG (9390010, 7,50165° O, 53,72323° N, Pegelnull -5,040 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 14 Lücken; verworfen 1 außerhalb, 12 Spitzen; höchster 3,26 m NHN am 2026-10-25T22:01:00Z; Spitzen: 2026-10-14T06:15:00Z 0,35 m (Median -0,51) 2026-10-15T14:09:00Z 4,96 m (Median 1,31) 2026-10-19T03:47:00Z -0,95 m (Median 0,67)
+    Analyse: Mittel 0,058 m NHN, M2 1,151 m 296,5°, S2 0,357 m 345,0°, Rest 0,463 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,40, MTnw -1,27 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,135 m 286,8° (-1 %, -9,7°); in G1 Zelle 102, 59 (Grund -6,08 m NHN)
+  LIST_AUF_SYLT (9570070, 8,44041° O, 55,01654° N, Pegelnull -4,994 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 73 Spitzen; höchster 2,96 m NHN am 2026-10-26T00:57:00Z; Spitzen: 2026-10-13T09:37:00Z -0,67 m (Median -1,08) 2026-10-13T09:38:00Z -0,63 m (Median -1,07) 2026-10-13T09:39:00Z -0,63 m (Median -1,07)
+    Analyse: Mittel 0,055 m NHN, M2 0,819 m 22,2°, S2 0,226 m 70,3°, Rest 0,508 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 0,92, MTnw -0,87 m NHN (2011-11-01–2020-10-31)
+    EOT20 M2 0,775 m 354,9° (-5 %, -27,3°); in G2 Zelle 181, 428 (Grund -18,77 m NHN)
+  MITTELGRUND (9510132, 8,63620° O, 53,94208° N, Pegelnull -4,990 m NHN): 43191 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:24:00Z; 1 Dateien, 0 doppelt, 5 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,64 m NHN am 2026-10-25T22:39:00Z
+    Analyse: Mittel 0,091 m NHN, M2 1,327 m 328,6°, S2 0,408 m 18,7°, Rest 0,503 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,48, MTnw -1,49 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,467 m 331,0° (+11 %, +2,5°); in G1 Zelle 177, 83 (Grund -18,14 m NHN)
+  NORDERNEY_RIFFGAT (9360010, 7,15776° O, 53,69650° N, Pegelnull -5,000 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 243 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,24 m NHN am 2026-10-25T22:02:00Z
+    Analyse: Mittel 0,045 m NHN, M2 1,058 m 283,6°, S2 0,329 m 330,0°, Rest 0,454 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,23, MTnw -1,24 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,079 m 280,4° (+2 %, -3,2°); in G1 Zelle 79, 57 (Grund -2,09 m NHN)
+  PELLWORM_ANLEGER (9550021, 8,70202° O, 54,50092° N, Pegelnull -5,027 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 6 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,65 m NHN am 2026-10-25T23:33:00Z
+    Analyse: Mittel 0,127 m NHN, M2 1,391 m 346,9°, S2 0,430 m 43,3°, Rest 0,525 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,52, MTnw -1,70 m NHN (2011-11-01–2020-10-31)
+    EOT20 M2 1,315 m 336,6° (-5 %, -10,3°); in G2 Zelle 263, 141 (Grund -3,53 m NHN)
+  SCHARHÖRN (9510060, 8,46256° O, 53,96704° N, Pegelnull -5,005 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 6 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,51 m NHN am 2026-10-25T22:27:00Z
+    Analyse: Mittel 0,083 m NHN, M2 1,355 m 317,5°, S2 0,421 m 6,3°, Rest 0,488 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,50, MTnw -1,50 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,450 m 325,2° (+7 %, +7,8°); in G1 Zelle 165, 85 (Grund -0,27 m NHN)
+  SPIEKEROOG (9410010, 7,68194° O, 53,74924° N, Pegelnull -5,080 m NHN): 43194 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:27:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,41 m NHN am 2026-10-25T22:24:00Z
+    Analyse: Mittel 0,080 m NHN, M2 1,197 m 299,4°, S2 0,371 m 347,9°, Rest 0,474 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,43, MTnw -1,28 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,240 m 296,5° (+4 %, -2,9°); in G1 Zelle 114, 62 (Grund -4,56 m NHN)
+  TÖNNING (9520070, 8,95015° O, 54,31468° N, Pegelnull -5,057 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 1,81 m NHN am 2026-10-28T01:40:00Z
+    Analyse: Mittel -0,069 m NHN, M2 0,871 m 13,2°, S2 0,224 m 97,6°, Rest 0,642 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,19, MTnw -1,29 m NHN (2005-11-01–2015-10-31)
+    EOT20 M2 1,414 m 335,3° (+62 %, -37,9°); in G2 Zelle 343, 37 (Grund 10,00 m NHN)
+  WITTDÜN (9570010, 8,38394° O, 54,63176° N, Pegelnull -5,025 m NHN): 43197 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:30:00Z; 1 Dateien, 0 doppelt, 0 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,38 m NHN am 2026-10-25T23:52:00Z
+    Analyse: Mittel 0,109 m NHN, M2 1,191 m 348,9°, S2 0,352 m 42,0°, Rest 0,500 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,24, MTnw -1,42 m NHN (2011-11-01–2020-10-31)
+    EOT20 M2 1,128 m 337,0° (-5 %, -11,8°); in G2 Zelle 161, 214 (Grund -2,86 m NHN)
+  ZEHNERLOCH (9510010, 8,65823° O, 53,95551° N, Pegelnull -5,023 m NHN): 43192 Werte zu 60 s, 2026-10-12T14:34:00Z bis 2026-11-11T14:25:00Z; 1 Dateien, 0 doppelt, 5 Lücken; verworfen 0 außerhalb, 0 Spitzen; höchster 3,60 m NHN am 2026-10-25T22:31:00Z
+    Analyse: Mittel 0,094 m NHN, M2 1,310 m 328,9°, S2 0,399 m 19,2°, Rest 0,508 m RMS; 11 Tiden, ausgelassen [P1, K2, NU2, MU2]; MThw 1,50, MTnw -1,43 m NHN (2010-11-01–2020-10-31)
+    EOT20 M2 1,467 m 331,4° (+12 %, +2,5°); in G1 Zelle 178, 84 (Grund -10,72 m NHN)
+  22 Pegel nach D:\Daten\Sylt\gebiet\pegel; Schritt pegel in 5,4 s.
+Schritt antrieb, Zeitraum 202607 nach antrieb
+  2 Dateien, 4464 Nachrichten (Edition [1]), 0 anderer Größen übergangen, 0 aus späteren Dateien ersetzt (davon 0 mit anderen Werten); 117 × 89 Punkte zu 0,2500° × 0,2500°, -15,500–13,500° O, 42,500–64,500° N; 2026-07-01T00:00:00Z bis 2026-07-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  deckt G0 mit den Geisterzellen (-15,042 … 13,042° O, 42,972 … 64,028° N)
+  kleinster Druck 977,6 hPa am 2026-07-25T18:00:00Z bei 63,00° N, 2,75° O; stärkster Wind 19,5 m/s am 2026-07-02T22:00:00Z bei 57,50° N, 5,50° O; 0 Werte NaN
+  Windschub: größte Schubspannung 5,31 N/m² am 2026-07-01T21:00:00Z bei 46,25° N, 9,25° O; Charnock über See 0,0075 … 0,0950 (Mittel 0,0151, 7747272 Werte), über Land aus den Nachbarn: 0 Werte
+  D:\Daten\Sylt\gebiet\antrieb\era5.f32 geschrieben (186 MB); Schritt antrieb in 8,1 s.
+Schritt wind
+  Helgoland (02115): 54,1750° N, 7,8920° O, Station 4 m, Geber 10,0 m über Grund; 605088 Werte 2010-01-01T00:00:00Z bis 2026-11-13T23:50:00Z, 57216 fehlen, höchstens 28,7 m/s
+  List (03032): 55,0110° N, 8,4125° O, Station 25 m, Geber 10,0 m über Grund; 602964 Werte 2010-01-01T00:00:00Z bis 2026-11-13T23:50:00Z, 10600 fehlen, höchstens 30,7 m/s
+  wind/ geschrieben, 2 Stationen; Schritt wind in 3,0 s
+Schritt seegang, Zeitraum 202607 nach antrieb
+  1 Dateien, 8928 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 9 × 9 Punkte zu 0,5000° × 0,5000°, 5,500–9,500° O, 52,500–56,500° N; 2026-07-01T00:00:00Z bis 2026-07-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  größte Wellenhöhe 5,49 m (Tp 10,0 s) am 2026-07-03T02:00:00Z bei 56,50° N, 8,00° O; 36 von 81 Punkten über Land, 321408 Werte aus den Nachbarn gefüllt
+  D:\Daten\Sylt\gebiet\antrieb\seegang.f32 geschrieben (2,9 MB); Schritt seegang in 0,2 s.
+Schritt luft, Zeitraum 202607 nach antrieb
+  1 Dateien, 6696 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 18 × 17 Punkte zu 0,2500° × 0,2500°, 5,500–9,750° O, 52,500–56,500° N; 2026-07-01T00:00:00Z bis 2026-07-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  Temperatur in 2 m 8,1 bis 37,0 °C, Wasser 14,4 bis 23,5 °C, Sonnenstrahlung bis 865 W/m², Gegenstrahlung 276 bis 430 W/m²; 145 von 306 Punkten ohne Wassertemperatur (Land), 107880 Werte aus den Nachbarn gefüllt
+  D:\Daten\Sylt\gebiet\antrieb\luft.f32 geschrieben (8,2 MB); Schritt luft in 0,3 s.
+Schritt boee, Zeitraum 202607 nach antrieb
+  1 Dateien, 744 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 18 × 17 Punkte zu 0,2500° × 0,2500°, 5,500–9,750° O, 52,500–56,500° N; 2026-07-01T00:00:00Z bis 2026-07-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  Böe 0,5 bis 26,5 m/s, im Mittel 9,1 m/s
+  D:\Daten\Sylt\gebiet\antrieb\boee.f32 geschrieben (0,91 MB); Schritt boee in 0,0 s.
+Schritt sediment
+  Raster 141 × 171 zu 100 m ab O 447950, N 6079950 (Südwestecke)
+  EasyGSH_DB_D50_2016.zip → EasyGSH_DB_D50_2016/GeoTIFF/100mDB_d50_2016.tif
+  EasyGSH_DB_Porositaet_2016.zip → EasyGSH_DB_Porositaet_2016/GeoTIFF/100mDB_Porositaet_2016.tif
+  EasyGSH_DB_Sedimentologie_csv_2016.zip → EasyGSH_DB_Sedimentologie_2016/CSV/100mRasterDB_2016.csv
+  CSV: 3036731 Zeilen, 18102 im Raster; d50 der CSV gegen das GeoTIFF am selben Pixel: Median der Abweichung 0,00 % über 18102 Pixel
+  d50: 18102 von 24111 Pixeln aus der Quelle (Median 0,2826 mm), 4504 aus Nachbarn gefüllt, 1505 mit der Vorgabe 0,2000
+  porositaet: 18102 von 24111 Pixeln aus der Quelle (Median 0,3341 ), 4504 aus Nachbarn gefüllt, 1505 mit der Vorgabe 0,4000
+  schlick: 18102 von 24111 Pixeln aus der Quelle (Median 0,009347 ), 4504 aus Nachbarn gefüllt, 1505 mit der Vorgabe 0,000
+  fest: aus den Rauheitsklassen (Klassen 3 4 5 6 8 10 12 13 aus sediment.fest); 5270 von 24111 Pixeln über die Hälfte fest, 5697 mit festem Anteil, 0,23 % der Punkte ohne Klasse
+  D:\Daten\Sylt\gebiet\sediment geschrieben; Schritt sediment in 36,1 s.
+Fertig in 70,0 s.

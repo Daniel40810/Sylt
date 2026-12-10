@@ -537,4 +537,14 @@
             <classpath><pathelement path="${run.classpath}"/></classpath>
         </java>
     </target>
+
+    <!-- Sylt 2, U3 (F2 A): Sylt klassisch (v1.0, com.dan.sylt.app.SyltApp) bleibt bis zur Abnahme von v2.0 startbar; die
+         Hauptklasse des Jars ist seit U3 com.dan.sylt.Sylt (Sylt 2). Ohne NetBeans: Sylt_klassisch.bat. -->
+    <target name="klassisch" depends="jar" description="U3: Sylt klassisch (v1.0, SyltApp) starten.">
+        <property name="platform.java" value="java"/>
+        <java classname="com.dan.sylt.app.SyltApp" fork="true" jvm="${platform.java}" dir="${basedir}" failonerror="false">
+            <jvmarg line="-Xmx6g -Dsun.java2d.uiScale.enabled=true --enable-native-access=ALL-UNNAMED --add-opens java.desktop/sun.awt=ALL-UNNAMED --add-opens java.desktop/sun.awt.windows=ALL-UNNAMED --add-opens java.desktop/sun.java2d=ALL-UNNAMED"/>
+            <classpath><pathelement path="${run.classpath}"/></classpath>
+        </java>
+    </target>
 </project>

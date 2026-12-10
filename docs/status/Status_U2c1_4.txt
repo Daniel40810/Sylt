@@ -1,0 +1,317 @@
+Status_U2c1_4
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx12g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\gebiet\Sylt.rezept" --schritte antrieb,seegang,luft,boee --antrieb.zeitraum 202610
+Aufbereitung 0.6, Rezept C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\gebiet\Sylt.rezept, Schritte antrieb, seegang, luft, boee, 09.12.2026 23:21
+  name = Sylt
+  daten = D:\Daten
+  ziel = D:\Daten\Sylt\gebiet
+  grund.datei = HalligHooge\bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+  grund.gebiet = 428000 6011000 502000 6097000
+  grund.stufe = 10m
+  land.ordner = Sylt\DGM1
+  land.jahre = 2024
+  land.gebiet = 448000 6080000 462000 6097000
+  land.stufe = 1m
+  land.fuellwert = 1.30
+  land.toleranz = 0.002
+  land.flaeche = 100
+  naht.saum = 10
+  naht.saum.max = 40
+  naht.steigung = 0.2
+  g0.gebiet = -15 43 13 64
+  g0.zelle = 12 18
+  g0.teilung = 3
+  g1.gebiet = 6.0 53.2 9.1 55.8
+  g1.zelle = 1000
+  g1.fein = 10
+  g2.gebiet = 428000 6011000 502000 6097000
+  g2.zelle = 200
+  g2.fein = 20
+  g3.gebiet = 448000 6080000 462000 6097000
+  g3.zelle = 20
+  g3.fein = 20
+  g4.suedwest = 455600 6088800
+  g4.zelle = 2
+  g4.zellen = 1000
+  g4.fein = 2
+  grob.stufe = 100m
+  grob.emodnet = HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+  grob.gebco = HalligHooge\bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+  grob.unter = -0.5
+  grob.feld = 10000
+  grob.punkte = 100
+  natural_earth = HalligHooge\vektor\natural_earth\ne_10m_admin_0_countries.zip
+  schliessen.hoehe = 4.0
+  schliessen.luecke = 60
+  schliessen.auf = 10.0
+  zu.SyltOst = 460100 6081300
+  offen.Strand = 456640 6089500
+  bauwerke.osm = Sylt\vektor\osm_szene\osm_szene.json
+  bauwerke.deiche = man_made=dyke|embankment; embankment=yes
+  bauwerke.ohne = historic=*
+  bauwerke.korridor = 5
+  bauwerke.luecke = 60
+  siel.punkte = waterway=lock_gate|sluice_gate
+  siel.wege = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+  siel.bruecke = bridge=yes
+  siel.abstand = 20
+  siel.rinne = 0.5
+  siel.umgebung = 50
+  siel.a = 1.0
+  siel.mu = 0.6
+  rauheit.osm = Sylt\vektor\osm_szene\osm_szene.json; HalligHooge\vektor\osm_kueste\osm_kueste.json
+  rauheit.klassen = 9 Düne; 10 Heide; 11 Kliff; 12 Wiese; 13 Gehölz
+  rauheit.n = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035  0.030 0.040 0.035 0.032 0.080
+  rauheit.osm.9 = natural=dune
+  rauheit.osm.10 = natural=heath
+  rauheit.osm.12 = landuse=meadow|grass|farmland|village_green|recreation_ground; natural=grassland; leisure=park|pitch|playground|golf_course
+  rauheit.osm.13 = natural=wood|scrub; landuse=forest
+  rauheit.land.sonst = 12
+  rauheit.nass.sonst = 2
+  rauheit.deich.ueber = 12
+  rauheit.karte = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\kern\klasse.u8
+  rauheit.karte.lage = 454802 6091848 1 4096 4096
+  rauheit.karte.klassen = 3:2 4:2 5:11 6:9 7:10 8:13 9:12 10:6 12:9 13:6
+  rauheit.wasser.unter = -2.0
+  rauheit.sand.ueber = 1.0
+  rauheit.deich.breite = 8
+  rauheit.grob = 0.030
+  rauheit.grob.cd = 0.0025
+  rauheit.grob.tiefe = 1
+  lizenz.grund = TrilaWatt (BAW), CC BY 4.0
+  lizenz.land = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.osm = OpenStreetMap-Mitwirkende, ODbL 1.0
+  lizenz.emodnet = EMODnet Bathymetry Consortium, frei mit Namensnennung
+  lizenz.gebco = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+  lizenz.natural_earth = Natural Earth, gemeinfrei
+  stand.grund = TrilaWatt Topographie 2021
+  stand.emodnet = EMODnet DTM über WCS, geladen 11.11.2026
+  stand.gebco = GEBCO 2025
+  luftbild.dop = Sylt\DOP20
+  luftbild.s2 = HalligHooge\luftbild\sentinel2\S2B_32UMF_20260501_0_L2A
+  luftbild.gebiet = 448000 6080000 462000 6097000
+  luftbild.eichklassen = 4 5 10 12
+  gebaeude.ordner = LOD2
+  gebaeude.gebiet = 455000 6086000 459000 6093000
+  gebaeude.ausnahmen = farbe
+  gestalt.gebiet = 455000 6086000 459000 6093000
+  gestalt.osm = Sylt\vektor\osm_szene\osm_szene.json
+  gestalt.klassen = 9:0 10:0 11:0 12:1 13:0
+  gestalt.unter_ufer = 0.3
+  gehoelz.bdom = Sylt\bDOM
+  gehoelz.ndvi = 0.15
+  gehoelz.hoehe = 1.0
+  vorgabe.gitter = G2
+  vorgabe.tide = M2 28.9841042
+  vorgabe.amplitude = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_m2_amplitude.tif
+  vorgabe.phase = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_m2_phase.tif
+  vorgabe.mittel = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_mean_tide_level_50q.tif
+  vorgabe.umkreis = 2000
+  pegel.Kampen = 456300 6089500
+  pegel.Hoernum = 454698 6068100
+  pegel.List = 464219 6096776
+  lizenz.vorgabe = EasyGSH-DB (BAW), Lizenz laut Datenrepository (prüfen)
+  stand.vorgabe = EasyGSH-DB Kennwerte 2015
+  eot20.datei = HalligHooge\gezeiten\eot20\EOT20.zip
+  eot20.rand = 0.5
+  eot20.umkreis = 2
+  pegelonline.ordner = HalligHooge\gezeiten\pegelonline
+  pegelonline.grenzen = -6 8
+  pegelonline.spitze = 0.3
+  pegelonline.fenster = 15
+  lizenz.eot20 = EOT20 (DGFI-TUM, Hart-Davis u. a. 2021), CC BY 4.0
+  lizenz.pegelonline = PEGELONLINE (WSV), DL-DE Zero 2.0
+  stand.eot20 = EOT20 Version 1.0.0 (2021)
+  antrieb.ordner = Sylt\wetter\era5_cds
+  antrieb.schub = Sylt\wetter\era5_cds_schub
+  antrieb.monat = 202607
+  seegang.ordner = Sylt\wetter\era5_cds_seegang
+  luft.ordner = Sylt\wetter\era5_cds_luft
+  boee.ordner = Sylt\wetter\era5_cds_boee
+  lizenz.antrieb = ERA5 (Copernicus Climate Change Service, Hersbach u. a. 2023), Copernicus-Lizenz; enthält veränderte Copernicus-Informationen
+  wind.ordner = HalligHooge\wetter\dwd_wind
+  wind.station.Helgoland = 02115
+  wind.station.List = 03032
+  sediment.quelle = HalligHooge\sediment\easygsh_sediment\EasyGSH_DB_Sedimentologie_2016.zip
+  sediment.vorgabe = 2e-4 0.40 0
+  sediment.reichweite = 10
+  sediment.fest = 3 4 5 6 8 10 12 13
+  lizenz.sediment = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0
+  antrieb.zeitraum = 202610
+Schritt antrieb, Zeitraum 202610 nach antrieb\202610
+  2 Dateien, 4464 Nachrichten (Edition [1]), 0 anderer Größen übergangen, 0 aus späteren Dateien ersetzt (davon 0 mit anderen Werten); 117 × 89 Punkte zu 0,2500° × 0,2500°, -15,500–13,500° O, 42,500–64,500° N; 2026-10-01T00:00:00Z bis 2026-10-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  deckt G0 mit den Geisterzellen (-15,042 … 13,042° O, 42,972 … 64,028° N)
+  kleinster Druck 936,8 hPa am 2026-10-14T17:00:00Z bei 63,75° N, -15,50° O; stärkster Wind 30,0 m/s am 2026-10-22T14:00:00Z bei 48,75° N, -14,00° O; 0 Werte NaN
+  Windschub: größte Schubspannung 11,39 N/m² am 2026-10-25T05:00:00Z bei 61,75° N, 6,75° O; Charnock über See 0,0075 … 0,1129 (Mittel 0,0186, 7747272 Werte), über Land aus den Nachbarn: 0 Werte
+  D:\Daten\Sylt\gebiet\antrieb\202610\era5.f32 geschrieben (186 MB); Schritt antrieb in 12,2 s.
+Schritt seegang, Zeitraum 202610 nach antrieb\202610
+  1 Dateien, 8928 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 9 × 9 Punkte zu 0,5000° × 0,5000°, 5,500–9,500° O, 52,500–56,500° N; 2026-10-01T00:00:00Z bis 2026-10-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  größte Wellenhöhe 8,12 m (Tp 12,1 s) am 2026-10-25T21:00:00Z bei 56,50° N, 5,50° O; 36 von 81 Punkten über Land, 321408 Werte aus den Nachbarn gefüllt
+  D:\Daten\Sylt\gebiet\antrieb\202610\seegang.f32 geschrieben (2,9 MB); Schritt seegang in 0,3 s.
+Schritt luft, Zeitraum 202610 nach antrieb\202610
+  1 Dateien, 6696 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 18 × 17 Punkte zu 0,2500° × 0,2500°, 5,500–9,750° O, 52,500–56,500° N; 2026-10-01T00:00:00Z bis 2026-10-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  Temperatur in 2 m 0,3 bis 23,0 °C, Wasser 10,4 bis 17,9 °C, Sonnenstrahlung bis 511 W/m², Gegenstrahlung 242 bis 407 W/m²; 145 von 306 Punkten ohne Wassertemperatur (Land), 107880 Werte aus den Nachbarn gefüllt
+  D:\Daten\Sylt\gebiet\antrieb\202610\luft.f32 geschrieben (8,2 MB); Schritt luft in 0,3 s.
+Schritt boee, Zeitraum 202610 nach antrieb\202610
+  1 Dateien, 744 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 18 × 17 Punkte zu 0,2500° × 0,2500°, 5,500–9,750° O, 52,500–56,500° N; 2026-10-01T00:00:00Z bis 2026-10-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  Böe 0,6 bis 36,5 m/s, im Mittel 10,1 m/s
+  D:\Daten\Sylt\gebiet\antrieb\202610\boee.f32 geschrieben (0,91 MB); Schritt boee in 0,1 s.
+Fertig in 13,0 s.
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx12g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\gebiet\Sylt.rezept" --schritte antrieb,seegang,luft,boee --antrieb.zeitraum 201312
+Aufbereitung 0.6, Rezept C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\gebiet\Sylt.rezept, Schritte antrieb, seegang, luft, boee, 09.12.2026 23:21
+  name = Sylt
+  daten = D:\Daten
+  ziel = D:\Daten\Sylt\gebiet
+  grund.datei = HalligHooge\bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+  grund.gebiet = 428000 6011000 502000 6097000
+  grund.stufe = 10m
+  land.ordner = Sylt\DGM1
+  land.jahre = 2024
+  land.gebiet = 448000 6080000 462000 6097000
+  land.stufe = 1m
+  land.fuellwert = 1.30
+  land.toleranz = 0.002
+  land.flaeche = 100
+  naht.saum = 10
+  naht.saum.max = 40
+  naht.steigung = 0.2
+  g0.gebiet = -15 43 13 64
+  g0.zelle = 12 18
+  g0.teilung = 3
+  g1.gebiet = 6.0 53.2 9.1 55.8
+  g1.zelle = 1000
+  g1.fein = 10
+  g2.gebiet = 428000 6011000 502000 6097000
+  g2.zelle = 200
+  g2.fein = 20
+  g3.gebiet = 448000 6080000 462000 6097000
+  g3.zelle = 20
+  g3.fein = 20
+  g4.suedwest = 455600 6088800
+  g4.zelle = 2
+  g4.zellen = 1000
+  g4.fein = 2
+  grob.stufe = 100m
+  grob.emodnet = HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; HalligHooge\bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+  grob.gebco = HalligHooge\bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+  grob.unter = -0.5
+  grob.feld = 10000
+  grob.punkte = 100
+  natural_earth = HalligHooge\vektor\natural_earth\ne_10m_admin_0_countries.zip
+  schliessen.hoehe = 4.0
+  schliessen.luecke = 60
+  schliessen.auf = 10.0
+  zu.SyltOst = 460100 6081300
+  offen.Strand = 456640 6089500
+  bauwerke.osm = Sylt\vektor\osm_szene\osm_szene.json
+  bauwerke.deiche = man_made=dyke|embankment; embankment=yes
+  bauwerke.ohne = historic=*
+  bauwerke.korridor = 5
+  bauwerke.luecke = 60
+  siel.punkte = waterway=lock_gate|sluice_gate
+  siel.wege = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+  siel.bruecke = bridge=yes
+  siel.abstand = 20
+  siel.rinne = 0.5
+  siel.umgebung = 50
+  siel.a = 1.0
+  siel.mu = 0.6
+  rauheit.osm = Sylt\vektor\osm_szene\osm_szene.json; HalligHooge\vektor\osm_kueste\osm_kueste.json
+  rauheit.klassen = 9 Düne; 10 Heide; 11 Kliff; 12 Wiese; 13 Gehölz
+  rauheit.n = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035  0.030 0.040 0.035 0.032 0.080
+  rauheit.osm.9 = natural=dune
+  rauheit.osm.10 = natural=heath
+  rauheit.osm.12 = landuse=meadow|grass|farmland|village_green|recreation_ground; natural=grassland; leisure=park|pitch|playground|golf_course
+  rauheit.osm.13 = natural=wood|scrub; landuse=forest
+  rauheit.land.sonst = 12
+  rauheit.nass.sonst = 2
+  rauheit.deich.ueber = 12
+  rauheit.karte = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\kern\klasse.u8
+  rauheit.karte.lage = 454802 6091848 1 4096 4096
+  rauheit.karte.klassen = 3:2 4:2 5:11 6:9 7:10 8:13 9:12 10:6 12:9 13:6
+  rauheit.wasser.unter = -2.0
+  rauheit.sand.ueber = 1.0
+  rauheit.deich.breite = 8
+  rauheit.grob = 0.030
+  rauheit.grob.cd = 0.0025
+  rauheit.grob.tiefe = 1
+  lizenz.grund = TrilaWatt (BAW), CC BY 4.0
+  lizenz.land = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.osm = OpenStreetMap-Mitwirkende, ODbL 1.0
+  lizenz.emodnet = EMODnet Bathymetry Consortium, frei mit Namensnennung
+  lizenz.gebco = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+  lizenz.natural_earth = Natural Earth, gemeinfrei
+  stand.grund = TrilaWatt Topographie 2021
+  stand.emodnet = EMODnet DTM über WCS, geladen 11.11.2026
+  stand.gebco = GEBCO 2025
+  luftbild.dop = Sylt\DOP20
+  luftbild.s2 = HalligHooge\luftbild\sentinel2\S2B_32UMF_20260501_0_L2A
+  luftbild.gebiet = 448000 6080000 462000 6097000
+  luftbild.eichklassen = 4 5 10 12
+  gebaeude.ordner = LOD2
+  gebaeude.gebiet = 455000 6086000 459000 6093000
+  gebaeude.ausnahmen = farbe
+  gestalt.gebiet = 455000 6086000 459000 6093000
+  gestalt.osm = Sylt\vektor\osm_szene\osm_szene.json
+  gestalt.klassen = 9:0 10:0 11:0 12:1 13:0
+  gestalt.unter_ufer = 0.3
+  gehoelz.bdom = Sylt\bDOM
+  gehoelz.ndvi = 0.15
+  gehoelz.hoehe = 1.0
+  vorgabe.gitter = G2
+  vorgabe.tide = M2 28.9841042
+  vorgabe.amplitude = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_m2_amplitude.tif
+  vorgabe.phase = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_m2_phase.tif
+  vorgabe.mittel = HalligHooge\gezeiten\easygsh_kennwerte\2015\2015_100m_mean_tide_level_50q.tif
+  vorgabe.umkreis = 2000
+  pegel.Kampen = 456300 6089500
+  pegel.Hoernum = 454698 6068100
+  pegel.List = 464219 6096776
+  lizenz.vorgabe = EasyGSH-DB (BAW), Lizenz laut Datenrepository (prüfen)
+  stand.vorgabe = EasyGSH-DB Kennwerte 2015
+  eot20.datei = HalligHooge\gezeiten\eot20\EOT20.zip
+  eot20.rand = 0.5
+  eot20.umkreis = 2
+  pegelonline.ordner = HalligHooge\gezeiten\pegelonline
+  pegelonline.grenzen = -6 8
+  pegelonline.spitze = 0.3
+  pegelonline.fenster = 15
+  lizenz.eot20 = EOT20 (DGFI-TUM, Hart-Davis u. a. 2021), CC BY 4.0
+  lizenz.pegelonline = PEGELONLINE (WSV), DL-DE Zero 2.0
+  stand.eot20 = EOT20 Version 1.0.0 (2021)
+  antrieb.ordner = Sylt\wetter\era5_cds
+  antrieb.schub = Sylt\wetter\era5_cds_schub
+  antrieb.monat = 202607
+  seegang.ordner = Sylt\wetter\era5_cds_seegang
+  luft.ordner = Sylt\wetter\era5_cds_luft
+  boee.ordner = Sylt\wetter\era5_cds_boee
+  lizenz.antrieb = ERA5 (Copernicus Climate Change Service, Hersbach u. a. 2023), Copernicus-Lizenz; enthält veränderte Copernicus-Informationen
+  wind.ordner = HalligHooge\wetter\dwd_wind
+  wind.station.Helgoland = 02115
+  wind.station.List = 03032
+  sediment.quelle = HalligHooge\sediment\easygsh_sediment\EasyGSH_DB_Sedimentologie_2016.zip
+  sediment.vorgabe = 2e-4 0.40 0
+  sediment.reichweite = 10
+  sediment.fest = 3 4 5 6 8 10 12 13
+  lizenz.sediment = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0
+  antrieb.zeitraum = 201312
+Schritt antrieb, Zeitraum 201312 nach antrieb\201312
+  2 Dateien, 4464 Nachrichten (Edition [1]), 0 anderer Größen übergangen, 0 aus späteren Dateien ersetzt (davon 0 mit anderen Werten); 117 × 89 Punkte zu 0,2500° × 0,2500°, -15,500–13,500° O, 42,500–64,500° N; 2013-12-01T00:00:00Z bis 2013-12-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  deckt G0 mit den Geisterzellen (-15,042 … 13,042° O, 42,972 … 64,028° N)
+  kleinster Druck 928,8 hPa am 2013-12-24T15:00:00Z bei 60,00° N, -8,00° O; stärkster Wind 33,0 m/s am 2013-12-15T08:00:00Z bei 57,75° N, -15,50° O; 0 Werte NaN
+  Windschub: größte Schubspannung 13,09 N/m² am 2013-12-25T03:00:00Z bei 46,75° N, 8,75° O; Charnock über See 0,0075 … 0,1157 (Mittel 0,0205, 7747272 Werte), über Land aus den Nachbarn: 0 Werte
+  D:\Daten\Sylt\gebiet\antrieb\201312\era5.f32 geschrieben (186 MB); Schritt antrieb in 17,2 s.
+Schritt seegang, Zeitraum 201312 nach antrieb\201312
+  1 Dateien, 8928 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 9 × 9 Punkte zu 0,5000° × 0,5000°, 5,500–9,500° O, 52,500–56,500° N; 2013-12-01T00:00:00Z bis 2013-12-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  größte Wellenhöhe 9,67 m (Tp 13,3 s) am 2013-12-06T00:00:00Z bei 56,50° N, 6,50° O; 36 von 81 Punkten über Land, 321408 Werte aus den Nachbarn gefüllt
+  D:\Daten\Sylt\gebiet\antrieb\201312\seegang.f32 geschrieben (2,9 MB); Schritt seegang in 0,2 s.
+Schritt luft, Zeitraum 201312 nach antrieb\201312
+  1 Dateien, 6696 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 18 × 17 Punkte zu 0,2500° × 0,2500°, 5,500–9,750° O, 52,500–56,500° N; 2013-12-01T00:00:00Z bis 2013-12-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  Temperatur in 2 m -3,8 bis 13,5 °C, Wasser 4,4 bis 10,5 °C, Sonnenstrahlung bis 213 W/m², Gegenstrahlung 203 bis 363 W/m²; 145 von 306 Punkten ohne Wassertemperatur (Land), 107880 Werte aus den Nachbarn gefüllt
+  D:\Daten\Sylt\gebiet\antrieb\201312\luft.f32 geschrieben (8,2 MB); Schritt luft in 0,4 s.
+Schritt boee, Zeitraum 201312 nach antrieb\201312
+  1 Dateien, 744 Nachrichten, 0 anderer Größen übergangen, 0 ersetzt; 18 × 17 Punkte zu 0,2500° × 0,2500°, 5,500–9,750° O, 52,500–56,500° N; 2013-12-01T00:00:00Z bis 2013-12-31T23:00:00Z, Schritt 3600 s, 744 Zeiten
+  Böe 0,5 bis 46,1 m/s, im Mittel 13,0 m/s
+  D:\Daten\Sylt\gebiet\antrieb\201312\boee.f32 geschrieben (0,91 MB); Schritt boee in 0,1 s.
+Fertig in 17,9 s.

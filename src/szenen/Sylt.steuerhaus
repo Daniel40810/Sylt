@@ -1,0 +1,50 @@
+# Sylt 2 – Manifest im Steuerhaus (Sylt Werkbuch 2, Stufe U3; Vorlage: HalligHooge, Hooge.steuerhaus)
+# Format wie Rezept und Szenendatei: schluessel = wert, # leitet einen Kommentar ein.
+
+app.titel          = Sylt
+app.unterzeile     = Rotes Kliff bei Kampen – das Projekt der Brandung
+app.version        = 2.0-U3
+app.logo           = HARBOR
+app.icon           = Sylt.png
+app.szenen         = Sylt.szenen
+app.thema          = nautik                 # F16 A
+app.arbeitsbereich = betrachten             # F5 A
+app.fotos          = docs/fotos
+ausgabe.videos     = docs/video
+ausgabe.korn       = 0.5
+app.zone           = Europe/Berlin
+
+# Bedienung (U1, Werkbuch 5): Menüleiste beim ersten Start offen (F5 A), Einblendungen bei jedem Start aus (E3, F6 A),
+# mit F6 alles, auch Sondenmarken und Ortstafeln
+menue.start        = offen
+einblendung.start  = aus
+einblendung.umfang = alles
+
+# Einblendungen (U3, F43 A): Minikarte über dem Fenster des Laufs (O 453–461 km, N 6 084–6 094 km); Ortsnamen aus
+# OpenStreetMap (tools/orte/orte.py --gebietsname sylt_szene schreibt orte.txt in den Ordner des Gebiets)
+minikarte      = 453000 6084000 461000 6094000
+orte.arten     = Insel, Ort, Kirche
+orte.umbenennen = Kampen (Sylt) > Kampen
+orte.dazu.1    = Ort; Kampener Leuchtturm; 457770; 6089007     # Lagen wie in v1.0 (scene/Site.java)
+orte.dazu.2    = Ort; Quermarkenfeuer; 457603; 6091174
+orte.dazu.3    = Ort; Uwe-Düne; 457133; 6089904
+orte.dazu.4    = Ort; Rotes Kliff; 456751; 6089500
+
+# Quellennachweis (Wortlaute wie bei HalligHooge, je Quelle, die das Gebiet von Sylt nutzt)
+quelle.1  = DGM1, bDOM, DOP20 und 3D-Gebäudemodell LoD2: © GeoBasis-DE/LVermGeo SH/CC BY 4.0
+quelle.2  = Watt und Sände (TrilaWatt 2021), Kennwerte und Sedimentologie (EasyGSH-DB): Quellenvermerk: Bundesanstalt für Wasserbau 2026 (CC BY 4.0); nicht für die Navigation
+quelle.3  = Wetter, Seegang und Strahlung: ERA5, Copernicus Climate Change Service (C3S), ECMWF; enthält modifizierte Copernicus-Daten
+quelle.4  = Satellitenbilder: enthält modifizierte Copernicus-Sentinel-Daten (Sentinel-2, 2026)
+quelle.5  = Bathymetrie der Nordsee: EMODnet Bathymetry Consortium, EMODnet Digital Bathymetry (DTM); GEBCO Compilation Group, GEBCO 2025 Grid
+quelle.6  = Gezeiten am Rand: EOT20, Hart-Davis u. a. (2021), CC BY 4.0
+quelle.7  = Pegel: PEGELONLINE, Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV), DL-DE Zero 2.0
+quelle.8  = Wind an Land: Quelle: Deutscher Wetterdienst (CC BY 4.0)
+quelle.9  = Küste und Szene: © OpenStreetMap-Mitwirkende (ODbL 1.0); Natural Earth (gemeinfrei)
+
+# Katalog: Gruppen der Szenarien und Ansichten (Schlüssel aus Sylt.szenen; was fehlt, steht unter „Weitere“).
+# Die Türme (U9), Treppe und Bohlenweg (U9) zeigen bis zu ihrer Stufe nur Gelände, Wasser und Himmel (F42 A).
+katalog.szenarien.1 = Sommer: sommerabend
+katalog.ansichten.1 = Kliff: am_kliff, treppe, kliffkante
+katalog.ansichten.2 = Strand: spuelsaum, bohlenweg
+katalog.ansichten.3 = Türme und Dünen: quermarkenfeuer, leuchtturm, uwe_duene
+katalog.ansichten.4 = Überblick: vogelauge

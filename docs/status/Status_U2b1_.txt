@@ -1,0 +1,92 @@
+Lauf U2b1 (Sylt 2: weitere Rauheitsklassen), gestartet 09.12.2026 21:25:17,39
+[09.12.2026 21:25:17,39] Start  0 HalligHooge schliessen
+[09.12.2026 21:25:21,26] Ende   0 HalligHooge schliessen  - Exit 0
+Renderer.jar vorher: 84475967 Bytes  09.12.2026 15:34
+[09.12.2026 21:25:21,31] Start  1 bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[09.12.2026 21:28:07,12] Ende   1 bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+Renderer.jar neu:     84486413 Bytes  09.12.2026 21:27
+[09.12.2026 21:28:36,45] Start  2a Hooge, Schritt rauheit mit dem alten Jar
+[09.12.2026 21:29:35,41] Ende   2a Hooge, Schritt rauheit mit dem alten Jar  - Exit 0
+[09.12.2026 21:29:35,43] Start  2b Hooge, Schritt rauheit mit dem neuen Jar
+[09.12.2026 21:30:13,32] Ende   2b Hooge, Schritt rauheit mit dem neuen Jar  - Exit 0
+[09.12.2026 21:30:13,33] Start  2c Vergleich alt gegen neu
+[09.12.2026 21:30:17,55] Ende   2c Vergleich alt gegen neu  - Exit 0
+[09.12.2026 21:30:17,57] Start  2d Vergleich neu gegen Hooges Gebiet (nur zur Kenntnis)
+[09.12.2026 21:30:25,96] Ende   2d Vergleich neu gegen Hooges Gebiet (nur zur Kenntnis)  - Exit 0
+[09.12.2026 21:30:25,97] Start  3 OpenStreetMap neu aus dem Geofabrik-Auszug
+[09.12.2026 21:30:58,35] Ende   3 OpenStreetMap neu aus dem Geofabrik-Auszug  - Exit 0
+[09.12.2026 21:30:58,36] Start  4 Aufbereitung Sylt: gelaende, bauwerke, rauheit, grob, schliessen, backen
+[09.12.2026 21:32:29,60] Ende   4 Aufbereitung Sylt: gelaende, bauwerke, rauheit, grob, schliessen, backen  - Exit 0
+[09.12.2026 21:32:29,60] Start  5 U2Profile: Gelaende gegen v1.0
+[09.12.2026 21:32:30,42] Ende   5 U2Profile: Gelaende gegen v1.0  - Exit 0
+[09.12.2026 21:32:30,43] Start  6 U2Klassen: Klassen, Kliff, nasser Strand
+[09.12.2026 21:32:32,74] Ende   6 U2Klassen: Klassen, Kliff, nasser Strand  - Exit 1
+
+Exit: 2 Hooge alt gegen neu 0, 3 osm-pbf 0, 4 Aufbereitung 0, 5 U2Profile 0, 6 U2Klassen 1
+--- 2 Hooge
+  Fläche je Klasse (1 m / 10 m): Watt 43,50 / 1193,7 km²; Sand 10,23 / 256,3 km²; Fenne 4,81 / 5,1 km²; Salzwiese 42,39 / 115,8 km²; Deich 0,56 / 0,6 km²; Warft und Bebauung 3,21 / 4,1 km²; Wasser 14,20 / 3542,7 km²; Deckwerk und Lahnung 0,10 / 0,0 km²
+  Fläche je Klasse (1 m / 10 m): Watt 43,50 / 1193,7 km²; Sand 10,23 / 256,3 km²; Fenne 4,81 / 5,1 km²; Salzwiese 42,39 / 115,8 km²; Deich 0,56 / 0,6 km²; Warft und Bebauung 3,21 / 4,1 km²; Wasser 14,20 / 3542,7 km²; Deckwerk und Lahnung 0,10 / 0,0 km²
+A D:\Daten\Sylt\_probe\hooge\rauheit_alt: 181 Dateien, 712000665 Bytes
+B D:\Daten\Sylt\_probe\hooge\rauheit: 181 Dateien, 712000665 Bytes
+181 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.
+A D:\Daten\HalligHooge\gebiet\rauheit: 181 Dateien, 712000665 Bytes
+B D:\Daten\Sylt\_probe\hooge\rauheit: 181 Dateien, 712000665 Bytes
+181 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.
+--- 3 osm-pbf
+  lokaler Geofabrik-PBF-Ausschnitt (6533 Punkte, 15781 Wege, 97 Relationen mit 161 L�chern, 0 erfundene Nummern; Stand 2026-12-08T21:21:32Z)
+--- 4 Aufbereitung
+Schritt gelaende
+Grund: topography_2021_ger.tif: 21501 × 21501, 1 × 32 Bit (Format 3), Streifen zu 8 Zeilen, Kompression 1, Prädiktor 1, MM, EPSG 25832, Ecke 312995,0000 / 6113005,0000, Schritt 10,0000 / -10,0000, leer –
+Land: 84 Kacheln (Jahre [2024]), gelesen in 5,0 s
+  Schritt gelaende in 15,2 s.
+Schritt bauwerke
+  OSM: 6528 Punkte, 15781 Wege, 10165 Flächen (0 Multipolygone mit offenen Ringen); Stand [osm_szene.json: 2026-12-08T21:21:32Z (Geofabrik)]
+  G3 UTM 32, O 448000–462000, N 6080000–6097000, Zelle 20 m, 700 × 850; Linien aus OSM: 21, 14,4 km
+  Kanten: 854 (davon 1 mit Siel); Siele: 1
+  Schritt bauwerke in 1,3 s.
+Schritt rauheit
+  OSM: 9082 Punkte, 74836 Wege, 17877 Flächen (0 Multipolygone mit offenen Ringen); Stand [osm_szene.json: 2026-12-08T21:21:32Z (Geofabrik), osm_kueste.json: 2026-11-11T14:43:51Z]
+  Karte klasse.u8: 4096 × 4096 zu 1,0 m, Nordwestecke O 454802 N 6091848
+  Fläche je Klasse (1 m / 10 m): Watt 12,03 / 1211,0 km²; Sand 3,88 / 227,0 km²; Fenne 0,00 / 0,0 km²; Salzwiese 4,08 / 70,1 km²; Deich 0,22 / 0,2 km²; Warft und Bebauung 8,18 / 8,4 km²; Wasser 12,55 / 3543,7 km²; Deckwerk und Lahnung 0,01 / 0,0 km²; Düne 1,17 / 1,2 km²; Heide 14,31 / 15,7 km²; Kliff 0,03 / 0,0 km²; Wiese 22,20 / 38,2 km²; Gehölz 2,34 / 2,4 km²
+  weitere Klassen: 8219578 Pixel aus der Karte, 0 aus Bändern
+  Schritt rauheit in 13,5 s.
+Schritt grob
+  Schritt grob in 9,1 s.
+Schritt schliessen
+  Sonde zu.SyltOst bei O 460100 N 6081300: geschlossen
+  Sonde offen.Strand bei O 456640 N 6089500: offen
+  Schritt schliessen in 15,3 s.
+Schritt backen
+  gebiet.txt geschrieben; Schritt backen in 35,3 s.
+Fertig in 89,7 s.
+--- 5 U2Profile
+  ok     Stufen 1 m, 10 m und 100 m: [1m, 10m, 100m]  [alle drei]
+  ok     Höhen an den vier Ecken und in der Mitte von G3 (m NHN): -13,99 1,48 -14,88 3,49 -10,46  [endlich, −60 … 80 m]
+  ok     Kante: Stufe 1 m gegen h_kante an 3074 Stellen: 100,00 % innerhalb 0,05 m, größte Abweichung 0,00 m  [≥ 99 % [G]]
+  ok     Fuß: Stufe 1 m gegen h_fuss an 3074 Stellen: 100,00 % innerhalb 0,05 m, größte Abweichung 0,00 m  [≥ 99 % [G]]
+  ok     N 6088000: Wasserlinie (0 m NHN, von See): O 455972, v1.0 O 456000, Unterschied -28 m  [± 150 m [G]]
+  ok     N 6088000: Tiefe 8 km vor der Wasserlinie von v1.0: -14,28 m NHN, v1.0 -13,2 m  [± 1,5 m [G]]
+  ok     N 6089500: Wasserlinie (0 m NHN, von See): O 456615, v1.0 O 456650, Unterschied -35 m  [± 150 m [G]]
+  ok     N 6089500: Tiefe 8 km vor der Wasserlinie von v1.0: -13,74 m NHN, v1.0 -13,3 m  [± 1,5 m [G]]
+  ok     N 6091000: Wasserlinie (0 m NHN, von See): O 457232, v1.0 O 457200, Unterschied +32 m  [± 150 m [G]]
+  ok     N 6091000: Tiefe 8 km vor der Wasserlinie von v1.0: -14,09 m NHN, v1.0 -13,7 m  [± 1,5 m [G]]
+  ok     N 6088000: größter Sprung je Meter von 300 m vor der Wasserlinie bis 20 m vor dem Fuß (O 456087): 0,32 m bei O 456032  [≤ 0,5 m [G]]
+  ok     N 6089500: größter Sprung je Meter von 300 m vor der Wasserlinie bis 20 m vor dem Fuß (O 456658): 0,15 m bei O 456622  [≤ 0,5 m [G]]
+  ok     N 6091000: größter Sprung je Meter von 300 m vor der Wasserlinie bis 20 m vor dem Fuß (O 457246): 0,24 m bei O 457192  [≤ 0,5 m [G]]
+13 Prüfsteine. Alles in Ordnung.
+--- 6 U2Klassen
+  ok     13 Klassen, 9–13 Düne, Heide, Kliff, Wiese, Gehölz: Watt (n 0.020) · Sand (n 0.022) · Fenne (n 0.030) · Salzwiese (n 0.035) · Deich (n 0.030) · Warft und Bebauung (n 0.060) · Wasser (n 0.025) · Deckwerk und Lahnung (n 0.035) · Düne (n 0.030) · Heide (n 0.040) · Kliff (n 0.035) · Wiese (n 0.032) · Gehölz (n 0.080)  [genau so]
+  info   Fläche je Klasse: Watt 12,03 km² · Sand 3,88 km² · Fenne 0,00 km² · Salzwiese 4,08 km² · Deich 0,22 km² · Warft und Bebauung 8,18 km² · Wasser 12,55 km² · Deckwerk und Lahnung 0,01 km² · Düne 1,17 km² · Heide 14,31 km² · Kliff 0,03 km² · Wiese 22,20 km² · Gehölz 2,34 km²
+  ok     Düne kommt vor: 1,17 km²  [≥ 0,01 km² [G]]
+  ok     Heide kommt vor: 14,31 km²  [≥ 0,01 km² [G]]
+  ok     Kliff kommt vor: 0,03 km²  [≥ 0,01 km² [G]]
+  ok     Wiese kommt vor: 22,20 km²  [≥ 0,01 km² [G]]
+  ok     Gehölz kommt vor: 2,34 km²  [≥ 0,01 km² [G]]
+  FEHLT  Zeilen von kante.csv mit Kliff zwischen Fuß und Kante (± 5 m), 3074 Zeilen: 68,9 %, mittlere Breite des Kliffs dort 6,2 m  [≥ 90 % [G]]
+  ok     N 6088000: Klasse 5 m landwärts der Wasserlinie (O 455972): Sand; 30 m seewärts Sand bei -1,26 m NHN  [Sand [G]]
+  ok     N 6089500: Klasse 5 m landwärts der Wasserlinie (O 456615): Sand; 30 m seewärts Sand bei -0,77 m NHN  [Sand [G]]
+  ok     N 6091000: Klasse 5 m landwärts der Wasserlinie (O 457232): Sand; 30 m seewärts Sand bei -0,39 m NHN  [Sand [G]]
+  info   Bilder: docs\status\Status_U2b1_klassen.png (G3, 10 m je Bildpunkt; gelb der Ausschnitt), docs\status\Status_U2b1_kliff.png (600 × 600 m am hohen Kliff, 0,5 m)
+10 Prüfsteine. 1 Verstöße.
+
+ENDE 09.12.2026 21:32:33,34

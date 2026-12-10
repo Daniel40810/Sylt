@@ -1,0 +1,543 @@
+Status_U2b1_2
+
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx8g -cp "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\_transfer\Renderer_vor_U2b1.jar" com.dan.aufbereitung.Aufbereitung "C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\gebiet\Hooge.rezept" --schritte rauheit --ziel D:\Daten\Sylt\_probe\hooge
+Aufbereitung 0.6, Rezept C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\gebiet\Hooge.rezept, Schritte rauheit, 09.12.2026 21:28
+  name = HalligHooge
+  daten = D:\Daten\HalligHooge
+  ziel = D:\Daten\Sylt\_probe\hooge
+  grund.datei = bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+  grund.gebiet = 428000 6011000 502000 6097000
+  grund.stufe = 10m
+  land.ordner = hoehe\dgm1
+  land.jahre = 2024
+  land.gebiet = 454000 6025000 478000 6057000
+  land.stufe = 1m
+  land.fuellwert = 1.30
+  land.toleranz = 0.002
+  land.flaeche = 100
+  naht.saum = 10
+  naht.saum.max = 40
+  naht.steigung = 0.2
+  g0.gebiet = -15 43 13 64
+  g0.zelle = 12 18
+  g0.teilung = 3
+  g1.gebiet = 6.0 53.2 9.1 55.8
+  g1.zelle = 1000
+  g1.fein = 10
+  g2.gebiet = 428000 6011000 502000 6097000
+  g2.zelle = 200
+  g2.fein = 20
+  g3.gebiet = 454000 6025000 478000 6057000
+  g3.zelle = 20
+  g3.fein = 20
+  g4.suedwest = 469900 6045600
+  g4.zelle = 2
+  g4.zellen = 1000
+  g4.fein = 2
+  grob.stufe = 100m
+  grob.emodnet = bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+  grob.gebco = bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+  grob.unter = -0.5
+  grob.feld = 10000
+  grob.punkte = 100
+  natural_earth = vektor\natural_earth\ne_10m_admin_0_countries.zip
+  schliessen.hoehe = 4.0
+  schliessen.luecke = 60
+  schliessen.auf = 10.0
+  zu.Pellworm = 478500 6043500
+  zu.Foehr = 470000 6066000
+  zu.SyltOst = 460100 6081300
+  offen.Hooge = 470779 6047148
+  bauwerke.osm = vektor\osm_szene\osm_szene.json
+  bauwerke.deiche = man_made=dyke|embankment; embankment=yes
+  bauwerke.ohne = historic=*
+  bauwerke.korridor = 5
+  bauwerke.luecke = 60
+  siel.punkte = waterway=lock_gate|sluice_gate
+  siel.wege = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+  siel.bruecke = bridge=yes
+  siel.abstand = 20
+  siel.rinne = 0.5
+  siel.umgebung = 50
+  siel.a = 1.0
+  siel.mu = 0.6
+  ring.Hooge = 470779 6047148
+  rauheit.osm = vektor\osm_szene\osm_szene.json; vektor\osm_kueste\osm_kueste.json
+  rauheit.dtk5 = karten\dtk5\kacheln
+  rauheit.n = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035
+  rauheit.wasser.unter = -2.0
+  rauheit.sand.ueber = 1.0
+  rauheit.deich.breite = 8
+  rauheit.grob = 0.030
+  rauheit.grob.cd = 0.0025
+  rauheit.grob.tiefe = 1
+  lizenz.grund = TrilaWatt (BAW), CC BY 4.0
+  lizenz.land = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.osm = OpenStreetMap-Mitwirkende, ODbL 1.0
+  lizenz.dtk5 = DTK5 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.emodnet = EMODnet Bathymetry Consortium, frei mit Namensnennung
+  lizenz.gebco = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+  lizenz.natural_earth = Natural Earth, gemeinfrei
+  stand.grund = TrilaWatt Topographie 2021
+  stand.emodnet = EMODnet DTM über WCS, geladen 11.11.2026
+  stand.gebco = GEBCO 2025
+  stand.dtk5 = DTK5 Ausgabe 2025
+  vorgabe.gitter = G2
+  vorgabe.tide = M2 28.9841042
+  vorgabe.amplitude = gezeiten\easygsh_kennwerte\2015\2015_100m_m2_amplitude.tif
+  vorgabe.phase = gezeiten\easygsh_kennwerte\2015\2015_100m_m2_phase.tif
+  vorgabe.mittel = gezeiten\easygsh_kennwerte\2015\2015_100m_mean_tide_level_50q.tif
+  vorgabe.umkreis = 2000
+  pegel.Hooge = 470410 6048090
+  pegel.Wittduen = 460232 6053990
+  pegel.Pellworm = 480703 6039297
+  pegel.Hoernum = 454698 6068100
+  pegel.Dagebuell = 479842 6064848
+  lizenz.vorgabe = EasyGSH-DB (BAW), Lizenz laut Datenrepository (prüfen)
+  stand.vorgabe = EasyGSH-DB Kennwerte 2015
+  eot20.datei = gezeiten\eot20\EOT20.zip
+  eot20.rand = 0.5
+  eot20.umkreis = 2
+  pegelonline.ordner = gezeiten\pegelonline
+  pegelonline.grenzen = -6 8
+  pegelonline.spitze = 0.3
+  pegelonline.fenster = 15
+  antrieb.ordner = wetter\era5_cds
+  antrieb.schub = wetter\era5_cds_schub
+  antrieb.monat = 202610
+  wind.ordner = wetter\dwd_wind
+  wind.station.Helgoland = 02115
+  wind.station.List = 03032
+  seegang.ordner = wetter\era5_cds_seegang
+  luft.ordner = wetter\era5_cds_luft
+  lizenz.eot20 = EOT20 (DGFI-TUM, Hart-Davis u. a. 2021), CC BY 4.0
+  lizenz.pegelonline = PEGELONLINE (WSV), DL-DE Zero 2.0
+  lizenz.antrieb = ERA5 (Copernicus Climate Change Service, Hersbach u. a. 2023), Copernicus-Lizenz; enthält veränderte Copernicus-Informationen
+  stand.eot20 = EOT20 Version 1.0.0 (2021)
+  sediment.quelle = sediment\easygsh_sediment\EasyGSH_DB_Sedimentologie_2016.zip
+  sediment.vorgabe = 2e-4 0.40 0
+  sediment.reichweite = 10
+  lizenz.sediment = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0
+  gebaeude.ordner = gebaeude\lod2
+  gebaeude.gebiet = 461000 6043000 475000 6051000
+  gebaeude.ausnahmen = keine
+  gestalt.gebiet = 461000 6043000 475000 6051000
+  gestalt.osm = vektor\osm_szene\osm_szene.json
+  gestalt.unter_ufer = 0.3
+  gestalt.anleger = 2.6
+  zonen.ueberflutung = _p13\ueberflutung
+  zonen.pionier = -0.40
+  zonen.oben = 0.35
+  zonen.fenne = ohne_tide
+  gehoelz.bdom = hoehe\bdom
+  gehoelz.ndvi = 0.15
+  gehoelz.hoehe = 1.0
+Schritt bauwerke
+  OSM: 2431 Punkte, 9433 Wege, 4732 Flächen (0 Multipolygone mit offenen Ringen); Stand [osm_szene.json: 2026-11-11T14:42:51Z]
+  G3 UTM 32, O 454000–478000, N 6025000–6057000, Zelle 20 m, 1200 × 1600; Linien aus OSM: 90, 39,8 km
+  Lücken zwischen Linien: 83 geschlossen, 12 offen
+    geschlossen: way/39674410–way/183490769: 2.0 m bei O 468831 N 6048001, Krone 3.06 m (Enden 3.06 / 3.06 m)
+    mit Siel geschlossen (node/424277058): way/39674410–way/39674412: 11.0 m bei O 470326 N 6047707, Krone 0.62 m (Enden 2.51 / 3.43 m)
+    mit Siel geschlossen (node/424277058): way/39674412–way/39674410: 11.0 m bei O 470336 N 6047712, Krone 0.53 m (Enden 3.43 / 2.51 m)
+    geschlossen: way/69856362–way/119247875: 53.3 m bei O 471345 N 6047943, Krone 2.63 m (Enden 2.90 / 2.92 m)
+    geschlossen: way/69856362–way/110151346: 14.6 m bei O 471506 N 6047723, Krone 1.79 m (Enden 1.80 / 2.31 m)
+    geschlossen: way/119247875–way/69856362: 53.3 m bei O 471295 N 6047963, Krone 2.66 m (Enden 2.95 / 2.90 m)
+    geschlossen: way/119250003–way/183490762: 2.0 m bei O 468528 N 6047306, Krone 2.93 m (Enden 2.95 / 2.93 m)
+    geschlossen: way/183490762–way/119250003: 2.0 m bei O 468530 N 6047308, Krone 2.88 m (Enden 2.88 / 2.88 m)
+    geschlossen: way/183490762–way/39674410: 2.0 m bei O 468830 N 6047999, Krone 3.06 m (Enden 3.06 / 3.06 m)
+    geschlossen: way/183490769–way/39674410: 2.0 m bei O 468831 N 6048003, Krone 3.06 m (Enden 3.06 / 3.06 m)
+    geschlossen: way/183490769–way/119250003: 1.6 m bei O 468527 N 6047305, Krone 2.88 m (Enden 2.88 / 2.95 m)
+    geschlossen: way/197699469–way/877550471: 8.6 m bei O 477556 N 6055799, Krone 3.38 m (Enden 3.49 / 3.26 m)
+    geschlossen: way/215576781–way/217639562: 13.0 m bei O 474775 N 6054471, Krone 4.45 m (Enden 4.49 / 4.69 m)
+    geschlossen: way/215576781–way/217639562: 10.2 m bei O 474710 N 6054437, Krone 4.79 m (Enden 4.88 / 4.79 m)
+    geschlossen: way/215576791–way/217639534: 8.3 m bei O 471902 N 6054388, Krone 5.20 m (Enden 5.34 / 5.30 m)
+    geschlossen: way/215576791–way/217639545: 7.8 m bei O 471958 N 6054407, Krone 4.43 m (Enden 5.00 / 4.70 m)
+    geschlossen: way/215576796–way/217639536: 10.7 m bei O 472470 N 6054624, Krone 4.95 m (Enden 4.98 / 5.03 m)
+    geschlossen: way/215576796–way/217639536: 8.9 m bei O 472518 N 6054637, Krone 4.40 m (Enden 4.49 / 4.42 m)
+    geschlossen: way/215576798–way/217639559: 22.0 m bei O 475468 N 6054496, Krone 5.00 m (Enden 5.00 / 5.16 m)
+    geschlossen: way/215576798–way/217639559: 9.8 m bei O 475515 N 6054443, Krone 5.05 m (Enden 5.05 / 5.18 m)
+    geschlossen: way/215576801–way/217639535: 7.4 m bei O 476299 N 6054852, Krone 5.33 m (Enden 5.35 / 5.34 m)
+    geschlossen: way/215576801–way/217639535: 8.8 m bei O 476362 N 6054879, Krone 4.05 m (Enden 4.05 / 4.92 m)
+    geschlossen: way/215576803–way/217639537: 7.5 m bei O 477779 N 6055569, Krone 4.74 m (Enden 5.59 / 4.85 m)
+    offen: way/215576803–way/217639555: 9.3 m bei O 477830 N 6055558, Krone 4.65 m (Enden 5.53 / 5.53 m)
+    offen: way/215576810–way/217639538: 8.5 m bei O 475258 N 6054904, Krone 4.27 m (Enden 5.33 / 5.29 m)
+    offen: way/215576810–way/217639538: 8.3 m bei O 475323 N 6054898, Krone 4.08 m (Enden 5.18 / 5.31 m)
+    offen: way/215576812–way/217639544: 15.6 m bei O 475493 N 6055269, Krone 4.66 m (Enden 5.29 / 5.26 m)
+    geschlossen: way/215576812–way/217639540: 10.4 m bei O 475510 N 6055181, Krone 4.52 m (Enden 5.09 / 4.99 m)
+    geschlossen: way/215576814–way/217639557: 14.4 m bei O 476735 N 6055763, Krone 5.48 m (Enden 5.59 / 5.53 m)
+    geschlossen: way/215576814–way/217639549: 7.7 m bei O 476775 N 6055763, Krone 4.85 m (Enden 5.21 / 4.95 m)
+    geschlossen: way/215576816–way/217639550: 12.0 m bei O 473730 N 6054606, Krone 5.33 m (Enden 5.45 / 5.37 m)
+    geschlossen: way/215576816–way/217639548: 18.6 m bei O 473826 N 6054599, Krone 5.16 m (Enden 5.22 / 5.16 m)
+    geschlossen: way/216242803–way/216242805: 11.4 m bei O 470981 N 6052684, Krone 5.22 m (Enden 5.26 / 5.22 m)
+    geschlossen: way/216242803–way/216242804: 12.8 m bei O 471072 N 6052702, Krone 4.34 m (Enden 5.03 / 4.36 m)
+    geschlossen: way/216242804–way/216242803: 12.8 m bei O 471067 N 6052714, Krone 4.36 m (Enden 4.59 / 5.04 m)
+    geschlossen: way/216242804–way/216242805: 12.4 m bei O 471026 N 6052741, Krone 5.25 m (Enden 5.35 / 5.31 m)
+    geschlossen: way/216242805–way/216242804: 12.4 m bei O 471014 N 6052738, Krone 5.25 m (Enden 5.34 / 5.37 m)
+    geschlossen: way/216242805–way/216242803: 11.4 m bei O 470982 N 6052695, Krone 5.20 m (Enden 5.26 / 5.26 m)
+    geschlossen: way/217639534–way/217639545: 6.1 m bei O 471959 N 6054427, Krone 4.59 m (Enden 4.82 / 4.63 m)
+    geschlossen: way/217639534–way/215576791: 8.3 m bei O 471895 N 6054391, Krone 5.21 m (Enden 5.34 / 5.34 m)
+    geschlossen: way/217639535–way/215576801: 8.8 m bei O 476359 N 6054887, Krone 4.17 m (Enden 5.09 / 4.34 m)
+    geschlossen: way/217639535–way/215576801: 7.4 m bei O 476292 N 6054854, Krone 5.34 m (Enden 5.35 / 5.40 m)
+    geschlossen: way/217639536–way/215576796: 8.9 m bei O 472522 N 6054644, Krone 4.40 m (Enden 4.43 / 4.49 m)
+    geschlossen: way/217639536–way/215576796: 10.7 m bei O 472462 N 6054631, Krone 5.00 m (Enden 5.03 / 4.98 m)
+    geschlossen: way/217639537–way/217639555: 9.7 m bei O 477850 N 6055581, Krone 5.05 m (Enden 5.05 / 5.34 m)
+    geschlossen: way/217639537–way/215576803: 7.5 m bei O 477773 N 6055573, Krone 5.19 m (Enden 5.52 / 5.61 m)
+    offen: way/217639538–way/215576810: 8.3 m bei O 475330 N 6054903, Krone 4.08 m (Enden 5.25 / 5.20 m)
+    offen: way/217639538–way/215576810: 8.5 m bei O 475258 N 6054913, Krone 4.30 m (Enden 5.27 / 5.33 m)
+    geschlossen: way/217639539–way/217639554: 7.3 m bei O 477066 N 6054768, Krone 4.28 m (Enden 4.29 / 4.86 m)
+    geschlossen: way/217639540–way/215576812: 10.4 m bei O 475517 N 6055188, Krone 4.52 m (Enden 4.99 / 5.05 m)
+    offen: way/217639540–way/217639558: 13.7 m bei O 475532 N 6055209, Krone 4.34 m (Enden 5.03 / 5.34 m)
+    geschlossen: way/217639542–way/217639547: 11.9 m bei O 470484 N 6053725, Krone 4.75 m (Enden 4.80 / 4.75 m)
+    geschlossen: way/217639542–way/217639561: 15.6 m bei O 470463 N 6053726, Krone 4.55 m (Enden 4.81 / 4.59 m)
+    geschlossen: way/217639543–way/217639552: 5.6 m bei O 476792 N 6055827, Krone 4.86 m (Enden 5.33 / 4.97 m)
+    geschlossen: way/217639543–way/217639546: 7.5 m bei O 476777 N 6055840, Krone 4.95 m (Enden 5.49 / 5.45 m)
+    offen: way/217639544–way/217639558: 14.9 m bei O 475521 N 6055259, Krone 4.45 m (Enden 5.25 / 5.39 m)
+    offen: way/217639544–way/215576812: 15.6 m bei O 475508 N 6055265, Krone 4.63 m (Enden 5.26 / 5.29 m)
+    geschlossen: way/217639545–way/215576791: 7.8 m bei O 471960 N 6054415, Krone 4.41 m (Enden 4.79 / 4.96 m)
+    geschlossen: way/217639545–way/217639534: 6.1 m bei O 471960 N 6054422, Krone 4.42 m (Enden 4.57 / 4.47 m)
+    geschlossen: way/217639546–way/217639543: 7.5 m bei O 476770 N 6055844, Krone 4.96 m (Enden 5.49 / 5.42 m)
+    geschlossen: way/217639546–way/217639556: 7.6 m bei O 476744 N 6055861, Krone 4.82 m (Enden 5.22 / 5.13 m)
+    geschlossen: way/217639547–way/217639551: 5.8 m bei O 470510 N 6053707, Krone 4.48 m (Enden 4.48 / 4.60 m)
+    geschlossen: way/217639547–way/217639542: 11.9 m bei O 470496 N 6053722, Krone 4.75 m (Enden 4.82 / 4.79 m)
+    geschlossen: way/217639548–way/215576816: 18.6 m bei O 473843 N 6054607, Krone 5.17 m (Enden 5.18 / 5.24 m)
+    geschlossen: way/217639548–way/217639560: 8.1 m bei O 473855 N 6054617, Krone 4.99 m (Enden 5.16 / 5.35 m)
+    geschlossen: way/217639549–way/215576814: 7.7 m bei O 476782 N 6055766, Krone 4.84 m (Enden 4.85 / 5.46 m)
+    geschlossen: way/217639549–way/217639552: 6.4 m bei O 476793 N 6055786, Krone 5.42 m (Enden 5.55 / 5.49 m)
+    geschlossen: way/217639550–way/217639553: 14.2 m bei O 473713 N 6054640, Krone 5.33 m (Enden 5.34 / 5.46 m)
+    geschlossen: way/217639550–way/215576816: 12.0 m bei O 473721 N 6054614, Krone 5.35 m (Enden 5.35 / 5.46 m)
+    geschlossen: way/217639551–way/217639561: 13.2 m bei O 470489 N 6053677, Krone 4.51 m (Enden 4.54 / 4.60 m)
+    geschlossen: way/217639551–way/217639547: 5.8 m bei O 470508 N 6053701, Krone 4.50 m (Enden 4.61 / 4.53 m)
+    geschlossen: way/217639552–way/217639549: 6.4 m bei O 476794 N 6055792, Krone 5.42 m (Enden 5.49 / 5.61 m)
+    geschlossen: way/217639552–way/217639543: 5.6 m bei O 476795 N 6055822, Krone 4.85 m (Enden 5.04 / 5.16 m)
+    geschlossen: way/217639553–way/217639560: 34.9 m bei O 473771 N 6054685, Krone 5.36 m (Enden 5.39 / 5.45 m)
+    geschlossen: way/217639553–way/217639550: 14.2 m bei O 473716 N 6054654, Krone 5.34 m (Enden 5.46 / 5.35 m)
+    geschlossen: way/217639554–way/217639539: 7.3 m bei O 477070 N 6054762, Krone 4.18 m (Enden 4.18 / 4.21 m)
+    offen: way/217639555–way/215576803: 9.3 m bei O 477839 N 6055557, Krone 4.87 m (Enden 5.53 / 5.53 m)
+    geschlossen: way/217639555–way/217639537: 9.7 m bei O 477851 N 6055571, Krone 5.03 m (Enden 5.33 / 5.06 m)
+    geschlossen: way/217639556–way/217639546: 7.6 m bei O 476736 N 6055861, Krone 4.77 m (Enden 5.42 / 4.76 m)
+    geschlossen: way/217639556–way/217639557: 21.6 m bei O 476696 N 6055820, Krone 5.41 m (Enden 5.55 / 5.46 m)
+    geschlossen: way/217639557–way/217639556: 21.6 m bei O 476697 N 6055799, Krone 5.44 m (Enden 5.46 / 5.50 m)
+    geschlossen: way/217639557–way/215576814: 14.4 m bei O 476721 N 6055768, Krone 5.48 m (Enden 5.53 / 5.57 m)
+    offen: way/217639558–way/217639540: 13.7 m bei O 475540 N 6055220, Krone 4.38 m (Enden 5.34 / 5.03 m)
+    offen: way/217639558–way/217639544: 14.9 m bei O 475534 N 6055253, Krone 4.45 m (Enden 5.39 / 5.25 m)
+    geschlossen: way/217639559–way/215576798: 9.8 m bei O 475517 N 6054452, Krone 5.02 m (Enden 5.18 / 5.00 m)
+    geschlossen: way/217639559–way/215576798: 22.0 m bei O 475489 N 6054489, Krone 5.04 m (Enden 5.17 / 5.11 m)
+    geschlossen: way/217639560–way/217639548: 8.1 m bei O 473859 N 6054625, Krone 4.99 m (Enden 5.26 / 5.16 m)
+    geschlossen: way/217639560–way/217639553: 34.9 m bei O 473805 N 6054695, Krone 5.35 m (Enden 5.44 / 5.37 m)
+    geschlossen: way/217639561–way/217639542: 15.6 m bei O 470448 N 6053722, Krone 4.55 m (Enden 4.62 / 4.80 m)
+    geschlossen: way/217639561–way/217639551: 13.2 m bei O 470476 N 6053675, Krone 4.53 m (Enden 4.60 / 4.55 m)
+    geschlossen: way/217639562–way/215576781: 10.2 m bei O 474713 N 6054427, Krone 4.77 m (Enden 4.83 / 4.92 m)
+    geschlossen: way/217639562–way/215576781: 13.0 m bei O 474787 N 6054465, Krone 4.25 m (Enden 4.51 / 4.63 m)
+    geschlossen: way/750466937–way/87534193: 15.7 m bei O 476615 N 6025151, Krone 2.98 m (Enden 5.32 / 2.85 m)
+    geschlossen: way/750466937–way/87534193: 19.7 m bei O 476623 N 6025098, Krone 2.69 m (Enden 5.45 / 2.58 m)
+    geschlossen: way/877550471–way/197699469: 13.3 m bei O 477544 N 6055793, Krone 2.50 m (Enden 2.54 / 3.64 m)
+  Kanten: 2430 (davon 11 mit Siel); Siele: 11
+    Siel1: Kante 1363952 bei O 470331 N 6047710, Sohle 0,07 m, Krone geschlossen 3,18 m; node/424277058
+    Siel2: Kante 1341197 bei O 471618 N 6047321, Sohle 0,88 m, Krone geschlossen 2,82 m; way/1423094390_(Brücke)
+    Ostersiel: Kante 1299185 bei O 472082 N 6046628, Sohle 0,89 m, Krone geschlossen 2,81 m; way/110151376_„Ostersiel“_(Ende)
+    Westerschleuse: Kante 3301143 bei O 468879 N 6047984, Sohle -0,10 m, Krone geschlossen 2,99 m; way/120564533_„Westerschleuse“+way/120564533_„Westerschleuse“_(Ende)
+    Siel5: Kante 1750151 bei O 459876 N 6054144, Sohle 2,21 m, Krone geschlossen 5,30 m; way/128664596
+    Siel6: Kante 3285675 bei O 471509 N 6047724, Sohle 1,79 m, Krone geschlossen 2,86 m; Rinne_1.79_m
+    Siel7: Kante 1813381 bei O 475432 N 6055191, Sohle 1,84 m, Krone geschlossen 3,13 m; Rinne_1.84_m
+    Siel8: Kante 1814588 bei O 475565 N 6055217, Sohle 1,98 m, Krone geschlossen 3,05 m; Rinne_1.98_m+Rinne_2.07_m
+    Siel9: Kante 5937 bei O 476659 N 6025086, Sohle 2,05 m, Krone geschlossen 3,44 m; Rinne_2.05_m
+    Siel10: Kante 1932331 bei O 476645 N 6025169, Sohle 2,24 m, Krone geschlossen 3,44 m; Rinne_2.24_m
+    Siel11: Kante 1927531 bei O 476627 N 6025079, Sohle 2,58 m, Krone geschlossen 3,44 m; Rinne_2.58_m
+    niedrige Stelle ohne Siel: way/119250003: Krone 2.34 m bei O 469849 N 6046615 (Umgebung 2.96 m, Fuß 0.66 / 2.69 m) und 2 weitere Stellen
+    niedrige Stelle ohne Siel: way/183494409: Krone 2.46 m bei O 468535 N 6047553 (Umgebung 3.37 m, Fuß 1.90 / 1.64 m)
+    niedrige Stelle ohne Siel: way/215561616: Krone 4.59 m bei O 470803 N 6052387 (Umgebung 5.24 m, Fuß 4.68 / 1.35 m) und 2 weitere Stellen
+    niedrige Stelle ohne Siel: way/215574284: Krone 2.99 m bei O 470028 N 6053657 (Umgebung 3.90 m, Fuß 3.78 / 1.63 m) und 1 weitere Stellen
+    niedrige Stelle ohne Siel: way/215576778: Krone 4.18 m bei O 470782 N 6052407 (Umgebung 5.25 m, Fuß 4.69 / 2.42 m) und 6 weitere Stellen
+    niedrige Stelle ohne Siel: way/215576801: Krone 4.05 m bei O 476362 N 6054878 (Umgebung 5.28 m, Fuß 4.51 / 2.29 m)
+    niedrige Stelle ohne Siel: way/215588473: Krone 3.41 m bei O 469635 N 6053240 (Umgebung 4.09 m, Fuß 4.32 / -1.23 m) und 2 weitere Stellen
+    niedrige Stelle ohne Siel: way/216242804: Krone 4.59 m bei O 471067 N 6052714 (Umgebung 5.35 m, Fuß 4.44 / 3.48 m)
+    niedrige Stelle ohne Siel: way/217639534: Krone 4.82 m bei O 471959 N 6054427 (Umgebung 5.47 m, Fuß 3.97 / 3.04 m)
+    niedrige Stelle ohne Siel: way/217639539: Krone 4.26 m bei O 477066 N 6054769 (Umgebung 5.50 m, Fuß 4.75 / 1.85 m)
+    niedrige Stelle ohne Siel: way/217639554: Krone 4.18 m bei O 477070 N 6054762 (Umgebung 5.66 m, Fuß 4.22 / 2.75 m)
+    niedrige Stelle ohne Siel: Lücke:way/217639556-way/217639546: Krone 4.76 m bei O 476744 N 6055861 (Umgebung 5.30 m, Fuß 3.72 / 4.20 m)
+  Ring 4 [Hooge]: 5,41 km², Krone am Rand 2,01–3,43 m (niedrigste an Kante 1338640), 702 Randkanten; Seitenwechsel 74933 m² (1,38 %), davon gehoben 69300 m²
+  Schritt bauwerke in 4,1 s.
+Schritt rauheit
+  Land: 124 Kacheln neu gelesen
+  OSM: 4588 Punkte, 65291 Wege, 11538 Flächen (0 Multipolygone mit offenen Ringen); Stand [osm_szene.json: 2026-11-11T14:42:51Z, osm_kueste.json: 2026-11-11T14:43:51Z]
+  119 Kacheln 1 m (davon 17 mit DTK5), 59 Kacheln 10 m (über der Stufe 10m)
+  Fläche je Klasse (1 m / 10 m): Watt 43,50 / 1193,7 km²; Sand 10,23 / 256,3 km²; Fenne 4,81 / 5,1 km²; Salzwiese 42,39 / 115,8 km²; Deich 0,56 / 0,6 km²; Warft und Bebauung 3,21 / 4,1 km²; Wasser 14,20 / 3542,7 km²; Deckwerk und Lahnung 0,10 / 0,0 km²
+  Schritt rauheit in 58,4 s.
+Fertig in 58,4 s.
+        1 Verzeichnis(se) wurde(n) verschoben.
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx8g -cp dist\Renderer.jar com.dan.aufbereitung.Aufbereitung "C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\gebiet\Hooge.rezept" --schritte rauheit --ziel D:\Daten\Sylt\_probe\hooge
+Aufbereitung 0.6, Rezept C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\gebiet\Hooge.rezept, Schritte rauheit, 09.12.2026 21:29
+  name = HalligHooge
+  daten = D:\Daten\HalligHooge
+  ziel = D:\Daten\Sylt\_probe\hooge
+  grund.datei = bathymetrie\trilawatt_topographie\2021\topography_2021_ger.zip!GeoTiff/topography_2021_ger.tif
+  grund.gebiet = 428000 6011000 502000 6097000
+  grund.stufe = 10m
+  land.ordner = hoehe\dgm1
+  land.jahre = 2024
+  land.gebiet = 454000 6025000 478000 6057000
+  land.stufe = 1m
+  land.fuellwert = 1.30
+  land.toleranz = 0.002
+  land.flaeche = 100
+  naht.saum = 10
+  naht.saum.max = 40
+  naht.steigung = 0.2
+  g0.gebiet = -15 43 13 64
+  g0.zelle = 12 18
+  g0.teilung = 3
+  g1.gebiet = 6.0 53.2 9.1 55.8
+  g1.zelle = 1000
+  g1.fein = 10
+  g2.gebiet = 428000 6011000 502000 6097000
+  g2.zelle = 200
+  g2.fein = 20
+  g3.gebiet = 454000 6025000 478000 6057000
+  g3.zelle = 20
+  g3.fein = 20
+  g4.suedwest = 469900 6045600
+  g4.zelle = 2
+  g4.zellen = 1000
+  g4.fein = 2
+  grob.stufe = 100m
+  grob.emodnet = bathymetrie\emodnet\emodnet_mean_6.00_53.20.tif; bathymetrie\emodnet\emodnet_mean_6.00_54.50.tif; bathymetrie\emodnet\emodnet_mean_7.55_53.20.tif; bathymetrie\emodnet\emodnet_mean_7.55_54.50.tif
+  grob.gebco = bathymetrie\gebco\GEBCO_2025_schelf_30s.tif
+  grob.unter = -0.5
+  grob.feld = 10000
+  grob.punkte = 100
+  natural_earth = vektor\natural_earth\ne_10m_admin_0_countries.zip
+  schliessen.hoehe = 4.0
+  schliessen.luecke = 60
+  schliessen.auf = 10.0
+  zu.Pellworm = 478500 6043500
+  zu.Foehr = 470000 6066000
+  zu.SyltOst = 460100 6081300
+  offen.Hooge = 470779 6047148
+  bauwerke.osm = vektor\osm_szene\osm_szene.json
+  bauwerke.deiche = man_made=dyke|embankment; embankment=yes
+  bauwerke.ohne = historic=*
+  bauwerke.korridor = 5
+  bauwerke.luecke = 60
+  siel.punkte = waterway=lock_gate|sluice_gate
+  siel.wege = waterway=* & tunnel=culvert; waterway=* & name~siel|schleuse
+  siel.bruecke = bridge=yes
+  siel.abstand = 20
+  siel.rinne = 0.5
+  siel.umgebung = 50
+  siel.a = 1.0
+  siel.mu = 0.6
+  ring.Hooge = 470779 6047148
+  rauheit.osm = vektor\osm_szene\osm_szene.json; vektor\osm_kueste\osm_kueste.json
+  rauheit.dtk5 = karten\dtk5\kacheln
+  rauheit.n = 0.020 0.022 0.030 0.035 0.030 0.060 0.025 0.035
+  rauheit.wasser.unter = -2.0
+  rauheit.sand.ueber = 1.0
+  rauheit.deich.breite = 8
+  rauheit.grob = 0.030
+  rauheit.grob.cd = 0.0025
+  rauheit.grob.tiefe = 1
+  lizenz.grund = TrilaWatt (BAW), CC BY 4.0
+  lizenz.land = DGM1 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.osm = OpenStreetMap-Mitwirkende, ODbL 1.0
+  lizenz.dtk5 = DTK5 Schleswig-Holstein (LVermGeo SH), CC BY 4.0
+  lizenz.emodnet = EMODnet Bathymetry Consortium, frei mit Namensnennung
+  lizenz.gebco = GEBCO Compilation Group (2025), gemeinfrei mit Namensnennung
+  lizenz.natural_earth = Natural Earth, gemeinfrei
+  stand.grund = TrilaWatt Topographie 2021
+  stand.emodnet = EMODnet DTM über WCS, geladen 11.11.2026
+  stand.gebco = GEBCO 2025
+  stand.dtk5 = DTK5 Ausgabe 2025
+  vorgabe.gitter = G2
+  vorgabe.tide = M2 28.9841042
+  vorgabe.amplitude = gezeiten\easygsh_kennwerte\2015\2015_100m_m2_amplitude.tif
+  vorgabe.phase = gezeiten\easygsh_kennwerte\2015\2015_100m_m2_phase.tif
+  vorgabe.mittel = gezeiten\easygsh_kennwerte\2015\2015_100m_mean_tide_level_50q.tif
+  vorgabe.umkreis = 2000
+  pegel.Hooge = 470410 6048090
+  pegel.Wittduen = 460232 6053990
+  pegel.Pellworm = 480703 6039297
+  pegel.Hoernum = 454698 6068100
+  pegel.Dagebuell = 479842 6064848
+  lizenz.vorgabe = EasyGSH-DB (BAW), Lizenz laut Datenrepository (prüfen)
+  stand.vorgabe = EasyGSH-DB Kennwerte 2015
+  eot20.datei = gezeiten\eot20\EOT20.zip
+  eot20.rand = 0.5
+  eot20.umkreis = 2
+  pegelonline.ordner = gezeiten\pegelonline
+  pegelonline.grenzen = -6 8
+  pegelonline.spitze = 0.3
+  pegelonline.fenster = 15
+  antrieb.ordner = wetter\era5_cds
+  antrieb.schub = wetter\era5_cds_schub
+  antrieb.monat = 202610
+  wind.ordner = wetter\dwd_wind
+  wind.station.Helgoland = 02115
+  wind.station.List = 03032
+  seegang.ordner = wetter\era5_cds_seegang
+  luft.ordner = wetter\era5_cds_luft
+  lizenz.eot20 = EOT20 (DGFI-TUM, Hart-Davis u. a. 2021), CC BY 4.0
+  lizenz.pegelonline = PEGELONLINE (WSV), DL-DE Zero 2.0
+  lizenz.antrieb = ERA5 (Copernicus Climate Change Service, Hersbach u. a. 2023), Copernicus-Lizenz; enthält veränderte Copernicus-Informationen
+  stand.eot20 = EOT20 Version 1.0.0 (2021)
+  sediment.quelle = sediment\easygsh_sediment\EasyGSH_DB_Sedimentologie_2016.zip
+  sediment.vorgabe = 2e-4 0.40 0
+  sediment.reichweite = 10
+  lizenz.sediment = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0
+  gebaeude.ordner = gebaeude\lod2
+  gebaeude.gebiet = 461000 6043000 475000 6051000
+  gebaeude.ausnahmen = keine
+  gestalt.gebiet = 461000 6043000 475000 6051000
+  gestalt.osm = vektor\osm_szene\osm_szene.json
+  gestalt.unter_ufer = 0.3
+  gestalt.anleger = 2.6
+  zonen.ueberflutung = _p13\ueberflutung
+  zonen.pionier = -0.40
+  zonen.oben = 0.35
+  zonen.fenne = ohne_tide
+  gehoelz.bdom = hoehe\bdom
+  gehoelz.ndvi = 0.15
+  gehoelz.hoehe = 1.0
+Schritt bauwerke
+  OSM: 2431 Punkte, 9433 Wege, 4732 Flächen (0 Multipolygone mit offenen Ringen); Stand [osm_szene.json: 2026-11-11T14:42:51Z]
+  G3 UTM 32, O 454000–478000, N 6025000–6057000, Zelle 20 m, 1200 × 1600; Linien aus OSM: 90, 39,8 km
+  Lücken zwischen Linien: 83 geschlossen, 12 offen
+    geschlossen: way/39674410–way/183490769: 2.0 m bei O 468831 N 6048001, Krone 3.06 m (Enden 3.06 / 3.06 m)
+    mit Siel geschlossen (node/424277058): way/39674410–way/39674412: 11.0 m bei O 470326 N 6047707, Krone 0.62 m (Enden 2.51 / 3.43 m)
+    mit Siel geschlossen (node/424277058): way/39674412–way/39674410: 11.0 m bei O 470336 N 6047712, Krone 0.53 m (Enden 3.43 / 2.51 m)
+    geschlossen: way/69856362–way/119247875: 53.3 m bei O 471345 N 6047943, Krone 2.63 m (Enden 2.90 / 2.92 m)
+    geschlossen: way/69856362–way/110151346: 14.6 m bei O 471506 N 6047723, Krone 1.79 m (Enden 1.80 / 2.31 m)
+    geschlossen: way/119247875–way/69856362: 53.3 m bei O 471295 N 6047963, Krone 2.66 m (Enden 2.95 / 2.90 m)
+    geschlossen: way/119250003–way/183490762: 2.0 m bei O 468528 N 6047306, Krone 2.93 m (Enden 2.95 / 2.93 m)
+    geschlossen: way/183490762–way/119250003: 2.0 m bei O 468530 N 6047308, Krone 2.88 m (Enden 2.88 / 2.88 m)
+    geschlossen: way/183490762–way/39674410: 2.0 m bei O 468830 N 6047999, Krone 3.06 m (Enden 3.06 / 3.06 m)
+    geschlossen: way/183490769–way/39674410: 2.0 m bei O 468831 N 6048003, Krone 3.06 m (Enden 3.06 / 3.06 m)
+    geschlossen: way/183490769–way/119250003: 1.6 m bei O 468527 N 6047305, Krone 2.88 m (Enden 2.88 / 2.95 m)
+    geschlossen: way/197699469–way/877550471: 8.6 m bei O 477556 N 6055799, Krone 3.38 m (Enden 3.49 / 3.26 m)
+    geschlossen: way/215576781–way/217639562: 13.0 m bei O 474775 N 6054471, Krone 4.45 m (Enden 4.49 / 4.69 m)
+    geschlossen: way/215576781–way/217639562: 10.2 m bei O 474710 N 6054437, Krone 4.79 m (Enden 4.88 / 4.79 m)
+    geschlossen: way/215576791–way/217639534: 8.3 m bei O 471902 N 6054388, Krone 5.20 m (Enden 5.34 / 5.30 m)
+    geschlossen: way/215576791–way/217639545: 7.8 m bei O 471958 N 6054407, Krone 4.43 m (Enden 5.00 / 4.70 m)
+    geschlossen: way/215576796–way/217639536: 10.7 m bei O 472470 N 6054624, Krone 4.95 m (Enden 4.98 / 5.03 m)
+    geschlossen: way/215576796–way/217639536: 8.9 m bei O 472518 N 6054637, Krone 4.40 m (Enden 4.49 / 4.42 m)
+    geschlossen: way/215576798–way/217639559: 22.0 m bei O 475468 N 6054496, Krone 5.00 m (Enden 5.00 / 5.16 m)
+    geschlossen: way/215576798–way/217639559: 9.8 m bei O 475515 N 6054443, Krone 5.05 m (Enden 5.05 / 5.18 m)
+    geschlossen: way/215576801–way/217639535: 7.4 m bei O 476299 N 6054852, Krone 5.33 m (Enden 5.35 / 5.34 m)
+    geschlossen: way/215576801–way/217639535: 8.8 m bei O 476362 N 6054879, Krone 4.05 m (Enden 4.05 / 4.92 m)
+    geschlossen: way/215576803–way/217639537: 7.5 m bei O 477779 N 6055569, Krone 4.74 m (Enden 5.59 / 4.85 m)
+    offen: way/215576803–way/217639555: 9.3 m bei O 477830 N 6055558, Krone 4.65 m (Enden 5.53 / 5.53 m)
+    offen: way/215576810–way/217639538: 8.5 m bei O 475258 N 6054904, Krone 4.27 m (Enden 5.33 / 5.29 m)
+    offen: way/215576810–way/217639538: 8.3 m bei O 475323 N 6054898, Krone 4.08 m (Enden 5.18 / 5.31 m)
+    offen: way/215576812–way/217639544: 15.6 m bei O 475493 N 6055269, Krone 4.66 m (Enden 5.29 / 5.26 m)
+    geschlossen: way/215576812–way/217639540: 10.4 m bei O 475510 N 6055181, Krone 4.52 m (Enden 5.09 / 4.99 m)
+    geschlossen: way/215576814–way/217639557: 14.4 m bei O 476735 N 6055763, Krone 5.48 m (Enden 5.59 / 5.53 m)
+    geschlossen: way/215576814–way/217639549: 7.7 m bei O 476775 N 6055763, Krone 4.85 m (Enden 5.21 / 4.95 m)
+    geschlossen: way/215576816–way/217639550: 12.0 m bei O 473730 N 6054606, Krone 5.33 m (Enden 5.45 / 5.37 m)
+    geschlossen: way/215576816–way/217639548: 18.6 m bei O 473826 N 6054599, Krone 5.16 m (Enden 5.22 / 5.16 m)
+    geschlossen: way/216242803–way/216242805: 11.4 m bei O 470981 N 6052684, Krone 5.22 m (Enden 5.26 / 5.22 m)
+    geschlossen: way/216242803–way/216242804: 12.8 m bei O 471072 N 6052702, Krone 4.34 m (Enden 5.03 / 4.36 m)
+    geschlossen: way/216242804–way/216242803: 12.8 m bei O 471067 N 6052714, Krone 4.36 m (Enden 4.59 / 5.04 m)
+    geschlossen: way/216242804–way/216242805: 12.4 m bei O 471026 N 6052741, Krone 5.25 m (Enden 5.35 / 5.31 m)
+    geschlossen: way/216242805–way/216242804: 12.4 m bei O 471014 N 6052738, Krone 5.25 m (Enden 5.34 / 5.37 m)
+    geschlossen: way/216242805–way/216242803: 11.4 m bei O 470982 N 6052695, Krone 5.20 m (Enden 5.26 / 5.26 m)
+    geschlossen: way/217639534–way/217639545: 6.1 m bei O 471959 N 6054427, Krone 4.59 m (Enden 4.82 / 4.63 m)
+    geschlossen: way/217639534–way/215576791: 8.3 m bei O 471895 N 6054391, Krone 5.21 m (Enden 5.34 / 5.34 m)
+    geschlossen: way/217639535–way/215576801: 8.8 m bei O 476359 N 6054887, Krone 4.17 m (Enden 5.09 / 4.34 m)
+    geschlossen: way/217639535–way/215576801: 7.4 m bei O 476292 N 6054854, Krone 5.34 m (Enden 5.35 / 5.40 m)
+    geschlossen: way/217639536–way/215576796: 8.9 m bei O 472522 N 6054644, Krone 4.40 m (Enden 4.43 / 4.49 m)
+    geschlossen: way/217639536–way/215576796: 10.7 m bei O 472462 N 6054631, Krone 5.00 m (Enden 5.03 / 4.98 m)
+    geschlossen: way/217639537–way/217639555: 9.7 m bei O 477850 N 6055581, Krone 5.05 m (Enden 5.05 / 5.34 m)
+    geschlossen: way/217639537–way/215576803: 7.5 m bei O 477773 N 6055573, Krone 5.19 m (Enden 5.52 / 5.61 m)
+    offen: way/217639538–way/215576810: 8.3 m bei O 475330 N 6054903, Krone 4.08 m (Enden 5.25 / 5.20 m)
+    offen: way/217639538–way/215576810: 8.5 m bei O 475258 N 6054913, Krone 4.30 m (Enden 5.27 / 5.33 m)
+    geschlossen: way/217639539–way/217639554: 7.3 m bei O 477066 N 6054768, Krone 4.28 m (Enden 4.29 / 4.86 m)
+    geschlossen: way/217639540–way/215576812: 10.4 m bei O 475517 N 6055188, Krone 4.52 m (Enden 4.99 / 5.05 m)
+    offen: way/217639540–way/217639558: 13.7 m bei O 475532 N 6055209, Krone 4.34 m (Enden 5.03 / 5.34 m)
+    geschlossen: way/217639542–way/217639547: 11.9 m bei O 470484 N 6053725, Krone 4.75 m (Enden 4.80 / 4.75 m)
+    geschlossen: way/217639542–way/217639561: 15.6 m bei O 470463 N 6053726, Krone 4.55 m (Enden 4.81 / 4.59 m)
+    geschlossen: way/217639543–way/217639552: 5.6 m bei O 476792 N 6055827, Krone 4.86 m (Enden 5.33 / 4.97 m)
+    geschlossen: way/217639543–way/217639546: 7.5 m bei O 476777 N 6055840, Krone 4.95 m (Enden 5.49 / 5.45 m)
+    offen: way/217639544–way/217639558: 14.9 m bei O 475521 N 6055259, Krone 4.45 m (Enden 5.25 / 5.39 m)
+    offen: way/217639544–way/215576812: 15.6 m bei O 475508 N 6055265, Krone 4.63 m (Enden 5.26 / 5.29 m)
+    geschlossen: way/217639545–way/215576791: 7.8 m bei O 471960 N 6054415, Krone 4.41 m (Enden 4.79 / 4.96 m)
+    geschlossen: way/217639545–way/217639534: 6.1 m bei O 471960 N 6054422, Krone 4.42 m (Enden 4.57 / 4.47 m)
+    geschlossen: way/217639546–way/217639543: 7.5 m bei O 476770 N 6055844, Krone 4.96 m (Enden 5.49 / 5.42 m)
+    geschlossen: way/217639546–way/217639556: 7.6 m bei O 476744 N 6055861, Krone 4.82 m (Enden 5.22 / 5.13 m)
+    geschlossen: way/217639547–way/217639551: 5.8 m bei O 470510 N 6053707, Krone 4.48 m (Enden 4.48 / 4.60 m)
+    geschlossen: way/217639547–way/217639542: 11.9 m bei O 470496 N 6053722, Krone 4.75 m (Enden 4.82 / 4.79 m)
+    geschlossen: way/217639548–way/215576816: 18.6 m bei O 473843 N 6054607, Krone 5.17 m (Enden 5.18 / 5.24 m)
+    geschlossen: way/217639548–way/217639560: 8.1 m bei O 473855 N 6054617, Krone 4.99 m (Enden 5.16 / 5.35 m)
+    geschlossen: way/217639549–way/215576814: 7.7 m bei O 476782 N 6055766, Krone 4.84 m (Enden 4.85 / 5.46 m)
+    geschlossen: way/217639549–way/217639552: 6.4 m bei O 476793 N 6055786, Krone 5.42 m (Enden 5.55 / 5.49 m)
+    geschlossen: way/217639550–way/217639553: 14.2 m bei O 473713 N 6054640, Krone 5.33 m (Enden 5.34 / 5.46 m)
+    geschlossen: way/217639550–way/215576816: 12.0 m bei O 473721 N 6054614, Krone 5.35 m (Enden 5.35 / 5.46 m)
+    geschlossen: way/217639551–way/217639561: 13.2 m bei O 470489 N 6053677, Krone 4.51 m (Enden 4.54 / 4.60 m)
+    geschlossen: way/217639551–way/217639547: 5.8 m bei O 470508 N 6053701, Krone 4.50 m (Enden 4.61 / 4.53 m)
+    geschlossen: way/217639552–way/217639549: 6.4 m bei O 476794 N 6055792, Krone 5.42 m (Enden 5.49 / 5.61 m)
+    geschlossen: way/217639552–way/217639543: 5.6 m bei O 476795 N 6055822, Krone 4.85 m (Enden 5.04 / 5.16 m)
+    geschlossen: way/217639553–way/217639560: 34.9 m bei O 473771 N 6054685, Krone 5.36 m (Enden 5.39 / 5.45 m)
+    geschlossen: way/217639553–way/217639550: 14.2 m bei O 473716 N 6054654, Krone 5.34 m (Enden 5.46 / 5.35 m)
+    geschlossen: way/217639554–way/217639539: 7.3 m bei O 477070 N 6054762, Krone 4.18 m (Enden 4.18 / 4.21 m)
+    offen: way/217639555–way/215576803: 9.3 m bei O 477839 N 6055557, Krone 4.87 m (Enden 5.53 / 5.53 m)
+    geschlossen: way/217639555–way/217639537: 9.7 m bei O 477851 N 6055571, Krone 5.03 m (Enden 5.33 / 5.06 m)
+    geschlossen: way/217639556–way/217639546: 7.6 m bei O 476736 N 6055861, Krone 4.77 m (Enden 5.42 / 4.76 m)
+    geschlossen: way/217639556–way/217639557: 21.6 m bei O 476696 N 6055820, Krone 5.41 m (Enden 5.55 / 5.46 m)
+    geschlossen: way/217639557–way/217639556: 21.6 m bei O 476697 N 6055799, Krone 5.44 m (Enden 5.46 / 5.50 m)
+    geschlossen: way/217639557–way/215576814: 14.4 m bei O 476721 N 6055768, Krone 5.48 m (Enden 5.53 / 5.57 m)
+    offen: way/217639558–way/217639540: 13.7 m bei O 475540 N 6055220, Krone 4.38 m (Enden 5.34 / 5.03 m)
+    offen: way/217639558–way/217639544: 14.9 m bei O 475534 N 6055253, Krone 4.45 m (Enden 5.39 / 5.25 m)
+    geschlossen: way/217639559–way/215576798: 9.8 m bei O 475517 N 6054452, Krone 5.02 m (Enden 5.18 / 5.00 m)
+    geschlossen: way/217639559–way/215576798: 22.0 m bei O 475489 N 6054489, Krone 5.04 m (Enden 5.17 / 5.11 m)
+    geschlossen: way/217639560–way/217639548: 8.1 m bei O 473859 N 6054625, Krone 4.99 m (Enden 5.26 / 5.16 m)
+    geschlossen: way/217639560–way/217639553: 34.9 m bei O 473805 N 6054695, Krone 5.35 m (Enden 5.44 / 5.37 m)
+    geschlossen: way/217639561–way/217639542: 15.6 m bei O 470448 N 6053722, Krone 4.55 m (Enden 4.62 / 4.80 m)
+    geschlossen: way/217639561–way/217639551: 13.2 m bei O 470476 N 6053675, Krone 4.53 m (Enden 4.60 / 4.55 m)
+    geschlossen: way/217639562–way/215576781: 10.2 m bei O 474713 N 6054427, Krone 4.77 m (Enden 4.83 / 4.92 m)
+    geschlossen: way/217639562–way/215576781: 13.0 m bei O 474787 N 6054465, Krone 4.25 m (Enden 4.51 / 4.63 m)
+    geschlossen: way/750466937–way/87534193: 15.7 m bei O 476615 N 6025151, Krone 2.98 m (Enden 5.32 / 2.85 m)
+    geschlossen: way/750466937–way/87534193: 19.7 m bei O 476623 N 6025098, Krone 2.69 m (Enden 5.45 / 2.58 m)
+    geschlossen: way/877550471–way/197699469: 13.3 m bei O 477544 N 6055793, Krone 2.50 m (Enden 2.54 / 3.64 m)
+  Kanten: 2430 (davon 11 mit Siel); Siele: 11
+    Siel1: Kante 1363952 bei O 470331 N 6047710, Sohle 0,07 m, Krone geschlossen 3,18 m; node/424277058
+    Siel2: Kante 1341197 bei O 471618 N 6047321, Sohle 0,88 m, Krone geschlossen 2,82 m; way/1423094390_(Brücke)
+    Ostersiel: Kante 1299185 bei O 472082 N 6046628, Sohle 0,89 m, Krone geschlossen 2,81 m; way/110151376_„Ostersiel“_(Ende)
+    Westerschleuse: Kante 3301143 bei O 468879 N 6047984, Sohle -0,10 m, Krone geschlossen 2,99 m; way/120564533_„Westerschleuse“+way/120564533_„Westerschleuse“_(Ende)
+    Siel5: Kante 1750151 bei O 459876 N 6054144, Sohle 2,21 m, Krone geschlossen 5,30 m; way/128664596
+    Siel6: Kante 3285675 bei O 471509 N 6047724, Sohle 1,79 m, Krone geschlossen 2,86 m; Rinne_1.79_m
+    Siel7: Kante 1813381 bei O 475432 N 6055191, Sohle 1,84 m, Krone geschlossen 3,13 m; Rinne_1.84_m
+    Siel8: Kante 1814588 bei O 475565 N 6055217, Sohle 1,98 m, Krone geschlossen 3,05 m; Rinne_1.98_m+Rinne_2.07_m
+    Siel9: Kante 5937 bei O 476659 N 6025086, Sohle 2,05 m, Krone geschlossen 3,44 m; Rinne_2.05_m
+    Siel10: Kante 1932331 bei O 476645 N 6025169, Sohle 2,24 m, Krone geschlossen 3,44 m; Rinne_2.24_m
+    Siel11: Kante 1927531 bei O 476627 N 6025079, Sohle 2,58 m, Krone geschlossen 3,44 m; Rinne_2.58_m
+    niedrige Stelle ohne Siel: way/119250003: Krone 2.34 m bei O 469849 N 6046615 (Umgebung 2.96 m, Fuß 0.66 / 2.69 m) und 2 weitere Stellen
+    niedrige Stelle ohne Siel: way/183494409: Krone 2.46 m bei O 468535 N 6047553 (Umgebung 3.37 m, Fuß 1.90 / 1.64 m)
+    niedrige Stelle ohne Siel: way/215561616: Krone 4.59 m bei O 470803 N 6052387 (Umgebung 5.24 m, Fuß 4.68 / 1.35 m) und 2 weitere Stellen
+    niedrige Stelle ohne Siel: way/215574284: Krone 2.99 m bei O 470028 N 6053657 (Umgebung 3.90 m, Fuß 3.78 / 1.63 m) und 1 weitere Stellen
+    niedrige Stelle ohne Siel: way/215576778: Krone 4.18 m bei O 470782 N 6052407 (Umgebung 5.25 m, Fuß 4.69 / 2.42 m) und 6 weitere Stellen
+    niedrige Stelle ohne Siel: way/215576801: Krone 4.05 m bei O 476362 N 6054878 (Umgebung 5.28 m, Fuß 4.51 / 2.29 m)
+    niedrige Stelle ohne Siel: way/215588473: Krone 3.41 m bei O 469635 N 6053240 (Umgebung 4.09 m, Fuß 4.32 / -1.23 m) und 2 weitere Stellen
+    niedrige Stelle ohne Siel: way/216242804: Krone 4.59 m bei O 471067 N 6052714 (Umgebung 5.35 m, Fuß 4.44 / 3.48 m)
+    niedrige Stelle ohne Siel: way/217639534: Krone 4.82 m bei O 471959 N 6054427 (Umgebung 5.47 m, Fuß 3.97 / 3.04 m)
+    niedrige Stelle ohne Siel: way/217639539: Krone 4.26 m bei O 477066 N 6054769 (Umgebung 5.50 m, Fuß 4.75 / 1.85 m)
+    niedrige Stelle ohne Siel: way/217639554: Krone 4.18 m bei O 477070 N 6054762 (Umgebung 5.66 m, Fuß 4.22 / 2.75 m)
+    niedrige Stelle ohne Siel: Lücke:way/217639556-way/217639546: Krone 4.76 m bei O 476744 N 6055861 (Umgebung 5.30 m, Fuß 3.72 / 4.20 m)
+  Ring 4 [Hooge]: 5,41 km², Krone am Rand 2,01–3,43 m (niedrigste an Kante 1338640), 702 Randkanten; Seitenwechsel 74933 m² (1,38 %), davon gehoben 69300 m²
+  Schritt bauwerke in 3,5 s.
+Schritt rauheit
+  Land: 124 Kacheln neu gelesen
+  OSM: 4588 Punkte, 65291 Wege, 11538 Flächen (0 Multipolygone mit offenen Ringen); Stand [osm_szene.json: 2026-11-11T14:42:51Z, osm_kueste.json: 2026-11-11T14:43:51Z]
+  119 Kacheln 1 m (davon 17 mit DTK5), 59 Kacheln 10 m (über der Stufe 10m)
+  Fläche je Klasse (1 m / 10 m): Watt 43,50 / 1193,7 km²; Sand 10,23 / 256,3 km²; Fenne 4,81 / 5,1 km²; Salzwiese 42,39 / 115,8 km²; Deich 0,56 / 0,6 km²; Warft und Bebauung 3,21 / 4,1 km²; Wasser 14,20 / 3542,7 km²; Deckwerk und Lahnung 0,10 / 0,0 km²
+  Schritt rauheit in 36,5 s.
+Fertig in 36,6 s.
+
+>python tools\vergleich.py D:\Daten\Sylt\_probe\hooge\rauheit_alt D:\Daten\Sylt\_probe\hooge\rauheit
+A D:\Daten\Sylt\_probe\hooge\rauheit_alt: 181 Dateien, 712000665 Bytes
+B D:\Daten\Sylt\_probe\hooge\rauheit: 181 Dateien, 712000665 Bytes
+181 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.
+
+>python tools\vergleich.py D:\Daten\HalligHooge\gebiet\rauheit D:\Daten\Sylt\_probe\hooge\rauheit
+A D:\Daten\HalligHooge\gebiet\rauheit: 181 Dateien, 712000665 Bytes
+B D:\Daten\Sylt\_probe\hooge\rauheit: 181 Dateien, 712000665 Bytes
+181 Dateien gleich, 0 verschieden, 0 nur in A, 0 nur in B. Byte fuer Byte gleich.

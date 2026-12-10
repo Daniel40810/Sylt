@@ -1,0 +1,3 @@
+Status_U3a_4
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Ansicht am_kliff -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_4_am_kliff.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_4_app.txt" -Weitere "--menueprobe --erwarte menue=true,einblendung.alle=false,kacheln=0"

@@ -1,0 +1,3 @@
+﻿Probe bohlenweg (sommerabend, 60 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U3a_5_bohlenweg.properties" --sekunden 60
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U3a_bohlenweg.png
+Exit der App: 0

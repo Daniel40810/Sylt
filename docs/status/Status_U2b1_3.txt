@@ -1,0 +1,5 @@
+Status_U2b1_3
+
+>python tools\kartenmaterial\kartenmaterial.py osm-pbf --gebiet sylt_szene --ziel D:\Daten\Sylt
+osm_szene aus dem Geofabrik-Auszug, Gebiet sylt_szene -> D:\Daten\Sylt\vektor\osm_szene\osm_szene.json
+  lokaler Geofabrik-PBF-Ausschnitt (6533 Punkte, 15781 Wege, 97 Relationen mit 161 Löchern, 0 erfundene Nummern; Stand 2026-12-08T21:21:32Z)

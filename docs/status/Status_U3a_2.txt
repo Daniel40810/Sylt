@@ -1,0 +1,9 @@
+Status_U3a_2
+
+>python tools\orte\orte.py --gebiet D:\Daten\Sylt\gebiet --osm D:\Daten\Sylt\vektor\osm_szene\osm_szene.json --gebietsname sylt_szene
+Quelle: D:\Daten\Sylt\vektor\osm_szene\osm_szene.json
+21 Orte -> D:\Daten\Sylt\gebiet\orte.txt
+  Insel       1  Sylt
+  Kirche      7  Dorfkirche Sankt Niels, Friesenkapelle, Neuapostolische Kirche, Sankt Christophorus, Sankt Nicolai, Sankt Severin, Stallkirche
+  Ort        12  Archsum, Braderup, Grünes Kliff, Kampen (Sylt), Keitum, Klentertal, Munkmarsch, Süderheidetal, Tinnum, Wenningstedt, Westerheide, Westerland
+  Priel       1  Waadens-Sill
