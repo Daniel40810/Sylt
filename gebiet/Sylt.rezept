@@ -138,8 +138,10 @@ gebaeude.ausnahmen  = farbe
 # Düne, Heide, Kliff und Gehölz haben noch keine eigene Art (Bewuchs: U6) [G].
 gestalt.gebiet      = 455000 6086000 459000 6093000
 gestalt.osm         = Sylt\vektor\osm_szene\osm_szene.json
-gestalt.klassen     = 9:0 10:0 11:0 12:1 13:0
+gestalt.klassen     = 9:14 10:0 11:0 12:1 13:0      # seit U6a: Düne (9) mit Strandhafer (Art 14)
 gestalt.unter_ufer  = 0.3
+# seit U5: groyne ohne Material am offenen Strand als Pfahlbuhne (eine Reihe Pfaehle, ohne Buschwerk) statt Lahnung
+gestalt.buhne       = pfahl
 
 # Gehölz: Kronen aus bDOM − DGM1 und NDVI im Gebiet der Gestalt; die Art vorerst aus den sechs der Hallig (F30 A).
 gehoelz.bdom        = Sylt\bDOM
@@ -199,3 +201,6 @@ sediment.vorgabe    = 2e-4 0.40 0   # [G], wie Hooge
 sediment.reichweite = 10            # [G], wie Hooge
 sediment.fest       = 3 4 5 6 8 10 12 13
 lizenz.sediment     = EasyGSH-DB (Bundesanstalt für Wasserbau, 2020), Sedimentologie 2016, CC BY 4.0
+
+# seit U7a: die Wand des Roten Kliffs als Netz (Schritt kliff, Ablage bau\kliff.bin)
+kliff.kante         = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\kliff\kante.csv

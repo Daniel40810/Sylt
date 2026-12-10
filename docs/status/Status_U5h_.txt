@@ -1,0 +1,18 @@
+Lauf U5h (Sylt 2: Wellen im Netz, Auge ueber der See), gestartet 10.12.2026 20:58:21,19
+[10.12.2026 20:58:21,20] Start  0a Sylt schliessen
+[10.12.2026 20:58:22,80] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026 20:58:22,80] Start  0b HalligHooge schliessen
+[10.12.2026 20:58:26,36] Ende   0b HalligHooge schliessen  - Exit 0
+[10.12.2026 20:58:26,37] Start  2 App oktober, see_profil
+[10.12.2026 21:00:23,10] Ende   2 App oktober, see_profil  - Exit 2
+[10.12.2026 21:00:23,12] Start  2 App oktober, see_oben
+[10.12.2026 21:02:20,36] Ende   2 App oktober, see_oben  - Exit 2
+--- Bilder/s
+[Status_U5h_bild_see_oben]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 21,4 Bilder/s, 28,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 110 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5h_bild_see_oben.txt.ps]
+[Status_U5h_bild_see_profil]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 29,2 Bilder/s, 38,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 110 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5h_bild_see_profil.txt.ps]
+
+ENDE 10.12.2026 21:02:20,55

@@ -1,0 +1,18 @@
+Lauf U5k (Sylt 2: Zaehler des Netzes), gestartet 10.12.2026 21:19:47,13
+[10.12.2026 21:19:47,14] Start  0a Sylt schliessen
+[10.12.2026 21:19:57,87] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026 21:19:57,89] Start  0b HalligHooge schliessen
+[10.12.2026 21:20:01,67] Ende   0b HalligHooge schliessen  - Exit 0
+[10.12.2026 21:20:01,67] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[10.12.2026 21:24:30,77] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[10.12.2026 21:24:30,78] Start  1b ant jars und ant jar (Sylt)
+[10.12.2026 21:24:37,18] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84719531 Bytes  10.12.2026 21:24
+[10.12.2026 21:24:37,21] Start  2 App oktober, see_tief
+[10.12.2026 21:26:15,20] Ende   2 App oktober, see_tief  - Exit 0
+--- Bilder/s
+[Status_U5k_bild_see_tief]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 32,2 Bilder/s, 42,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5k_bild_see_tief.txt.ps]
+
+ENDE 10.12.2026 21:26:15,31

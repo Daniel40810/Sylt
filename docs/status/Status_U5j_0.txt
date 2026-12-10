@@ -1,0 +1,9 @@
+Status_U5j_0
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\app_schliessen.ps1"
+App offen: 0
+App danach offen: 0
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\tools\app_schliessen.ps1"
+App offen: 0
+App danach offen: 0

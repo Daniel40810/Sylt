@@ -1,0 +1,125 @@
+# Szenendatei für Sylt 2 (Sylt Werkbuch 2, Stufe U3; Vorlage: HalligHooge, Hooge.szenen)
+# Format wie das Rezept: Schlüssel = Wert; # beginnt einen Kommentar. Gelesen von com.dan.lauf.Szenen.
+# Ansichten und Szenarien erscheinen in der Anwendung in der Reihenfolge dieser Datei.
+# Orte in UTM 32 (Ost Nord, m), Zeiten in UTC. [G] heißt gesetzt.
+
+# Der Ort der Daten (F9 A, F39 A); ${daten} steht in den Pfaden. Die App setzt ihn aus den Einstellungen
+# (Datei › Ort der Daten …), sonst gilt dieser Wert; dazu -Dszenen.daten=… Die Aufbereitung schreibt nach
+# D:\Daten\Sylt\gebiet; lauf.demo.DatenUmzug kopiert, was die App braucht, und stellt diese Zeile um.
+daten                           = C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten
+gebiet                          = ${daten}\gebiet
+
+# Bezugspegel Kampen (U2c, F36 A): vor dem Kliff hinter dem Riff, Grund −3,6 m NHN; es gilt die tiefste Zelle im Umkreis
+pegel.name                      = Kampen
+pegel.ort                       = 456300 6089500
+pegel.umkreis                   = 300
+
+# ---------------------------------------------------------------- Ansichten
+# Die neun Ansichten aus v1.0 (camera/Ansichten.java, Tasten 1–9), nach UTM umgerechnet (F42 A): Lage aus der Wasserlinie
+# von v1.0 (scene/Site.java) bzw. aus den Orten der Türme und der Uwe-Düne; Neigung mit dem Vorzeichen des Kerns
+# (positiv nach oben); Bildwinkel senkrecht wie in v1.0 (55°). Vergleichsbilder: docs/status/U0_v10_*.png.
+
+ansicht.am_kliff.name           = Am Kliff
+ansicht.am_kliff.ort            = 456548 6089300      # 38 m landwärts der Wasserlinie, unten am Strand
+ansicht.am_kliff.hoehe          = 1.7 boden
+ansicht.am_kliff.richtung       = 18                  # die Wand entlang nach Nordnordost
+ansicht.am_kliff.neigung        = 10
+ansicht.am_kliff.bildwinkel     = 55
+
+ansicht.treppe.name             = Treppe
+ansicht.treppe.ort              = 456819 6089900      # 66 m landwärts: auf halber Höhe einer Strandtreppe (die Treppe kommt mit U9)
+ansicht.treppe.hoehe            = 1.7 boden
+ansicht.treppe.richtung         = 192
+ansicht.treppe.neigung          = -8
+ansicht.treppe.bildwinkel       = 55
+
+ansicht.kliffkante.name         = Kliffkante
+ansicht.kliffkante.ort          = 456748 6089500      # 157 m landwärts, oben an der Kante
+ansicht.kliffkante.hoehe        = 1.7 boden
+ansicht.kliffkante.richtung     = 258                 # hinunter auf Strand und Brandungszone
+ansicht.kliffkante.neigung      = -24
+ansicht.kliffkante.bildwinkel   = 55
+
+ansicht.spuelsaum.name          = Spülsaum
+ansicht.spuelsaum.ort           = 456390 6089000      # an der Wasserlinie
+ansicht.spuelsaum.hoehe         = 0.6 boden
+ansicht.spuelsaum.richtung      = 292                 # in die anlaufende See
+ansicht.spuelsaum.neigung       = -2
+ansicht.spuelsaum.bildwinkel    = 55
+
+ansicht.quermarkenfeuer.name    = Quermarkenfeuer
+ansicht.quermarkenfeuer.ort     = 457603 6091134      # 40 m südlich des Turms auf dem Kiesweg (seit U9a)
+ansicht.quermarkenfeuer.hoehe   = 1.7 boden
+ansicht.quermarkenfeuer.richtung = 0
+ansicht.quermarkenfeuer.neigung = 8
+ansicht.quermarkenfeuer.bildwinkel = 55
+
+ansicht.leuchtturm.name         = Kampener Leuchtturm
+ansicht.leuchtturm.ort          = 457640 6089040      # 135 m westlich des Turms (seit U9a)
+ansicht.leuchtturm.hoehe        = 1.7 boden
+ansicht.leuchtturm.richtung     = 104
+ansicht.leuchtturm.neigung      = 9
+ansicht.leuchtturm.bildwinkel   = 55
+
+ansicht.uwe_duene.name          = Uwe-Düne
+ansicht.uwe_duene.ort           = 457133 6089904      # oben auf der Düne
+ansicht.uwe_duene.hoehe         = 1.7 boden
+ansicht.uwe_duene.richtung      = 270                 # nach Westen über die See
+ansicht.uwe_duene.neigung       = -6
+ansicht.uwe_duene.bildwinkel    = 55
+
+ansicht.bohlenweg.name          = Bohlenweg
+ansicht.bohlenweg.ort           = 457763 6090984      # in den Dünen südöstlich des Quermarkenfeuers (der Weg kommt mit U9)
+ansicht.bohlenweg.hoehe         = 1.7 boden
+ansicht.bohlenweg.richtung      = 320
+ansicht.bohlenweg.neigung       = 2
+ansicht.bohlenweg.bildwinkel    = 55
+
+ansicht.vogelauge.name          = Vogelauge
+ansicht.vogelauge.ort           = 453470 6089200      # 3 km draußen über der See
+ansicht.vogelauge.hoehe         = 600 nhn
+ansicht.vogelauge.richtung      = 74                  # auf die ganze Küste
+ansicht.vogelauge.neigung       = -11
+ansicht.vogelauge.bildwinkel    = 55
+
+# ---------------------------------------------------------------- Szenarien
+
+# Seit U4 (F49 A, F53 A): drei Szenarien aus Archiven (tools\U4Lauf, Lauf mit Tide, Strömung und Seegang, Kette
+# G0 | G1 | G2 G3, G3 als Fenster um Kampen, zwei Tage Einschwingen vor dem Ablegen) und „live“ (der Lauf neben dem Bild).
+
+# Sommerabend (F48 A): Lauf ab 18.07.2026 12 UTC, abgelegt 20.07. 12 UTC bis 21.07. 00 UTC; Wetter wie im Archiv nach ERA5
+# (wetter\sommerabend.wetter, Beginn 12:00 UTC); um 19 UTC vor Kampen klar, 18 °C, 9,8 m/s aus NNW, Hs 1,3 m.
+szenario.sommerabend.name       = Sommerabend am Roten Kliff, 20.07.2026
+szenario.sommerabend.archiv     = ${daten}\_u4\archiv_sommer
+szenario.sommerabend.beginn     = 2026-07-20T12:00:00Z
+szenario.sommerabend.zeitraffer = 100
+szenario.sommerabend.ansicht    = am_kliff
+szenario.sommerabend.wetter     = datei wetter\sommerabend.wetter
+
+# Sturmflut im Oktober (F49 A): Lauf ab 23.10.2026 00 UTC, abgelegt 25.10. 06 UTC bis 26.10. 18 UTC; Prüflauf gegen
+# PEGELONLINE (List 2,96 m, Hörnum 3,28 m NHN in der Nacht zum 26.10.)
+szenario.oktober.name           = Sturmflut, 25./26.10.2026
+szenario.oktober.archiv         = ${daten}\_u4\archiv_oktober
+szenario.oktober.beginn         = 2026-10-25T12:00:00Z      # Tageslicht bis 16 UTC; der Scheitel kommt in der Nacht
+szenario.oktober.zeitraffer     = 30
+szenario.oktober.ansicht        = am_kliff
+szenario.oktober.wetter         = lage STURM
+
+# Xaver (F12 A, F49 A): Lauf ab 03.12.2013 06 UTC, abgelegt 05.12. 06 UTC bis 06.12. 18 UTC (wie Hooge)
+szenario.xaver.name             = Sturmflut Xaver, 5./6.12.2013
+szenario.xaver.archiv           = ${daten}\_u4\archiv_xaver
+szenario.xaver.beginn           = 2013-12-05T10:00:00Z      # Tageslicht bis 15 UTC; der Scheitel kommt in der Nacht
+szenario.xaver.zeitraffer       = 300
+szenario.xaver.ansicht          = am_kliff
+szenario.xaver.wetter           = lage ORKAN
+
+# Live (F53 A): der Lauf rechnet neben dem Bild, aus der Ruhe mit Anlauf; Wind und Seegang aus ERA5 07/2026. Die Tide
+# braucht rund zwei Tage zum Einschwingen (U3a2): in den ersten Stunden steht das Wasser. Wetter wie am Sommerabend
+# (ohne Zeile wetter nähme ein Live-Szenario das Wetter von heute an der Hallig Hooge).
+szenario.live.name              = Live ab 20.07.2026, 14:00 Uhr
+szenario.live.start             = 2026-07-20T12:00:00Z
+szenario.live.stufen            = G0 | G1 | G2 G3
+szenario.live.fenster3          = 250 200 400 500      # G3 als Fenster um Kampen: i0 j0 ni nj
+szenario.live.zeitraffer        = 100
+szenario.live.ansicht           = am_kliff
+szenario.live.wetter            = datei wetter\sommerabend.wetter

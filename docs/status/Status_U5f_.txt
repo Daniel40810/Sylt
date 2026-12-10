@@ -1,0 +1,19 @@
+Lauf U5f (Sylt 2: Flaeche im Bild, mit und ohne Tiefenbegrenzung), gestartet 10.12.2026 20:35:08,44
+[10.12.2026 20:35:08,44] Start  0a Sylt schliessen
+[10.12.2026 20:35:09,98] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026 20:35:09,99] Start  0b HalligHooge schliessen
+[10.12.2026 20:35:13,48] Ende   0b HalligHooge schliessen  - Exit 0
+[10.12.2026 20:35:13,49] Start  2 App oktober, hoch_wie_gebaut
+[10.12.2026 20:38:20,66] Ende   2 App oktober, hoch_wie_gebaut  - Exit 2
+[10.12.2026 20:38:20,68] Start  2 App oktober, hoch_ohne_tiefe
+[10.12.2026 20:41:27,42] Ende   2 App oktober, hoch_ohne_tiefe  - Exit 2
+Angehalten: STOPP.txt 
+--- Bilder/s
+[Status_U5f_bild_hoch_ohne_tiefe]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 22,7 Bilder/s, 30,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 180 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5f_bild_hoch_ohne_tiefe.txt.ps]
+[Status_U5f_bild_hoch_wie_gebaut]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 23,7 Bilder/s, 31,4 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 180 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5f_bild_hoch_wie_gebaut.txt.ps]
+
+ENDE 10.12.2026 20:41:27,61

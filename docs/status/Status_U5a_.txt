@@ -1,0 +1,10 @@
+Lauf U5a (Sylt 2: Buhnen, Nachpruefung, Bilder der Brandung), gestartet 10.12.2026  4:38:41,53
+[10.12.2026  4:38:41,55] warte auf das Ende von Lauf U4a
+[10.12.2026  6:44:41,16] Lauf U4a ist fertig
+[10.12.2026  6:45:21,19] Start  0a Sylt schliessen
+[10.12.2026  6:45:23,67] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026  6:45:23,69] Start  0b HalligHooge schliessen
+[10.12.2026  6:45:27,58] Ende   0b HalligHooge schliessen  - Exit 0
+Angehalten: STOPP.txt 
+
+ABBRUCH 10.12.2026  6:45:27,60 (Exit 0)

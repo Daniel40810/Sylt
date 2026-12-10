@@ -1,0 +1,3 @@
+﻿Probe am_kliff (oktober, 150 s, Aufnahme nach 140 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5e_bild_raffer30_am_kliff.properties" --sekunden 150 --szenen src\szenen\Sylt_probe.szenen
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5e_raffer30_am_kliff.png
+Exit der App: 2

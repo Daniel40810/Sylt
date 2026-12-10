@@ -1,0 +1,9 @@
+Status_U5e_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht brandung -Sekunden 110 -Aufnahme 100 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5e_echt_brandung.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5e_bild_echt_brandung.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht brandung -Sekunden 110 -Aufnahme 100 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5e_echt_brandung_ohne_tiefe.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5e_bild_echt_brandung_ohne_tiefe.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht am_kliff -Sekunden 150 -Aufnahme 140 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5e_raffer30_am_kliff.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5e_bild_raffer30_am_kliff.txt" -Weitere "--szenen src\szenen\Sylt_probe.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht kliffkante -Sekunden 100 -Aufnahme 90 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5e_echt_kliffkante.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5e_bild_echt_kliffkante.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"

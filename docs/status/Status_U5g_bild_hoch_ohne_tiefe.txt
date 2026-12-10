@@ -1,0 +1,86 @@
+Steuerhaus: Prüfstein 1: Startbild nach 1,27 s (seit Start der JVM)
+Steuerhaus: Prüfstein 7: 97 Befehle, keine Taste doppelt oder bei der Kamera
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+Sylt: Bühne offen nach 2,8 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Einblendungen, Maß 1.25; Ortsnamen: 24 von 21 aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet\orte.txt
+Steuerhaus: Regie: 0 Regiebücher [], 0 Fahrten, 0 Lesezeichen
+Seegangsfläche: [    5,8 s] Bau beginnt ohne Fläche, Bild bei t = 216000 s, Ziel t = 216031 s (+31 s), erwartete Dauer 15,0 s, Zeitraffer 1,0
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Bühne: langes Bild 4,65 s bei 2026-10-25T12:00:00.000001907Z: vorher 0,001 s, zu 0,124 s (Stände 0,074 s, Seegang 0,018 s, Rest 0,032 s), Auflagen 0,006 s, Karte 4,517 s; in zu: Lesen 0,05 s (36 Sätze, 7,3 MB, langsamster water.wetAge Stand 72 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s
+Bühne:  [   10,4 s] Bild 4648 ms: vorher 1, zu 124 (Stände 0,074 s, Seegang 0,018 s, Rest 0,032 s), Auflagen 0, Wart 6, Karte 4517, Speicherbereinigung 59 ms; Wart: keine Fläche; Bau (Nahfeld lesen, Karte anlegen); Stoppuhr der Karte zuletzt 0 ms: 
+Steuerhaus: Prüfstein 1: erstes Bild des Szenarios 9,19 s nach dem Start der App, 10,33 s seit Start der JVM
+Bühne:  [   10,7 s] Bild 307 ms: vorher 0, zu 3 (Rest 0,003 s), Auflagen 0, Wart 0, Karte 303, Speicherbereinigung 0 ms; Wart: keine Fläche; Bau (Nahfeld lesen, Karte anlegen); Stoppuhr der Karte zuletzt 159 ms: Himmel, Ansicht, Gruppe 68,3, Wasser 45,7, Himmel, Ansicht 13,3, Häuser, Schatten 11,4, Häuser 8,1, Himmel 3,3
+Bühne:  [   10,8 s] Bild 149 ms: vorher 0, zu 4 (Rest 0,004 s), Auflagen 0, Wart 7, Karte 138, Speicherbereinigung 9 ms; Wart: keine Fläche; Anlauf grob, Runde 0, letztes Stück 0 ms, davon Karte 0 ms; Stoppuhr der Karte zuletzt 86 ms: Himmel, Ansicht, Gruppe 68,3, Himmel, Ansicht 13,3, Gelände hochladen 2,1, Nässe hochladen 1,0, Wasser hochladen 0,7, Himmel, Durchlässigkeit 0,3
+Bühne:   langes Bild 4,65 s bei 2026-10-25T12:00:00.000001907Z: vorher 0,001 s, zu 0,124 s (Stände 0,074 s, Seegang 0,018 s, Rest 0,032 s), Auflagen 0,006 s, Karte 4,517 s; in zu: Lesen 0,05 s (36 Sätze, 7,3 MB, langsamster water.wetAge Stand 72 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s; Karte danach: Himmel, Ansicht, Gruppe 68,28 ms, Wetter, Himmel vorher 52,50 ms, Wasser 51,34 ms, Himmel, Ansicht 13,26 ms
+         25.10.2026 13:00:02 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 19,7 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s
+         25.10.2026 13:00:04 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 20,7 Bilder/s · Archiv archiv_oktober · 42 Bilder in 2 s
+         25.10.2026 13:00:06 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 16,0 Bilder/s · Archiv archiv_oktober · 36 Bilder in 2 s
+Bühne:  … und 1 weitere lange Bilder in derselben Sekunde
+Bühne:  [   16,4 s] Bild 71 ms: vorher 0, zu 7 (Rest 0,007 s), Auflagen 0, Wart 0, Karte 64, Speicherbereinigung 0 ms; Wart: keine Fläche; Anlauf fein, daneben Phasenfeld grob, Runde 32, letztes Stück 110 ms, davon Karte 56 ms; Stoppuhr der Karte zuletzt 69 ms: Wasser 32,5, Gelände 8,6, Häuser, Schatten 5,8, Himmel, Ansicht, Gruppe 3,8, Himmel 2,7, Gelände hochladen 2,1
+Bühne:  [   16,5 s] Bild 73 ms: vorher 0, zu 9 (Rest 0,009 s), Auflagen 0, Wart 0, Karte 63, Speicherbereinigung 0 ms; Wart: keine Fläche; Anlauf fein, daneben Phasenfeld grob, Runde 35, letztes Stück 111 ms, davon Karte 111 ms; Stoppuhr der Karte zuletzt 75 ms: Wasser 39,2, Gelände 11,2, Häuser, Schatten 4,6, Himmel 2,8, Himmel, Ansicht, Gruppe 2,3, Gelände hochladen 2,1
+Bühne:  [   16,6 s] Bild 77 ms: vorher 0, zu 6 (Rest 0,006 s), Auflagen 0, Wart 0, Karte 71, Speicherbereinigung 0 ms; Wart: keine Fläche; Anlauf fein, daneben Phasenfeld grob, Runde 38, letztes Stück 139 ms, davon Karte 138 ms; Stoppuhr der Karte zuletzt 74 ms: Himmel 32,5, Wasser, Kopie darunter 8,6, Häuser 5,8, Himmel, Ansicht, Gruppe 4,0, Himmel, bedeckt 3,8, Himmel, Ansicht 2,9
+         25.10.2026 13:00:08 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 16,3 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s
+         25.10.2026 13:00:10 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 16,3 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s
+         25.10.2026 13:00:12 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,4 Bilder/s · Archiv archiv_oktober · 38 Bilder in 2 s
+         25.10.2026 13:00:14 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,8 Bilder/s · Archiv archiv_oktober · 43 Bilder in 2 s
+         25.10.2026 13:00:16 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,4 Bilder/s · Archiv archiv_oktober · 44 Bilder in 2 s
+         25.10.2026 13:00:18 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,8 Bilder/s · Archiv archiv_oktober · 43 Bilder in 2 s
+         25.10.2026 13:00:20 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,3 Bilder/s · Archiv archiv_oktober · 43 Bilder in 2 s
+         25.10.2026 13:00:22 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 23,4 Bilder/s · Archiv archiv_oktober · 47 Bilder in 2 s
+         25.10.2026 13:00:24 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 22,8 Bilder/s · Archiv archiv_oktober · 47 Bilder in 2 s
+         25.10.2026 13:00:26 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,3 Bilder/s · Archiv archiv_oktober · 45 Bilder in 2 s
+         25.10.2026 13:00:28 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,7 Bilder/s · Archiv archiv_oktober · 43 Bilder in 2 s
+         25.10.2026 13:00:30 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,3 Bilder/s · Archiv archiv_oktober · 43 Bilder in 2 s
+         25.10.2026 13:00:32 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 21,4 Bilder/s · Archiv archiv_oktober · 43 Bilder in 2 s
+         25.10.2026 13:00:34 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 22,1 Bilder/s · Archiv archiv_oktober · 43 Bilder in 2 s
+         25.10.2026 13:00:36 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 22,6 Bilder/s · Archiv archiv_oktober · 44 Bilder in 2 s
+         25.10.2026 13:00:38 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 24,2 Bilder/s · Archiv archiv_oktober · 48 Bilder in 2 s
+Seegangsfläche: [   49,4 s] Bau 1 fertig nach 43,7 s auf der Uhr der Bildschleife, Zeitraffer gemessen 1,0; 102 Stücke mit 272 Runden, im Mittel 101 ms, längstes 169 ms; grob 100 × 100 zu 50 m ab (453500, 6086800), fein 100 × 100 zu 10 m ab (455000, 6088900), über der Brandungslinie, 1000 m vor dem Auge (diss 137,1 W/m²); Bau 4,6 s, Anlauf 112 und 160 Runden in 11,0 s, Phasenfelder 26,7 s nach dem Anlauf (grob 20,2 s neben dem feinen Anlauf), gesamt 43,5 s; Reflexion: 181 Paare (110 an Ost-West-, 71 an Nord-Süd-Flächen) von 256 Stützstellen; Wandflächen grob 152, fein 0; Bauch an den Wänden grob: 95 Paare an 7448 Flächen, 1121 gerade Stücke (49 % des Gewichts); Kohärenz vorher 0,12, nachher 0,57 (in den Stücken 0,99); fein: keine Wand mit Reflexion (0,0 s)
+Seegangsfläche: [   49,4 s] neue Fläche eingesetzt (gebaut für t = 216031 s, Bild bei t = 216039 s), blendet ein
+         25.10.2026 13:00:40 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,5 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:00:42 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,9 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:00:44 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,4 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:00:46 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,9 Bilder/s · Archiv archiv_oktober · 53 Bilder in 2 s
+         25.10.2026 13:00:48 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,8 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:00:50 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,1 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:00:52 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,6 Bilder/s · Archiv archiv_oktober · 53 Bilder in 2 s
+         25.10.2026 13:00:54 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,3 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:00:56 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,5 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:00:58 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,2 Bilder/s · Archiv archiv_oktober · 53 Bilder in 2 s
+         25.10.2026 13:01:00 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,9 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:02 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,7 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:04 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,6 Bilder/s · Archiv archiv_oktober · 53 Bilder in 2 s
+         25.10.2026 13:01:06 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,8 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:08 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,6 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:10 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,1 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:12 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,4 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:14 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,1 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:16 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,1 Bilder/s · Archiv archiv_oktober · 53 Bilder in 2 s
+         25.10.2026 13:01:18 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,1 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:20 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,0 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:22 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,8 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:24 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,4 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:26 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,9 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:28 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,9 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:30 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,3 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:32 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,4 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:34 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,3 Bilder/s · Archiv archiv_oktober · 53 Bilder in 2 s
+         25.10.2026 13:01:36 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,3 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:38 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,9 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+         25.10.2026 13:01:40 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,9 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:42 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 24,3 Bilder/s · Archiv archiv_oktober · 50 Bilder in 2 s
+         25.10.2026 13:01:44 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,5 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:46 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,3 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:48 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,5 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:50 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,8 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:52 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 26,1 Bilder/s · Archiv archiv_oktober · 51 Bilder in 2 s
+         25.10.2026 13:01:54 MEZ · Pegel Kampen +1,76 m NHN · Wind 15,9 m/s · Zeitraffer 1 · 25,8 Bilder/s · Archiv archiv_oktober · 52 Bilder in 2 s
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 25,8 Bilder/s, 34,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 120 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Daten: die Uhr wartete 0-mal auf Stände, zusammen 0,00 s
+         Einblendungen: [], zuletzt 0 Kacheln im Bild, 24 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+         Längstes Bild der Bildschleife: 4,65 s; langes Bild 4,65 s bei 2026-10-25T12:00:00.000001907Z: vorher 0,001 s, zu 0,124 s (Stände 0,074 s, Seegang 0,018 s, Rest 0,032 s), Auflagen 0,006 s, Karte 4,517 s; in zu: Lesen 0,05 s (36 Sätze, 7,3 MB, langsamster water.wetAge Stand 72 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s; Karte danach: Himmel, Ansicht, Gruppe 68,28 ms, Wetter, Himmel vorher 52,50 ms, Wasser 51,34 ms, Himmel, Ansicht 13,26 ms
+Steuerhaus: Einstellungen gespeichert in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5g_bild_hoch_ohne_tiefe.properties

@@ -1,0 +1,12 @@
+Lauf U4a (Sylt 2: drei Laeufe mit Archiv), gestartet 10.12.2026  2:09:17,04
+[10.12.2026  2:09:17,05] Start  0 Sylt schliessen
+[10.12.2026  2:09:18,63] Ende   0 Sylt schliessen  - Exit 0
+[10.12.2026  2:09:18,63] Start  1 ant jar
+[10.12.2026  2:09:21,70] Ende   1 ant jar  - Exit 0
+[10.12.2026  2:09:21,71] Start  2a Lauf Sommerabend
+[10.12.2026  3:08:36,74] Ende   2a Lauf Sommerabend  - Exit 1
+[10.12.2026  3:08:36,76] Start  2b Lauf Oktober
+[10.12.2026  6:43:52,50] Ende   2b Lauf Oktober  - Exit 1
+Angehalten: STOPP.txt 
+
+ABBRUCH 10.12.2026  6:43:52,53 (Exit 1)

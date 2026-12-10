@@ -3,7 +3,7 @@
 
 app.titel          = Sylt
 app.unterzeile     = Rotes Kliff bei Kampen – das Projekt der Brandung
-app.version        = 2.0-U3
+app.version        = 2.0-U4
 app.logo           = HARBOR
 app.icon           = Sylt.png
 app.szenen         = Sylt.szenen
@@ -43,7 +43,13 @@ quelle.9  = Küste und Szene: © OpenStreetMap-Mitwirkende (ODbL 1.0); Natural E
 
 # Katalog: Gruppen der Szenarien und Ansichten (Schlüssel aus Sylt.szenen; was fehlt, steht unter „Weitere“).
 # Die Türme (U9), Treppe und Bohlenweg (U9) zeigen bis zu ihrer Stufe nur Gelände, Wasser und Himmel (F42 A).
-katalog.szenarien.1 = Sommer: sommerabend
+katalog.szenarien.1 = Sommer: sommerabend, live
+katalog.szenarien.2 = Sturm: oktober, xaver
+
+# Vorschaubilder (seit U4): die Szenarien zu ihrer Zeit
+vorschau.szenario.sommerabend = 2026-07-20T19:00:00Z
+vorschau.szenario.oktober     = 2026-10-25T15:00:00Z
+vorschau.szenario.xaver       = 2013-12-05T13:00:00Z
 katalog.ansichten.1 = Kliff: am_kliff, treppe, kliffkante
 katalog.ansichten.2 = Strand: spuelsaum, bohlenweg
 katalog.ansichten.3 = Türme und Dünen: quermarkenfeuer, leuchtturm, uwe_duene

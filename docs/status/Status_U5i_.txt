@@ -1,0 +1,23 @@
+Lauf U5i (Sylt 2: Hoehen von Karte und Netz), gestartet 10.12.2026 21:07:22,56
+[10.12.2026 21:07:22,56] Start  0a Sylt schliessen
+[10.12.2026 21:07:24,19] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026 21:07:24,19] Start  0b HalligHooge schliessen
+[10.12.2026 21:07:27,69] Ende   0b HalligHooge schliessen  - Exit 0
+[10.12.2026 21:07:27,70] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[10.12.2026 21:11:56,91] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[10.12.2026 21:11:56,92] Start  1b ant jars und ant jar (Sylt)
+[10.12.2026 21:12:03,72] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84718740 Bytes  10.12.2026 21:11
+[10.12.2026 21:12:03,76] Start  2 App oktober, see_profil
+[10.12.2026 21:13:51,81] Ende   2 App oktober, see_profil  - Exit 0
+[10.12.2026 21:13:51,83] Start  2 App oktober, hoch
+[10.12.2026 21:15:38,60] Ende   2 App oktober, hoch  - Exit 2
+--- Bilder/s
+[Status_U5i_bild_hoch]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 28,1 Bilder/s, 37,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 100 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5i_bild_hoch.txt.ps]
+[Status_U5i_bild_see_profil]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 31,3 Bilder/s, 41,6 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 100 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5i_bild_see_profil.txt.ps]
+
+ENDE 10.12.2026 21:15:38,78

@@ -1,0 +1,3 @@
+﻿Probe kliffkante (sommerabend, 60 s, Aufnahme nach 40 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U9b_3_sommerabend_kliffkante.properties" --sekunden 60 --szenen src\szenen\Sylt_nacht.szenen
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U9b_nacht_kliffkante.png
+Exit der App: 2

@@ -1,0 +1,7 @@
+Status_U9a_3
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht leuchtturm -Sekunden 60 -Aufnahme 40 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U9a_sommerabend_leuchtturm.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U9a_3_sommerabend_leuchtturm.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht quermarkenfeuer -Sekunden 60 -Aufnahme 40 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U9a_sommerabend_quermarkenfeuer.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U9a_3_sommerabend_quermarkenfeuer.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht am_kliff -Sekunden 60 -Aufnahme 40 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U9a_sommerabend_am_kliff.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U9a_3_sommerabend_am_kliff.txt"

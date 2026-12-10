@@ -1,0 +1,33 @@
+Lauf U5g (Sylt 2: Bau ohne Warten auf das Geraet), gestartet 10.12.2026 20:43:06,46
+[10.12.2026 20:43:06,46] Start  0a Sylt schliessen
+[10.12.2026 20:43:07,98] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026 20:43:07,99] Start  0b HalligHooge schliessen
+[10.12.2026 20:43:11,50] Ende   0b HalligHooge schliessen  - Exit 0
+[10.12.2026 20:43:11,51] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[10.12.2026 20:47:39,72] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[10.12.2026 20:47:39,73] Start  1b ant jars und ant jar (Sylt)
+[10.12.2026 20:47:46,36] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84715468 Bytes  10.12.2026 20:47
+[10.12.2026 20:47:46,40] Start  2 App oktober, hoch_wie_gebaut
+[10.12.2026 20:49:54,62] Ende   2 App oktober, hoch_wie_gebaut  - Exit 2
+[10.12.2026 20:49:54,65] Start  2 App oktober, hoch_ohne_tiefe
+[10.12.2026 20:52:01,52] Ende   2 App oktober, hoch_ohne_tiefe  - Exit 2
+[10.12.2026 20:52:01,54] Start  2 App oktober, raffer30_am_kliff
+[10.12.2026 20:54:38,81] Ende   2 App oktober, raffer30_am_kliff  - Exit 2
+[10.12.2026 20:54:38,83] Start  2 App oktober, echt_kliffkante
+[10.12.2026 20:56:25,73] Ende   2 App oktober, echt_kliffkante  - Exit 2
+--- Bilder/s
+[Status_U5g_bild_echt_kliffkante]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 22,8 Bilder/s, 30,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 100 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5g_bild_echt_kliffkante.txt.ps]
+[Status_U5g_bild_hoch_ohne_tiefe]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 25,8 Bilder/s, 34,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 120 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5g_bild_hoch_ohne_tiefe.txt.ps]
+[Status_U5g_bild_hoch_wie_gebaut]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 26,3 Bilder/s, 34,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 120 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5g_bild_hoch_wie_gebaut.txt.ps]
+[Status_U5g_bild_raffer30_am_kliff]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 22,8 Bilder/s, 30,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 150 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5g_bild_raffer30_am_kliff.txt.ps]
+
+ENDE 10.12.2026 20:56:26,05

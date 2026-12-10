@@ -1,0 +1,11 @@
+Status_U7b_3
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht am_kliff -Sekunden 60 -Aufnahme 40 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U7b_sommerabend_am_kliff.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U7b_3_sommerabend_am_kliff.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht kliffkante -Sekunden 60 -Aufnahme 40 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U7b_sommerabend_kliffkante.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U7b_3_sommerabend_kliffkante.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht spuelsaum -Sekunden 60 -Aufnahme 40 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U7b_sommerabend_spuelsaum.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U7b_3_sommerabend_spuelsaum.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht am_kliff -Sekunden 120 -Aufnahme 100 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U7b_oktober_am_kliff.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U7b_3_oktober_am_kliff.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht spuelsaum -Sekunden 120 -Aufnahme 100 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U7b_oktober_spuelsaum.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U7b_3_oktober_spuelsaum.txt"

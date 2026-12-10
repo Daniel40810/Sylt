@@ -1,0 +1,16 @@
+Lauf U5c (Nachlauf Stroemung und Seegang), gestartet 10.12.2026 16:08:21,29
+[10.12.2026 16:08:22,94] Start Stroemung sommer
+[10.12.2026 16:08:22,94] Ende Stroemung sommer - Exit 0
+[10.12.2026 16:08:22,94] Start Seegang sommer
+[10.12.2026 16:08:22,94] Ende Seegang sommer - Exit 0
+[10.12.2026 16:08:22,94] Start Stroemung oktober
+[10.12.2026 16:08:22,94] Ende Stroemung oktober - Exit 0
+[10.12.2026 16:08:22,94] Start Seegang oktober
+[10.12.2026 16:08:22,94] Ende Seegang oktober - Exit 0
+[10.12.2026 17:27:44,81] Bild oktober spuelsaum
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 17,5 Bilder/s, 23,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 150 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[10.12.2026 17:27:44,81] Bild oktober am_kliff
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 20,2 Bilder/s, 26,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 150 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[10.12.2026 17:33:01,73] Bild sommerabend spuelsaum
+  FEHLT  Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 16,2 Bilder/s, 21,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+ENDE 10.12.2026 17:34:39,58

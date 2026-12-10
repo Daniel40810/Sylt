@@ -1,6 +1,21 @@
 # Sylt Werkbuch 2 — Umstieg auf den neuen Kern und das Steuerhaus
 
-**Stand: 10.12.2026, Entwurf 24: F45–F47 alle A (00:29); nachgebessert – Wetter des Sommerabends als Regiebuch nach ERA5, Start 12:00 UTC, Messlatte 20 Bilder/s. Auf dem Ryzen steht der Nachlauf `tools\lauf_U3a2.cmd` aus (rund 45 min)** (Abschnitt 9, U3).
+**Stand: 10.12.2026, Entwurf 38: Einbrüche der Bildrate behoben (U5b-2). Der Bau der Seegangsfläche nimmt der Bildschleife den Prozessor nicht mehr (eigenes Becken niedriger Priorität), der Auflauf setzt sich in der Sturmflut nicht mehr jedes Bild neu, und der Bau wartet nicht mehr auf das ganze Gerät: im Zeitraffer 30 kein Bild mehr unter 16 Bilder/s (vorher 6), die erste Fläche steht in Echtzeit nach rund 41 s (vorher nach über 100 s). Die Sturmsee ist nicht zu klein: Karte und Netz tragen in der App 3 m (Kämme bis +2,4 m). Sie wirkt ruhig, weil ihre Flanken im Bild kaum Kontrast haben und die Steuerung das Auge über die Kämme hebt. Offen: die Optik der Sturmsee (U5b-3)** (Abschnitt 9, U5).
+
+- **Bei Claude geprüft:** `U4Lauf` übersetzt gegen `Renderer.jar` (Klassen in `tools/klassen`); der Prüfteil an Hooges Archiv der Oktober-Sturmflut (`_p8c`, dieselben G0–G2): List RMSE 0,28 m, Hörnum 0,27 m gegen PEGELONLINE, Scheitel 0,32 bzw. 0,46 m zu tief (Hooges Archiv endet um 00 UTC, vor dem gemessenen Scheitel). `Sylt.szenen` liest sich mit vier Szenarien.
+- **Nicht geprüft:** die Läufe selbst, Rechenzeit und Platz, jedes Bild aus dem Archiv.
+
+**Entwurf 37 (10.12.2026):** Weißes Band gefunden und behoben (U5b-1, Schaumköpfe höchstens 35 %). Der Kampener Leuchtturm brennt (U9b: Iso WR 7s aus `bau/feuer.txt`), 132 Strandkörbe am Fuß (U9c, nur in der Saison), Strandhafer auf den Dünen (U6a, Art 14), 20 Möwen im Aufwind über der Kante (U9d). Kliff mit Grasnarbe, Findlingen und den Bauwerken von v1.0 (Leuchtturm, Quermarkenfeuer, Treppe, Rettungstürme) in der App. Glatte See gefunden: in beiden Archiven fehlte der Nachlauf von Strömung und Seegang (F64); `lauf_U5c` rechnet ihn seit 16:08. U4: Sommerabend 3/3, Oktober 4/5; Xaver als Nachtlauf für U8 (Abschnitt 9).
+
+**Entwurf 27 (10.12.2026):** U3 abgenommen (01:27, Sichtprüfung U3b: „passt“). U4 (Läufe) freigegeben und begonnen mit Befund, Zuschnitt und den Fragen F49–F53. Für U4 war noch nichts gebaut (Abschnitt 9, U4).
+
+- **Befund:** Hooge rechnet seine Archive mit Prüfprogrammen seiner Phasen (`SeegangCheck`, `SedimentLaufCheck`) über `lauf.Lauf.Einstellung` (Archiv, Ablage ab, Fenster, Seegang, Sediment); Xaver: 84 h Modellzeit (48 h Einschwingen, 36 h Archiv), 1,5–2 h Rechnung, 2,9 GB gepackt. Gemessen gibt es für Sylt: PEGELONLINE List und Hörnum 12.10.–11.11.2026 (Sturmflut 25./26.10.: List 2,96 m, Hörnum 3,28 m NHN) und die höchsten Scheitel 2011–2020 aus den Kennwerten, beide von Xaver am 06.12.2013 (List 3,60 m, Hörnum 3,55 m NHN). Für den Juli gibt es keine Messung im Gebiet.
+
+**Entwurf 26 (10.12.2026):** F48 A (01:21) – U3 wird ohne Tide abgenommen, der Sommerabend wird in U4 ein Archiv mit zwei Tagen Einschwingen. Offen war die Sichtprüfung U3b (Abschnitt 9, U3).
+
+**Entwurf 25 (10.12.2026):** Nachlauf U3a2 (00:32–01:15) ausgewertet. Das Wetter des Sommerabends wirkt (klar, Abendlicht, 19 °C, Sicht 30 km); alle neun Ansichten halten die Messlatte von 20 Bilder/s (20,2 bis 41,7). Die Tide kommt im Live-Lauf auch bis zum Abend nicht an: Der Kern braucht rund zwei Tage zum Einschwingen, die Annahme hinter F46 A war falsch. Frage F48; danach die Sichtprüfung U3b (Abschnitt 9, U3).
+
+**Entwurf 24 (10.12.2026):** F45–F47 alle A (00:29); nachgebessert – Wetter des Sommerabends als Regiebuch nach ERA5, Start 12:00 UTC, Messlatte 20 Bilder/s. Auf dem Ryzen stand der Nachlauf `tools\lauf_U3a2.cmd` aus (Abschnitt 9, U3).
 
 - **Bei Claude geprüft:** `wetter/sommerabend.wetter` liest sich mit `Dateiablage.szenarioAus` (5 Schritte, Ort Kampen (Sylt), SOMMER); `Sylt.szenen` mit `Szenen.lies` (Start 12:00 UTC, Pfad des Wetters aufgelöst); `Buehne.setzeWetter` setzt das Regiebuch (Art Szenario, der Wind im Bild kommt aus dem Lauf).
 - **Nicht geprüft:** das Bild mit dem neuen Wetter, die Tide am Abend, Bilder/s nach 4 min Lauf.
@@ -114,6 +129,12 @@
 - **Es hält (bei Claude, mit javac 21 und einem virtuellen Bildschirm):** Steuerhaus übersetzt gegen das Renderer.jar vom 07.12.; 19 Schritte im Fenster mit echten Tastendrücken (F10, Alt, Alt+K, Alt gehalten, Griff, Kinoblick, Merken); die vier neuen Prüfsteine ohne Fenster; Importregel 0 Verstöße in 136 Dateien; `SoundscapeCheck` „Alles in Ordnung.“
 - **Nicht geprüft:** alles mit der Vulkan-Fläche – ob die Leinwand das Klappen verträgt, ob Alt bei Fokus auf der Leinwand ankommt, die Einblendungen im Bild. Das macht der Lauf U1 in HalligHooge.
 - **Abweichung vom Plan:** neuer Schlüssel `einblendung.umfang` (Abschnitt 5.2), damit Hooge ohne neue Schlüssel wirklich unverändert bleibt.
+
+**Entwurf 30 (10.12.2026):** Arbeitsweise geändert (Daniel, 04:29): keine Wartezeiten mehr für Daniel – Läufe laufen allein, Claude arbeitet parallel weiter und entscheidet die F-Fragen nach eigener Empfehlung (offen im Werkbuch). U4a: Sommerabend hält (nach Korrektur der Prüfung), Oktober und Xaver rechnen. U5 begonnen: Befund, Zuschnitt, U5a gebaut (Pfahlbuhnen); `lauf_U5a.cmd` wartet auf U4a und läuft dann allein (Abschnitt 9, U5).
+
+**Entwurf 29 (10.12.2026):** Erster Start von U4a scheiterte am Klassenpfad (`lib\lwjgl\*` fehlte; behoben). Neue Arbeitsweise: Claude rechnet jedes Skript vorher bei sich an (`U4Lauf --prozessor`) und startet und überwacht die langen Läufe selbst auf dem Ryzen; Lauf U4a läuft seit 02:09 (Abschnitt 9, U4).
+
+**Entwurf 28 (10.12.2026):** F49–F53 alle A (01:30); U4a gebaut – Laufprogramm `tools/U4Lauf.java` mit Prüfung an Sylts Pegeln, Szenarien Sommerabend, Oktober, Xaver (aus Archiven) und live, Lauf `tools\lauf_U4a.cmd`. Auf dem Ryzen ist nichts gerechnet: der Lauf steht aus (rund 3 bis 4 h) (Abschnitt 9, U4).
 
 **Entwurf 5 (09.12.2026):** U0 abgenommen (15:18), mit zwei bekannten Abweichungen in `ant pruefung`; U1 freigegeben. Entschieden dazu: `SoundscapeCheck` im Renderer wird mit dem Bau zu U1 berichtigt. Commits macht Daniel selbst; der Stand von U0 liegt als `d8dc0e7` (09.12., 15:14) auf `main`.
 
@@ -1030,6 +1051,312 @@ Die Werte schwanken in jeder Probe zwischen rund 30 und 60 (im Takt der Physik).
 
 **Erwartung an den Nachlauf:** klarer, warmer Himmel und Abendlicht statt Dezembergrau; die Pegelkurve von Kampen bewegt sich nach dem Anlauf (Tidenhub vor Kampen rund 1,6 m); Bilder/s im Mittel der zweiten Hälfte von 280 s ≥ 20 in jeder Ansicht. Die Farbe von Gelände und Kliff bleibt, wie sie ist (F33 A, U7).
 
+**Nachlauf U3a2, 10.12.2026 00:32–01:15 (43 min)**
+
+| Ansicht | Bilder/s (2. Hälfte von 280 s) | Ansicht | Bilder/s |
+|---|---|---|---|
+| Am Kliff | 40,8 | Kampener Leuchtturm | 41,7 |
+| Treppe | 31,0 | Uwe-Düne | 28,6 |
+| Kliffkante | 25,3 | Bohlenweg | 37,9 |
+| Spülsaum | 20,2 | Vogelauge | 23,7 |
+| Quermarkenfeuer | 35,3 | Mittel | 31,6 |
+
+- **Messlatte (F47 A, ≥ 20 auf Mittel im Live-Lauf): alle neun halten**, der Spülsaum knapp (20,2; in den Proben dazwischen bis 18,6).
+- **Wetter:** die Zeile der App: „Sommerabend am Roten Kliff: klar, Bft 5 (Böen 9 m/s), trocken, Sicht 30 km, 19 °C“. Im Bild blauer Himmel mit Haufenwolken, Abendsonne, warmes Licht auf Sand und Kliff (`U3a2_am_kliff.png`); Spülsaum im Gegenlicht der tiefen Sonne; Vogelauge mit der ganzen Insel, Westerland und Wenningstedt im Abendlicht. Der Wind im Bild steigt mit dem Anlauf des Laufs von 0 auf 9,7 m/s (ERA5).
+- **Tide:** Pegel Kampen von 14 bis 20:36 MESZ +0,00 bis +0,03 m. Die Tide läuft vom Rand von G0 über die Nordsee ein; aus der Ruhe braucht das Einschwingen rund zwei Tage (Renderer, README von `lauf`: die Archive beginnen nach dem Einschwingen, z. B. bei 172 800 s). Ein Live-Lauf hat die Tide darum erst am übernächsten Tag. F46 A ging von wenigen Stunden aus – das war falsch; der frühere Start ändert am Wasser nichts.
+- Weiter sichtbar: die schwarzen „Lahnungen“ am Spülsaum (U5); Wolken mit flachen, scharfen Unterkanten (Bild der Wolken des Kerns, zur Kenntnis).
+
+**F48 Tide im Sommerabend** (A ist die Empfehlung)
+
+- **A** U3 ohne Tide abnehmen. In U4 wird der Sommerabend ein Archiv mit zwei Tagen Einschwingen (Lauf ab 18.07.2026), dann stimmen Pegel und Brandung am Abend; „live“ bleibt ein eigenes Szenario, in dem das Wasser die ersten Stunden steht (wie bei Hooge).
+- **B** den Live-Lauf am 18.07.2026 16:00 UTC beginnen: Bis zum Abend des 20.07. vergehen mit Zeitraffer 100 rund 30 min.
+
+**F48: A (10.12.2026 01:21).** Für U4 vorgemerkt: Szenario Sommerabend aus einem Archiv, Lauf ab 18.07.2026 (zwei Tage Einschwingen), dazu „live“ als eigenes Szenario.
+
+
+
+**U3b Sichtprüfung (10.12.2026 01:27): „passt“. U3 abgenommen (01:27)** – ohne Tide im Live-Lauf (F48 A), mit der Messlatte ≥ 20 Bilder/s im Live-Lauf (F47 A). U4 freigegeben.
+
+### U4 — Läufe (Sylt)
+
+**Befund U4, 10.12.2026 (gelesen, nichts gebaut)**
+
+| Frage | Bei Hooge | Für Sylt |
+|---|---|---|
+| Wie ein Archiv entsteht | `lauf.Lauf.Einstellung`: `start`, `stufen`, `fenster3`, `archiv`, `archivAb`, `seegang`, `sediment`, `anlauf` (3 h); gerechnet von Prüfprogrammen der Phasen (`SeegangCheck`, `SedimentLaufCheck` mit `--gebiet --archiv --start --ab --ende --fenster3`); ihre Prüfsteine und Vorgaben (Pegel, Fenster, Daten) sind auf Hooge zugeschnitten | dieselbe `Einstellung` mit Sylts Gebiet; ein Prüfprogramm mit Sylts Pegeln (Kampen, List, Hörnum) |
+| Einschwingen | Archive beginnen nach rund zwei Tagen (README von `lauf`, 172 800 s); Xaver: Start 03.12. 06 UTC, Archiv 05.12. 06 bis 06.12. 18 UTC | gleich; der Juli-Abend braucht einen Start am 18.07. (F48 A) |
+| Dauer, Platz | Xaver mit Seegang und Sediment, Fenster 700 × 400: 84 h Modellzeit in rund 1,5 h; Archiv 4,5 GB, gepackt 2,9 GB. Ohne Sediment (`_p8c`, Seegang): 0,5 GB je Sturm | Fenster 400 × 500 (gleich groß); je Lauf rund 1 bis 1,5 h; Archive nach `D:\Daten\Sylt\_u4`, mit `DatenUmzug` gepackt nach `Sylt\daten` (frei: 54 GB) |
+| Messung zum Vergleich | PEGELONLINE an 22 Pegeln 12.10.–11.11.2026; `XaverCheck` mit gemessenen Scheiteln aus Quellen | **Oktober:** List und Hörnum als Reihe (Sturmflut 25./26.10.: List 2,96 m, Hörnum 3,28 m NHN). **Xaver:** List 3,60 m, Hörnum 3,55 m NHN (höchste Scheitel 2011–2020, beide am 06.12.2013, aus den Kennwerten in `pegel.txt`). **Juli:** keine Messung; zum Vergleich die Gezeitentafel von v1.0 (`Tide.westerland()`, M2 0,82 m) |
+| Szenarien | ruhig, sturm, seegang, xaver (Archive), live (ohne) | F12: Sommerabend, Xaver, live; der Oktober wäre ein Prüflauf mit Messung |
+
+- **Wetter je Szenario:** Sommerabend mit `wetter/sommerabend.wetter` (U3); Xaver bei Hooge `lage ORKAN`; die Oktober-Sturmflut `lage STURM` mit dem Wind aus dem Archiv.
+- **Brandung:** Die Archive tragen Seegang auf G2w und G3w (500 m, 100 m); Brecher und Auflauf am Strand rechnet erst U5 (Fenster am Blick, G4).
+- **Nicht in U4:** Sediment und Morphologie (U6, U8), das Kliff im Lauf (U8), Wetterlagen Gewitter und Seenebel (U10).
+
+**Zuschnitt U4** (Vorschlag, gilt mit den Antworten)
+
+- **U4a Werkzeug und Läufe:** Laufprogramm mit Archiv und Prüfung; die Läufe; Szenarien in `Sylt.szenen`; Umzug der Archive nach `Sylt\daten`.
+- **U4b Prüfung und Sichtprüfung:** Pegel gegen Messung (Oktober, Xaver) und gegen v1.0 (Juli), Windstau bei Xaver, Rechenzeit, Bilder/s aus dem Archiv (Messlatte ≥ 30 nach F47 A neu messen); deine Sichtprüfung.
+
+**Fragen F49–F53** (A ist die Empfehlung)
+
+- **F49 Läufe:** A drei: Sommerabend (Start 18.07.2026 12 UTC, Archiv 20.07. 12 UTC bis 21.07. 00 UTC), Xaver (03.12.2013 06 UTC, Archiv 05.12. 06 bis 06.12. 18 UTC, wie Hooge), Oktober-Sturmflut (23.10.2026, Archiv 25.10. 06 bis 26.10. 18 UTC) als Prüflauf gegen PEGELONLINE und als viertes Szenario · B nur Sommerabend und Xaver (Messung nur die Scheitel von Xaver).
+- **F50 Inhalt der Archive:** A Tide, Strömung und Seegang (G2w, G3w) wie Hooges `_p8c`; Sediment kommt mit U6/U8 · B dazu jetzt das Sediment (rund sechsmal so viel Platz, die Läufe werden mit U8 ohnehin neu gerechnet).
+- **F51 Gitter:** A `G0 | G1 | G2 G3` mit dem Fenster aus U3 (400 × 500 um Kampen); G4 kommt mit der Brandung in U5 · B ganz G3 (rund dreimal die Rechenzeit) · C G4 über dem Kliff schon jetzt.
+- **F52 Werkzeug:** A eigenes Laufprogramm in Sylt (`tools/U4Lauf.java`, wie `U2Profile` gegen `Renderer.jar`): baut die `Einstellung`, rechnet, legt ab, prüft an Sylts Pegeln; Hooges Programme bleiben unberührt · B Hooges `SeegangCheck` mit Sylts Gebiet aufrufen (seine Pegel und Prüfsteine sind Hooges).
+- **F53 Live:** A das jetzige Szenario wird „live“ (ab 20.07.2026 12 UTC, Wetter des Sommerabends, Wasser steht die ersten Stunden); „Sommerabend“ kommt aus dem Archiv · B „live“ ohne Wetterdatei mit dem Live-Wetter (dazu ein Ort Sylt in `Orte`).
+
+**F49–F53: alle A (10.12.2026 01:30).**
+
+**U4a gebaut, 10.12.2026 (Lauf offen)**
+
+| Datei in Sylt | Inhalt |
+|---|---|
+| `tools/U4Lauf.java`, `tools/klassen/U4Lauf*.class` | Lauf und Prüfung (F52 A). Rechnen: `Lauf.Einstellung` mit `G0 \| G1 \| G2 G3` auf der Karte, Fenster `250 200 400 500`, Anlauf 3 h, ERA5 mit Charnock, Seegang 28 × 36 ab 12 h vor dem Ablegen, ohne Sediment (F50 A, F51 A); Archiv ab `--ab`; stündlich eine Zeile mit Hs. Prüfen: Pegel aus dem Archiv mit `lauf.Pegelreihe` an Kampen (G3, tiefste Zelle in 300 m), List und Hörnum (G2, in 1 000 m); Stau gegen die Tafel von v1.0 (Kampen) und gegen die harmonische Vorhersage von PEGELONLINE (List, Hörnum). Liegt ein Archiv schon, prüft es nur |
+| `src/szenen/Sylt.szenen` | `sommerabend` aus `${daten}\_u4\archiv_sommer` (Beginn 20.07. 12 UTC, Zeitraffer 100, Wetter `sommerabend.wetter`) · `oktober` (`archiv_oktober`, Beginn 25.10. 12 UTC, Zeitraffer 300, `lage STURM`) · `xaver` (`archiv_xaver`, Beginn 05.12.2013 10 UTC, 300, `lage ORKAN`) · `live` (das bisherige Szenario, F53 A). Die Stürme beginnen am Nachmittag, damit Bild und Vorschau Tageslicht haben; die Scheitel kommen in der Nacht |
+| `src/szenen/Sylt.steuerhaus` | Fassung 2.0-U4; Katalog „Sommer: sommerabend, live“, „Sturm: oktober, xaver“; Zeiten der Vorschaubilder |
+| `tools/lauf_U4a.cmd` | 0 Sylt schließen · 1 `ant jar` · 2a Sommerabend 18.07. 12 UTC – 21.07. 00 UTC (60 h, abgelegt 12 h) · 2b Oktober 23.10. 00 UTC – 26.10. 18 UTC (66 h, abgelegt 36 h) · 2c Xaver 03.12.2013 06 UTC – 06.12. 18 UTC (84 h, abgelegt 36 h) · 3 die App aus jedem Archiv mit Aufnahme. Anhalten zwischen Schritten mit `tools\STOPP.txt` |
+
+Die Läufe rechnen auf `Sylt\daten\gebiet` (dort fehlt nur, was die Aufbereitung braucht) und legen die Archive ungepackt nach `Sylt\daten\_u4` (frei auf C: 54 GB; geschätzt 1–2 GB je Archiv). `D:\Daten` wird nicht gebraucht.
+
+**Prüfsteine U4a** (vor dem Lauf gesetzt, [G]):
+
+- Je Lauf: kein Lesen außerhalb der Stände; Archiv mit Wasser und Seegang.
+- **Sommerabend:** Kampen mindestens zwei Hoch- oder Niedrigwasser im Archiv; Tidenhub gegen die Tafel von v1.0 ± 25 %; Zeit der Hoch- und Niedrigwasser im Median ± 60 min.
+- **Oktober:** List und Hörnum gegen PEGELONLINE über das Archiv: RMSE ≤ 0,30 m; Scheitel ± 0,40 m.
+- **Xaver:** Scheitel List gegen 3,60 m und Hörnum gegen 3,55 m NHN (HThw 2011–2020, beide am 06.12.2013) ± 0,50 m. Der Windstau bei Kampen (gegen die Tafel) steht zur Kenntnis dabei.
+- **Bilder/s aus dem Archiv** (F47 A: neu messen) je Szenario Am Kliff; Grenze danach.
+
+**Zur Kenntnis vor dem Lauf**
+
+- Die Vorschau an Hooges Archiv (dieselben Gitter G0–G2) zeigt: Der Oktober wird an der Grenze von 0,30 m liegen, die Scheitel eher zu tief. Hooges Archiv endet vor dem Scheitel; Sylts reicht bis 26.10. 18 UTC.
+- **Windstau bei Xaver:** Die Abnahme im Umriss (Abschnitt 9, U4) nennt „über 3 m“. Gemessen standen List und Hörnum 2,7 bzw. 2,5 m über ihrem MThw; der Stau gegen die Gezeit zur selben Zeit kann größer sein, wenn der Scheitel nicht auf ein Hochwasser fiel. U4Lauf weist ihn aus; die Grenze „über 3 m“ stand ohne Messung fest und wird mit dem Ergebnis eingeordnet.
+
+**Lauf U4a, 10.12.2026**
+
+- **Erster Start (01:09):** Abbruch in 2a mit `NoClassDefFoundError: org/lwjgl/vulkan/VkDebugUtilsMessengerCallbackEXTI`. Der Class-Path im Manifest von `lib\Renderer.jar` zeigt auf `lib/…` relativ zum Jar und trägt hier nicht; `lauf_U4a.cmd` nimmt `lib\lwjgl\*` jetzt selbst in den Klassenpfad. Der Fehler lag bei Claude.
+- **Neue Arbeitsweise (Daniel, 02:08):** Daniel bedient keine langen Läufe mehr. Claude rechnet jedes Skript vorher in der eigenen Umgebung an: `U4Lauf` hat dafür `--prozessor` (Referenz auf dem Prozessor, Seegang PROZESSOR, ohne Grafikkarte). Probe Sommerabend über 2 h an Sylts Gebiet: Aufbau 3,9 s, alle Gitter und ERA5, keine Hinweise, Archiv schreibt alle 300 s. Die langen Läufe startet Claude selbst auf dem Ryzen (Doppelklick im Explorer), liest die Statusdateien über den verbundenen Ordner und meldet sich in festen Abständen wieder.
+- **Zweiter Start (02:09):** 0 und 1 durch; 2a rechnet auf der Radeon (Aufbau 3,0 s). Rechenzeit gemessen: ohne Seegang rund 4 Modellstunden je Minute, mit Seegang rund 2 min je Modellstunde. Geschätzt damit: 2a rund 1 h, 2b und 2c je rund 2 h, zusammen rund 5 h statt 3 bis 4 h.
+- **2a Sommerabend (02:09–03:08, 59 min):** Lauf sauber (außerhalb der Stände gelesen: 0; 145 Stände). Prüfung zuerst mit 2 Verstößen – ein Fehler der Prüfung, nicht des Laufs: Die Marken von `Pegelreihe` brauchen mehr Rand und verlieren das Niedrigwasser um 23:20 UTC, 40 min vor dem Ende des 12-h-Archivs; ohne Paar kein Hub. `U4Lauf` sucht Hoch- und Niedrigwasser jetzt selbst (höchster bzw. tiefster Stand in ± 30 min), die Grenzen bleiben. Bei Claude am Archiv vom Ryzen nachgeprüft: **Kampen 2 Hoch- und Niedrigwasser (Tafel 2); Tidenhub 1,97 gegen 2,07 m (−5 %); Zeiten +45 min im Median; HW 16:30 UTC +0,90 m, NW 23:20 UTC −1,07 m – 3 Prüfsteine, alles in Ordnung.** List und Hörnum gegen PEGELONLINE im Mittel −0,03 bzw. −0,21 m. Neue Klassen in `tools/klassen` (03:26, mit `--prozessor`); 2c rechnet schon damit, der zweite Aufruf von `lauf_U4a.cmd` prüft 2a am Ryzen nach.
+
+### U5 — Brandung und Strand (Sylt, Renderer)
+
+**Arbeitsweise ab U5 (Daniel, 10.12., 04:29):** Daniel wartet auf nichts mehr. Läufe auf dem Ryzen startet und überwacht Claude; Skripte werden vorher bei Claude angerechnet. Die F-Fragen entscheidet Claude nach der eigenen Empfehlung, mit Begründung hier; gefragt wird nur bei echten Weggabelungen. Modellzeit nur so viel, wie das Bild braucht.
+
+**Befund U5, 10.12.2026**
+
+- **Riff und Rinne liegen in den Daten.** Querprofile aus G3 (20 m, TrilaWatt und DGM1): bei N 6 089 500 (Kampen) Riffkrone −2,3 m NHN rund 200 m vor der Wasserlinie (O 456 400–456 440), Rinne −3,3 m dahinter, Strand rund 60 m bis zum Kliff; bei 6 087 000 und 6 088 500 ebenso (Krone −2,1 bzw. −2,7 m, Rinne −4,1 bzw. −4,2 m); bei 6 090 500 eine Stufe statt eines Rückens; bei 6 092 000 eine breite Terrasse um −4,5 m ohne Riff. v1.0 legte Riffe und Rinnen künstlich auf (`surf.Bars`); das braucht der Kern nicht.
+- **Der Kern hat, was die Brandung braucht:** Nahfeld fein (1 km) dort, wo `waves.diss` längs des Blicks am größten ist – also über der Brandungslinie; Clipmap ab 0,25 m mit Brechen am Kamm nach Battjes und Janssen (`core.szene.Walze`, γ = 0,73), Schaumfeld mit Gedächtnis, Gischt; Auflauf als Rechteck am Blick (64 × 256 m zu 0,25 m) mit Wasserfilm, nassem Sand und Spülsaum (`physics.swash`, `lauf.Auflauf` 0.11). Bei 1,3 m Hs (Sommerabend) liegt H/h über der Krone um 0,6 – an der Grenze; im Oktober (Hs bis 5,7 m) bricht es dort sicher.
+- **Der Seegang bricht schon im Archiv am Riff** (Sommerabend, 20.07. gegen 21:40 UTC, G3w zu 100 m): bei N 6 089 500 Hs 1,04 m bei O 456 200, über der Krone (456 400) 0,70 m mit `waves.diss` 11 W/m², vorher überall 0,1; bei 6 087 000 ebenso über der Krone bei 455 400 (1,04 → 0,67 m, 9,9 W/m²); bei 6 090 500 (Stufe statt Riff) erst an der Stufe mit 2,4 W/m². Die Suche des Nahfelds nach dem größten `diss` landet damit über dem Riff.
+- **G4 rechnet der Kern nicht.** Die Aufbereitung backt G4 nur zur Probe („nicht abgelegt“), kein Lauf von Hooge nutzt es. Das Bild der Brandung kommt aus Nahfeld, Clipmap und Auflauf, nicht aus einem 2-m-Gitter der Hydrodynamik.
+- **Die „Lahnungen“:** 39 `groyne` ohne Material im Fenster der Gestalt (Kampen bis Wenningstedt) baut die Regel der Hallig als Lahnung (zwei Pfahlreihen, Buschwerk). Am offenen Strand sind es Pfahlbuhnen.
+- **Kanten der Brandung** (Schritt `brandung`): Arten sind Deckwerk, Warft und Deich. Im Fenster um Kampen gibt es keine davon; Kliff- und Dünenfuß kommen mit dem Kliff (U8).
+
+**Von Claude entschieden** (nach der neuen Arbeitsweise; Widerspruch jederzeit)
+
+- **F54 G4:** keins im Lauf. Begründung: der Kern rechnet es nicht, und das Bild entsteht ohne es. Damit fällt „G4 kommt mit der Brandung in U5“ (F41, F51).
+- **F55 Läufe:** keine neuen. U5 nimmt die Archive aus U4 (Sommerabend 1,3 m, Oktober bis 5,7 m).
+- **F56 Buhnen:** Pfahlbuhne – eine Reihe Pfähle auf der Linie aus OSM, 0,22 m stark, alle 0,35 m, 1,2 m über dem Sand, 1,5 m darin, ohne Buschwerk [G]. Schlüssel `gestalt.buhne = pfahl`; ohne ihn bleibt es bei der Lahnung (Hooge unverändert: derselbe Weg, dieselben Zahlen).
+- **F57 Kanten:** Schritt `brandung` nicht in U5 (nichts zu kanten); mit U8.
+- **F58 Nässe des Sands** (`luftbild.nass`): nach den Bildern von U5a.
+- **F59 Messlatte:** Bilder/s wie F47 (≥ 30 aus dem Archiv auf Mittel); die 60 aus dem Umriss hält schon v1.0 nicht.
+
+**Zuschnitt**
+
+- **U5a** (gebaut, 10.12., 04:40): `Gestaltkarte` mit Pfahlbuhnen; Rezept `gestalt.buhne = pfahl`; `lauf_U5a.cmd` – wartet auf das Ende von U4a, baut, backt den Schritt `gestalt` neu und kopiert ihn nach `Sylt\daten\gebiet`, prüft den Sommerabend am Ryzen nach und macht acht Bilder (Sommerabend und Oktober je in Spülsaum, Am Kliff, Kliffkante, Vogelauge) mit Bildern/s. Rund 25 min.
+- **U5b:** was die Bilder verlangen – Brecher über dem Riff, Nässe des Sands, Spülsaum, Gischt; Vergleich mit `U0_v10_*.png`.
+
+| Datei | Änderung |
+|---|---|
+| Renderer `aufbereitung/Gestaltkarte.java` | `pfahlbuhne`, `buhneAbstand/Ueber/In/Pfahl`; Zweig Pfahlbuhne vor der Lahnung; Pfähle mit den Maßen der Art (bei Claude übersetzt) |
+| Renderer `aufbereitung/Aufbereitung.java` | Schlüssel `gestalt.buhne` |
+| Sylt `gebiet/Sylt.rezept` | `gestalt.buhne = pfahl` |
+| Sylt `tools/lauf_U5a.cmd` | neu |
+
+**Prüfsteine U5a** [G]: Exit 0 in Bau und Aufbereitung; im Bericht der Gestalt dieselbe Zahl Körper (39) als Pfahlbuhnen, keine Lahnung mehr; Sommerabend am Ryzen 3 von 3; Bilder/s ≥ 30 aus dem Archiv. Das Bild selbst beurteilt Claude und legt es Daniel mit dem Ergebnis vor.
+
+### U7 — Kliff I (Renderer; vorgezogen, parallel zu den Läufen)
+
+**Befund U7, 10.12.2026 (Claude)**
+
+- **v1.0** zeichnet das Rote Kliff mit den Element-Packages (JOGL): `sylt.gl.Kliff` mit `cliff.Cliff.rotesKliff()` (Gestein `LOCKER`: Schichten Kaolinsand, Limonitsandstein, Glimmerton, Geschiebelehm, Flugsand oben; Runsen, Sickerstreifen, Sturzkegel), Wandkarte `CliffMap` zu 2 m, Schichtkarte `StrataMap` zu 1 m, Grasnarbe `Sod` als Überhang an der Kante (Wand ≥ 6 m), Findlinge `Blockfield` am Fuß. Grundlage ist `daten/kliff/kante.csv`: je Meter Nord Fuß, Kante und Höhe der Wand über 3,9 km.
+- **Der Kern** hat kein Kliff. `render.terrain` zeichnet das Höhenfeld ab 1 m; dort ist die Wand eine geglättete Böschung (im DGM1 zwischen Fuß und Kante Median 18°, 90 % unter 41°). `render.bau` zeigt, wie ein Bildteil mit eigenem Netz im Licht von Gelände und Himmel steht (Kugelflächenfunktionen, Schatten). `render.brandung` zeigt, wie eine Rechnung aus einem Element-Package in `core.szene` übernommen wird (Schichten kennen keine Element-Packages).
+- Alles Nötige liegt in `Sylt\daten` (kante.csv, band20) und im Gebiet (DGM1 zu 1 m im Stapel).
+
+**Von Claude entschieden**
+
+- **F60 Weg:** wie `render.brandung` – die Rechnung von `cliff` (nur Gestein `LOCKER`, Schichten, Wandkarte, Grasnarbe) als `core.szene.Kliff` in den Kern (Referenz in double), dazu `render.kliff` als Bildteil mit eigenem Netz (F11). Gneis und Granit bleiben im Element-Package.
+- **F61 Netz:** die Wand im Band Fuß – Kante (Rand 12 m bzw. 25 m am Fuß wie v1.0) zu 0,5 m aus dem DGM1, Relief im Scheitelshader; das Gelände darunter bleibt, das Netz steht davor. Nähte: die Ränder des Netzes nehmen die Höhe des Geländes (Prüfstein ohne Spalt).
+- **F62 Reihenfolge:** Material und Netz zuerst (U7a), Grasnarbe und Findlinge danach (U7b). Abbruch ist U8.
+- **F63 Prüfen:** Karte gegen Referenz an 64 Punkten (Farbe und Relief), Nähte, Bilder „Am Kliff“ und „Kliffkante“ neben `U0_v10_*.png`, Bilder/s ≥ 30. Alles bis auf die Bilder am Ryzen rechnet Claude bei sich (Vulkan in Software).
+- **2b Oktober (03:08–06:43, 3 h 35 min):** Lauf sauber (433 Stände). **List RMSE 0,24 m, Hörnum 0,23 m (≤ 0,30); Scheitel List 2,77 gegen 2,96 m (hält), Hörnum 2,79 gegen 3,23 m (−0,44 m, Grenze 0,40 – Verstoß).** Stau im Mittel +1,26 bis +1,32 m, bis +2,23 m. Der Scheitel bei Hörnum ist zu tief wie in der Vorschau an Hooges Archiv; zur Kenntnis als bekannte Abweichung (G2 zu 200 m an der Südspitze, Windschub), keine Nacharbeit vor U8.
+- **2c Xaver:** zurückgestellt (STOPP nach 2b, 06:43). Rechenzeit im Sturm rund 8–9 min je Modellstunde mit Archiv; Xaver bräuchte 4–5 h. Kommt als Nachtlauf (Claude startet ihn).
+- **Rechenzeit gemessen:** ohne Seegang rund 4 Modellstunden je Minute; mit Seegang ruhig 2 min, im Sturm mit Archiv 8–9 min je Modellstunde.
+- **U5a am Ryzen** brach beim Anhalten ab (STOPP.txt traf auch U5a), bevor es etwas änderte. U5a ist stattdessen bei Claude gelaufen (unten).
+
+**Bilder ohne den Ryzen (seit 10.12., 06:30):** In Claudes Umgebung läuft Vulkan in Software (Mesa lavapipe, dazu LWJGL 3.4.3 für Linux von GitHub). `render.bau.demo.BauCheck` dort: 10 Prüfsteine, alles in Ordnung. Das Gebiet (2,2 GB) und die Archive liegen jetzt dort; Standbilder rechnet `steuerhaus.ausgabe.Ausgabe --standbild` aus den Archiven. Der Ryzen bleibt für Bilder/s und lange Läufe. Übertragen über `Sylt\_transfer\cloud` (Teile zu 380 MB; der Ordner kann weg).
+- **U5a bei Claude:** Schritt `gestalt` mit `gestalt.buhne = pfahl` in 4,0 s: 39 Pfahlbuhnen mit 9 510 Pfählen (Fuß 1,50 m im Sand), 10 Steinbuhnen; alle 75 Kacheln der Gestalt bitgleich wie vorher, nur `bau/koerper.bin` neu (96 378 statt 94 712 Dreiecke). Nachprüfung Sommerabend bei Claude: 3 von 3.
+
+**U7a gebaut, 10.12.2026 (bei Claude gerechnet, Bild in Arbeit)**
+
+Weg nach F60/F61, aber einfacher als geplant: Die Wand wird beim Backen gerechnet, nicht im Shader. Der neue Schritt `kliff` der Aufbereitung legt die Wand als Netz zu 1 m im Format von `core.szene.Bauten` ab (`bau/kliff.bin`), Art `KLIFF` (6), je Scheitel die Albedo aus `Cliff.rotesKliff()` (Schichten, Runsen, Sickerstreifen, Sturzkegel; Wand- und Schichtkarte wie v1.0) und die Normale mit der Feinform. `render.bau` zeichnet sie mit den Häusern – Licht, Schatten in allen drei Karten, Wetter, Schalter – und braucht dafür nur eine Zeile in `haus.frag`. Ein eigenes `render.kliff` ist damit vorerst nicht nötig.
+
+| Datei | Änderung |
+|---|---|
+| Renderer `aufbereitung/Kliffkoerper.java` | neu: Netz, Wandkarte, Schichtkarte, Naht (Vorstand `w · max(0,05; 0,4 + Relief)`, außerhalb 0,3 m unter dem Gelände) |
+| Renderer `aufbereitung/kliff/` | Kopie von `cliff.Cliff`, `CNoise`, `CliffMap`, `StrataMap` (die Schicht kennt keine Element-Packages) |
+| Renderer `aufbereitung/Aufbereitung.java` | Schritt `kliff` (Schlüssel `kliff.kante`) |
+| Renderer `core/szene/Bauten.java` | `KLIFF = 6` |
+| Renderer `render/bau/Hausbild.java` | liest `bau/kliff.bin` hinter den Häusern (`-Dlauf.kliff=aus` schaltet ab); ohne Datei bitgleich wie vorher |
+| Renderer `render/bau/haus.frag` | Art 6: Albedo je Scheitel |
+| Sylt `gebiet/Sylt.rezept` | `kliff.kante` |
+| Sylt `tools/lauf_U7a.cmd` | Bau, Schritte `gestalt,kliff`, Kopie nach `Sylt\daten\gebiet`, Bilder/s (Sommerabend 3 Ansichten, Oktober 2), danach Xaver (4–5 h) |
+
+**Schritt kliff bei Claude (3,4 s):** 3 074 Zeilen der Kante (N 6 087 775 – 6 091 723), 76 318 Dreiecke (11 MB); Albedo der Wand im Mittel 0,443 / 0,299 / 0,176 (rotbraun). Alte Dateien in `Sylt\_transfer\vorU7a`.
+
+**Bilder bei Claude:** Erstes Bild mit den Neigungen von `rotesKliff()` (Wand ab 50°): nur Flecken – das DGM1 glättet die Wand. Mit den Werten von v1.0 (Fels ab 30°, Wand ab 38°) 227 824 Dreiecke, das Kliff rot über weißem Kaolinsand (Ansicht neben `U0_v10_AmKliff.png`). Das erste Standbild bei Claude brauchte 38 min (Tafeln der Streuung in 15 Wellenlängen, einmal); jedes weitere 80–120 s.
+
+**Lauf U7a am Ryzen (12:42, Claude gestartet):** Bau Exit 0; `gestalt,kliff` (noch mit Wand ab 50°: 76 318 Dreiecke – die Quelle mit 38° kam erst danach). **Bilder/s aus dem Archiv, Sommerabend: Am Kliff 52,5, Kliffkante 37,7, Spülsaum 32,0 (≥ 30, hält).** Im Spülsaum stehen die Pfahlbuhnen als hohe, dichte Wand – zu massiv.
+
+**U7b/U5b (12:50):** Pfahlbuhnen 0,18 m stark, alle 0,45 m, 0,8 m über dem Sand [G] (7 398 Pfähle); Kliff mit Wand ab 38° und Grasnarbe wie v1.0 (19 Stücke, 1 320 Dreiecke; 229 144 Dreiecke insgesamt). `tools\lauf_U7b.cmd` wartet auf das Ende von U7a (Xaver) und baut dann neu, mit Bildern/s.
+
+**Zur Kenntnis (U5b):** Standbilder der Ausgabe (`--standbild`) bauen die Fläche des Seegangs nicht (kein Wart); dort ist die See im Oktober glatt grau. Für die Brandung zählen die Bilder der App am Ryzen.
+
+**Oktober am Ryzen (U7a):** Bilder/s Am Kliff 34,9 (hält), **Spülsaum 25,3 (unter 30, Verstoß)**. Im Bild der App nach 40 s ist die See im Sturm glatt grau – keine Wellen, keine Brecher, obwohl Hs bis 5,7 m. Vermutung: Die Fläche des Seegangs ist bei Sturm nach 40 s noch im Bau (im Kern „bei Xaver rund 1000 Bilder“). Prüfen in U5b mit späterer Aufnahme (100 s); bleibt sie glatt, liegt es am Lauf oder an der Fläche.
+
+**U7b, dazu (13:00):** Findlinge am Fuß wie v1.0 (520 Blöcke, Superellipsoid 12 × 6, Granit grau, unten nass; 74 880 Dreiecke); Kliff jetzt 304 024 Dreiecke (43,8 MB). Bild bei Claude: `U7b_fuss.png` – Geschiebelehm rot über Kaolinsand, Findlinge auf dem Strand. Quelle auf dem Ryzen nachgezogen; `lauf_U7b.cmd` baut sie nach Xaver.
+
+**Nach Daniels Einwand (14:56):** Xaver abgebrochen (14:58; Stand 05.12.2013 22 UTC, Hs bis 7,1 m – das Teilarchiv ist unbrauchbar). Xaver ist als Szenario für U8 nötig („Die Sturmflut“), als Prüfung nicht; er läuft nachts, wenn U8 ihn braucht. Ab jetzt zuerst, was man sieht, in Daniels App; Prüfläufe gesammelt nachts.
+
+**Lauf U7b (15:01–15:14):** Kliff mit Wand ab 38°, Grasnarbe und Findlingen in der App (304 024 Dreiecke). Bilder/s: Sommerabend Am Kliff 50,1, Kliffkante 33,8, Spülsaum 27,7; Oktober Am Kliff 31,3, Spülsaum 25,4. Im Spülsaum unter 30 – offen.
+
+**U9a gebaut und in der App (Lauf 15:16–15:25):** Die Bauwerke von v1.0 (`sylt.scene.Bauwerke`, `Netz`, `Kante`, `Site` als Kopie in `aufbereitung/bauwerke`) baut der Schritt `kliff` mit: Kampener Leuchtturm (weißer Rundturm mit schwarzem Band, zwei Galerien, schwarze Laterne), Quermarkenfeuer (Backstein-Achteck auf Granit, Kupferdach), Treppe am Kliff bei N 6 089 900 (137 Stufen), Bohlenweg, Kiesweg mit Bank und Draht, Strandlokal, drei Rettungstürme – 43 814 Dreiecke, Albedo der Baustoffe wie `bauten.frag` von v1.0. Die beiden Türme standen im LOD2 als Backsteinhäuser; `Kliffkoerper.ohneTuerme` lässt deren Scheitel auf einen Punkt fallen (`bau/gebaeude.bin`). Bilder/s Sommerabend: Leuchtturm 44,3, Quermarkenfeuer 55,1, Am Kliff 46,9. Ansichten neu gesetzt (`Sylt.szenen`): Quermarkenfeuer 40 m südlich auf dem Kiesweg, Blick Nord; Leuchtturm 135 m westlich, Blick 104°. Noch ohne Licht der Feuer (Kennung) – U9b.
+
+**U5b am Ryzen (15:45):** Oktober mit `Sylt_probe.szenen` (Zeitraffer 30), Aufnahme nach 140 s: Spülsaum 29,9 Bilder/s, Am Kliff 34,8 – die See ist weiter glatt grau. Es liegt also nicht an der Zeit.
+
+**Ursache (Claude, 16:00):** Ein Prüfprogramm bei Claude (`SyltSeeBild`: Bühne mit Wart wie in der App, Felder des Warts ausgelesen) meldet `Seegangsfläche: … archiv_oktober: kein Nachlauf des Seegangs (seegang_G2w, seegang_G3w; SeegangNachlauf)`. Für den Sommerabend gilt dasselbe. Der Flächenwart baut die Fläche (phasenaufgelöste Wellen, Schaum, Brecher) nur aus dem Nachlauf, und der braucht den Nachlauf der Strömung (`hydro_G3`). Hooge rechnet beide nach jedem Lauf; in U4 fehlten sie. Damit hat noch kein Bild von Sylt 2 eine Seegangsfläche gezeigt.
+
+**Von Claude entschieden**
+
+- **F64 Nachlauf:** `StroemungLauf` und danach `SeegangNachlaufLauf` (beide `com.dan.lauf.demo`) auf beide Archive, ohne neuen Lauf von U4. Künftige Läufe (Xaver, live) bekommen ihn im selben Skript angehängt.
+- **F65 Nässe des Sands** (Nachlauf der Atmosphäre, `surf.wet`): erst nach den Bildern mit Fläche; vorher wäre er nicht zu beurteilen.
+
+**Lauf U5c (ab 16:08, Claude gestartet):** `tools\lauf_U5c.cmd` – Strömung und Seegang nachlaufen für Sommerabend und Oktober, danach Bilder in der App: Oktober Spülsaum und Am Kliff (140 s), Sommerabend Spülsaum. Strömung Sommerabend: 12 h in rund 2 min, Prüfsteine in Ordnung; Seegang Sommerabend: rund 1 min je Modellstunde (G2w 148 × 172 zu 500 m, G3w 80 × 100 zu 100 m).
+
+**Lauf U5c, Ergebnis (16:08–17:34):** Der Nachlauf ist sauber durchgelaufen: Strömung Sommerabend 2 Prüfsteine, Seegang Sommerabend 5 Prüfsteine, Oktober ebenso, alles in Ordnung. Die Atteste liegen unter `docs\status\U5c_*.md`. Rechenzeit: Seegang Sommerabend rund 1 min je Modellstunde, Oktober rund 1,6 min (36 h in 58 min).
+
+- **Die Fläche steht.** Am Sommerabend glitzert die Sonne auf den Wellen, im Oktober treibt Schaum. Bilder: `U5c_sommerabend_spuelsaum.png`, `U5c_oktober_spuelsaum.png`, `U5c_oktober_am_kliff.png`.
+- **Neu offen (U5b):**
+  1. **Bilder/s:** im Spülsaum Oktober 17,5, Am Kliff Oktober 20,2, Spülsaum Sommerabend 16,2 (vorher 25–35). Der Verlauf zeigt Grundtakt 23–24 Bilder/s im Sturm mit Einbrüchen auf 6–7 Bilder/s für einige Sekunden, etwa jede Minute Modellzeit. Vermutung: Der Wart baut die Fläche um, und das Bild wartet darauf. Das längste Bild der Schleife dauerte 4,23 s.
+  2. **Brandungsband:** Am Sommerabend liegt es als flacher weißer Streifen auf dem Wasser, ohne Brecher, die sich aufsteilen.
+  3. **Sturmsee:** Im Oktober wirkt sie zu ruhig für Hs 5–6 m vor der Küste.
+
+**U9b gebaut (16:20–16:32, bei Claude gerechnet und angesehen): das Feuer des Kampener Leuchtturms.**
+
+- **Weg (F66, Claude):** kein eigener Bildteil. Die Lichter der Schwimmer (`render.schwimmer.Lichterbild`: Kern, Hof, Sektoren, Nachtschalter, Auslöschung der Luft) zeichnen auch die Feuer, als zweite Instanz in der Bühne. Den Strahl im Dunst wie `BeaconGl` in v1.0 bekommt das Feuer erst, wenn Nebel und Gischt es brauchen (U10).
+- **Neu im Renderer:** `core.szene.Leuchtfeuer` liest `bau/feuer.txt` (Name | Ost Nord Höhe | Kennung | Sektoren | an/aus) und rechnet je Bild die Lichter mit Kennung und Sektoren. Die Lichtstärke kommt aus der Nenntragweite (IALA E-200-2). `core.szene.feuer` ist eine Kopie von `Characteristic`, `SectorTable`, `LightColour` und `Range` aus `com.dan.beacon`. `Kliffkoerper` schreibt `feuer.txt` mit der Mitte der Laternen aus `Bauwerke` (Kampen 62,0 m NHN, Quermarke 23,8 m NHN). `lauf.Buehne` hat das Feld `feuerbild` (`-Dlauf.feuer=aus` schaltet es ab, `-Dlauf.feuer.phase=s` legt die Kennung für Standbilder fest). Der Hof ist 0,0001 [G]; bei 0,005 wie bei den Bootslichtern stand bei 10⁵ cd eine Scheibe um die Laterne.
+- **Kennung:** Kampen Iso WR 7s, weiß 20 sm, rot 16 sm über dem Roten Kliff (Peilung 105–120°), wie `Beacon.kampen()`. Die Kennung läuft in Echtzeit, nicht im Zeitraffer. Das Quermarkenfeuer F WRG ist eingetragen und steht auf `aus` (dunkel seit 1975).
+- **Bilder bei Claude:** Sommerabend 21:40 UTC, 260 m westlich des Turms und vom Wasser bei O 455 900. Die Laterne leuchtet warmweiß, von See steht sie als Punkt über der Kante.
+- **Lauf U9b am Ryzen:** `tools\lauf_U9b.cmd` wartet auf U5c, baut, rechnet den Schritt `kliff`, kopiert `feuer.txt` und macht drei Nachtbilder (`src\szenen\Sylt_nacht.szenen`, Sommerabend ab 20:50 UTC: Leuchtturm, Am Kliff, Kliffkante).
+
+**Lauf U9b am Ryzen (17:35–17:44):** Bau Exit 0. Der Schritt `gestalt,kliff` meldet 353 646 Dreiecke, 132 Strandkörbe, 2 Leuchtfeuer und 4 Anker der Möwen; kopiert nach `Sylt\daten\gebiet`. Nachtbilder in der App (Sommerabend ab 20:50 UTC, Aufnahme 23:41 MESZ):
+- **Leuchtturm:** Das Feuer brennt, die Fenster im Ort sind hell, 38,9 Bilder/s (`U9b_nacht_leuchtturm.png`).
+- **Bildrate an den anderen Ansichten:** Am Kliff 25,5 und Kliffkante 20,4 Bilder/s, mit der Fläche des Seegangs.
+- **Kliffkante:** Das Brandungsband leuchtet auch nachts als heller, flacher Streifen längs der Wasserlinie (`U9b_nacht_kliffkante.png`). Das ist der Befund U5c-2 und kommt mit U5b.
+
+**U9c gebaut (16:40–17:05, bei Claude gerechnet und angesehen): Strandkörbe.**
+
+- **F67 (Claude):** Die Strandkörbe von v1.0 (`sylt.scene.Strandkoerbe`, Kopie in `aufbereitung/bauwerke`) backt der Schritt `kliff` mit, als zweite Gruppe „Strandkörbe“ in `bau/kliff.bin`: 132 Körbe in drei Gruppen (Kampen 48, Rotes Kliff 24, Wenningstedt 60), Öffnung fest nach 155° ±20° (Lee des Sommerwinds) [G], Korbgeflecht wie v1.0, Stoff je Korb weiß, blau, rot, grün oder gelb [G]. Anders als in v1.0 drehen sie nicht mit dem Wind; das kommt, wenn die Bauten je Bild gestellt werden können.
+- **Schalter:** `Hausbild.koerbeAn` lässt die Gruppe beim Zeichnen und im Schatten aus. Die Bühne setzt ihn je Bild (`koerbeStehen`): Saison Mai bis September, weggeräumt ab 17,2 m/s (Sturmwarnung). `-Dlauf.koerbe=an|aus` hält ihn fest. Im Oktober und bei Xaver stehen also keine Körbe.
+- **Bild bei Claude:** `U9c_Strandkoerbe.png`, Sommerabend 17:30 UTC, Strand vor dem Roten Kliff, Blick Nordnordost. Die Körbe stehen in Reihen am Fuß, mit Schatten und farbigem Stoff.
+- **Am Ryzen:** kommt mit `lauf_U9b.cmd` (baut nach U5c die Quelle mit Feuern und Körben).
+- **Zur Kenntnis:** Dateien, die die Brücke schon einmal geschrieben hat, lassen sich mit `tar x --overwrite` manchmal nicht ersetzen („Permission denied“); `tar xO … > Datei` geht.
+
+**U6a gebaut (17:05–17:25, bei Claude gerechnet und angesehen): Strandhafer auf den Dünen.**
+
+- **F68 (Claude):** neue Art der Gestalt `DUENE = 14` (`core.szene.Gestalt`). Im Rezept wird die Rauheitsklasse 9 (Düne aus der Karte von v1.0, Arten 6 Düne und 12 Strandhafer) zu `9:14`; vorher `9:0`, also ohne Art. `Gestaltkarte` lässt die Art zu. `render.bewuchs` zeichnet dort Halme als Strandhafer: Horste 0,85 m (±40 %), 4 mm breit, graugrün mit strohigen Spitzen, im Winter strohiger [G]. 40 % der Zellen bleiben Sand zwischen den Horsten. Im Gelände ist die Art Gras (Feinform wie Fenne). Die Albedo bleibt die des Luftbilds.
+- **Grenze:** Wie alle Halme stehen sie nur bis 30 m um das Auge (`halmBis`); weiter weg trägt das Luftbild die Farbe. Flugsand, Windrippeln und der Wind in den Halmen über die Böen hinaus bleiben für U6b.
+- **Bild bei Claude:** `U6a_Strandhafer.png`, Uwe-Düne, Sommerabend 17:30 UTC, Blick nach Westen über die Dünen zur See.
+- **Am Ryzen:** `lauf_U9b.cmd` rechnet jetzt die Schritte `gestalt,kliff` (Zeile 2a, nachträglich geändert) und kopiert die Gestalt wie bisher nach `Sylt\daten\gebiet`.
+
+**Nachtlauf U8a (vorbereitet 16:46, Claude gestartet; wartet):** `tools\lauf_U8a_nacht.cmd` wartet auf das Ende von U9b und auf 22 Uhr. Dann schließt er die App, benennt das abgebrochene Teilarchiv in `daten\_u4\archiv_xaver_abgebrochen` um, rechnet Xaver mit `U4Lauf` (wie U4a, rund 4–5 h) und danach den Nachlauf von Strömung und Seegang (F64). Am Morgen liegt Xaver für U8 („Die Sturmflut“) bereit. Abbrechen: Fenster schließen oder `STOPP_NACHT.txt` in `Sylt\` legen.
+
+**U9d gebaut (17:25–17:50, bei Claude gerechnet und angesehen): Möwen im Hangaufwind.**
+
+- **F69 (Claude):** Silbermöwen segeln ohne Flügelschlag über der Kante. `core.szene.Moewen` liest `bau/moewen.txt` mit den Ankern an der Kante, alle 700 m, wo die Wand mindestens 10 m hoch ist. Der Schritt `kliff` legt 4 Anker ab, also 20 Möwen. Jede fliegt eine lange Schleife längs der Kante (100–190 m × 55–75 m, 9–12,5 m/s, 6–22 m über der Kante) und neigt sich in den Kurven nach der Fliehkraft. Die Bahn hängt nur von der Zeit ab und läuft in Echtzeit. Nachts (Sonne unter −6°) und ab 24 m/s Wind fliegen keine, ab 17 m/s fliegen sie 10 m tiefer [G].
+- **Netz:** die Möwe aus `com.dan.flock.GullMesh` (Kopie in `Moewen`, Flügel in der Segelstellung von `GullMesh.wing`, ohne Beine). Gezeichnet wird sie mit `render.schwimmer.Schwimmerbild` als zweite Instanz, also mit Licht und Schatten wie die Schiffe. Einen neuen Bildteil braucht es nicht. Den Flügelschlag und das Landen (`flock.Flock`) bringt `render.leben` später.
+- **Bild bei Claude:** `U9d_Moewe.png`, über den Dünen hinter der Kante, Sommerabend 17:30 UTC: weißer Rumpf, silbergrauer Mantel, schwarze Spitzen, gelber Schnabel, in der Kurve geneigt.
+- **Am Ryzen:** kommt mit `lauf_U9b.cmd`; die Datei kopiert jetzt auch `moewen.txt`.
+
+**U5b-1 gebaut (19:00–20:10, bei Claude geprüft): das weiße Band.**
+
+- **Befund:** Das weiße Band ist Schaum. Gegenproben in Standbildern bei Claude (Spülsaum Sommerabend, 17:30 UTC):
+  - ohne Brandung, ohne Trübsaum, ohne Uferband (`-Dlauf.ufer=aus`, neu), ohne Nässe (`-Dlauf.naesse=aus`, neu), mit Schwebstoff 5 statt 30 g/m³: unverändert;
+  - mit dem Schaum auf 0 in `wasser.frag` verschwindet es ganz;
+  - ein Falschfarbenbild zeigt die Ursache: die Schaumköpfe der Statistik (`schaumKoepfe`), nicht das Weißwasser am Kamm.
+- **Ursache:** Die Bedeckung W = diss / D_KAL (22,7 W/m²) läuft in der Brandungszone auf 1. Dort kommt `diss` vom Brechen am Grund, nicht von Schaumköpfen. Das ganze Flachwasser zwischen Riff und Strand lag deshalb als weiße Fläche da, auch nachts.
+- **F70 (Claude):** Die Bedeckung der Schaumköpfe ist höchstens `W_MAX = 0,35` [G: Monahan, Callaghan, im Sturm 0,2–0,4], in `seegang.glsl` (gilt für den alten Weg und das Netz der Fläche) und `Seegangsoptik.W_MAX` (Java, `Brandprobe`). Die Walzen über Riff und Strand bleiben beim Weißwasser am Kamm (`seeBrechen`). Hooge ist mit betroffen, wo W über 0,35 lag (Brandung an Deich und Warft); wo W darunter lag, ist alles bitgleich.
+- **Bild:** `U5b_weisses_Band_vorher_nachher.png`. Nachher Wasser mit Glitzern und fleckigem Schaum statt einer milchigen Fläche.
+- **In die App:** mit dem nächsten Bau des Renderers (`bauen.cmd` oder NetBeans); die Quelle liegt im Renderer-Projekt.
+
+**U5b, nächste Schritte (Claude, 19:25):**
+1. **Weißes Band:** Klären, welcher Teil das helle, flache Band längs der Wasserlinie zeichnet. In Frage kommen: Spiegelung des hellen Himmels an einer glatten Fläche innerhalb des Riffs, das Uferband (`render.water.Uferbild`) und der Wasserfilm des Auflaufs bzw. der Brandung. Dazu je einmal `-Dlauf.brandung=aus` und `-Dlauf.auflauf=aus` in der App am Ryzen, Ansicht Kliffkante und Spülsaum, dasselbe Bild. Bei Claude dauert ein Bild mit Fläche rund 25 min (der Anlauf rechnet in Software), das taugt nur zur Not.
+2. **Einbrüche der Bildrate:** In den Läufen etwa jede Minute Uhrzeit, das passt zum Neubau der Fläche alle `ALTER_S` = 1800 s Modellzeit bei Zeitraffer 30. Prüfen, ob die Anlaufrunden (`RUNDEN_JE_BILD`) oder der Faden des Baus das Bild bremsen. Als Maß taugt HalligHooge mit Seegang: 29 Bilder/s im gleich großen Fenster.
+3. **Messlatte F59:** ≥ 30 Bilder/s gilt bisher ohne Fläche. Mit Fläche schlägt Claude vor: ≥ 25 im Mittel, keine Einbrüche unter 15.
+4. **Brecher und Sturmsee:** erst, wenn 1 und 2 geklärt sind.
+
+**U5b-2 (10.12., bis 21:30, Claude; bei Claude gerechnet, am Ryzen gemessen): Einbrüche der Bildrate und die ruhige Sturmsee.**
+
+- **Bei Claude:** Vulkan in Software (Mesa lavapipe) mit den Linux-Bibliotheken aus `Renderer\lib\lwjgl`, dazu ein Fenster des Oktober-Archivs (214 800–223 200 s) und die Stufen des Geländes. Die App selbst läuft dort nicht (das Gebiet ist zu groß zum Übertragen); dort geprüft sind die Referenz und die Kerne, das Bild kommt vom Ryzen. Werkzeuge als Quelle in `tools\`: `SyltSeeMass.java` (Fläche auf dem Prozessor, Höhen längs des Blicks), `SyltBauProbe.java` und `SyltBauProbe2.java` (Bau wie in der App, Höhen je Stufe).
+- **Protokoll, neu im Renderer (beide Schalter stehen auf aus):** `-Dlauf.bildprotokoll=<ms>` meldet jedes Bild über der Schwelle mit seinen Teilen (Wart, Karte, Speicherbereinigung, Stand des Baus, die sechs teuersten Abschnitte); `-Dseegang.protokoll=an` meldet Beginn und Ende jedes Baus, das Einsetzen und 20 s danach die Höhen der Karte, die Scheitel des Netzes und die Zähler je Bildpunkt.
+
+**Befund Bildrate** (Lauf U5d, alter Stand, Oktober):
+
+1. **Einbrüche im Zeitraffer 30** (Am Kliff, Mittel 18,3 Bilder/s, kleinster Wert 5,9): Sie liegen genau in den Abschnitten „Anlauf fein, daneben Phasenfeld grob“ (6,8–8,8 s) und „Phasenfelder“ (5,7–6,8 s) des Baus. `Phasenfeld.rechne` lief im gemeinsamen Becken auf allen Fäden und nahm der Bildschleife den Prozessor. Die Vermutung aus Entwurf 37 (das Bild wartet auf den Wart) trifft so nicht zu: Das Bild wartet nicht, es bekommt keine Rechenzeit.
+2. **Kliffkante in Echtzeit, 10–13 Bilder/s nach dem Einsetzen:** rund 75 ms je Bild in `wart().vorBild`. Der Auflauf setzte sich jedes Bild neu: Die Regel verglich den Wasserstand mit `bezug` statt mit dem Wasserstand beim Setzen. In der Sturmflut liegt der Pegel dauernd mehr als `NEU_PEGEL` (0,25 m) über dem Bezug.
+3. **Erste Fläche in Echtzeit erst nach Minuten:** `NahfeldKarte.close()` rief `vkDeviceWaitIdle` für das ganze Gerät. Solange die Bildschleife Bilder schickt, kommt das Gerät kaum zur Ruhe; der Bau stand zwischen grobem und feinem Anlauf rund 100 s still (U5f: nach 180 s nicht fertig).
+4. **Anlauf:** von null 176 und 176 Runden. Vom Ziel aus (grob das Spektrum aus G3w, fein das konvergierte grobe Feld) 128 und 128 Runden bei derselben Energie (Hs im Mittel 1,832 m, bei Claude gerechnet).
+
+**Gebaut** (Renderer; gilt auch für HalligHooge):
+
+| Datei | Änderung |
+|---|---|
+| `lauf/Seegangsflaeche.java` | Bau mit Takt rechnet Nahfeld und Phasenfelder in einem eigenen Becken niedriger Priorität (`-Dseegang.bau.faeden`, sonst die halbe Zahl der Prozessoren − 1, mindestens 2; am Ryzen 7); Anlauf startet am Ziel (`-Dseegang.anlauf.start=null` schaltet ab). Ohne Takt (Prüfungen, Standbild) unverändert |
+| `lauf/Auflauf.java` | `pegelSetz`: neu setzen erst, wenn der Wasserstand um `NEU_PEGEL` vom Stand beim Setzen abweicht |
+| `physics/waves/gpu/NahfeldKarte.java` | `close()` wartet nur noch, wenn die Karte ihr eigenes Gerät hat |
+| `lauf/Flaechenwart.java` | Protokoll (`seegang.protokoll`), `stand()`, `hoehen()`; `VERSION` und `zahlen()` unverändert |
+| `lauf/Buehne.java` | `lauf.bildprotokoll`, `bildProtokoll`, `netzProtokoll` |
+| Sylt `src/szenen/Sylt_echt.szenen` | Kopie von `Sylt.szenen` mit Zeitraffer 1 im Oktober und fünf Probe-Ansichten (`brandung`, `brandung_hoch`, `see_profil`, `see_oben`, `see_tief`) |
+| Sylt `tools/lauf_U5d.cmd` … `lauf_U5k.cmd` | die Läufe dieses Schritts |
+
+- **Bei Claude geprüft:** Fläche alt gegen neu am selben Ort (Am Kliff, t = 216 030 s): 4σ der Höhe je Stufe gleich auf 1 mm, Kamm und Tal auf 2 mm. Karte auf lavapipe gegen die Referenz auf dem Prozessor: größte Abweichung 0,000 m auf allen acht Stufen. Der Anlauf konvergiert in Software wie auf der Radeon.
+- **Nicht geprüft:** Hooges eigene Prüfungen sind nicht gelaufen. Hooge baut mit dem neuen Renderer (`bauen.cmd` Exit 0), mehr nicht.
+
+**Messung am Ryzen** (Läufe U5e, U5g, U5i–U5k; Oktober, Qualität Mittel, Fenster 1890 × 702):
+
+| Probe | vorher (U5d) | nachher |
+|---|---|---|
+| Zeitraffer 30, Am Kliff | Mittel 18,3; kleinster Wert 5,9 | Mittel 22,8–23,2; kleinster Wert 16,5–17,0 |
+| Echtzeit, Kliffkante | Mittel 20,1; nach dem Einsetzen 10–13 | 22,8–26,5; kein Bild mehr mit über 20 ms im Wart |
+| Erste Fläche in Echtzeit | über 100 s (U5d), über 180 s (U5f) | 39–46 s: Bau 4–6 s, Anlauf 9–12 s, Phasenfelder 21–25 s |
+| Echtzeit, Strand von 9 m (`brandung_hoch`) | – | 26,3–28,1 |
+| Echtzeit, Spülsaum | – | 26,1 |
+| Echtzeit, über der See 300 m vor der Wasserlinie | – | 29,2–32,3 (von 40 m Höhe steil hinunter 21,4) |
+
+- **Messlatte F59 (Vorschlag aus Entwurf 37: ≥ 25 im Mittel, kein Einbruch unter 15):** Die Einbrüche sind weg (kleinster Sekundenwert nach den ersten drei Sekunden in allen Proben an Land 16,3). Das Mittel hält am Strand und über der See, an der Kliffkante (22,8) und im Zeitraffer 30 Am Kliff (22,8) nicht. Was dort fehlt, ist kein Einbruch mehr, sondern die Grundlast des Bilds mit Netz; sie ist noch nicht zerlegt.
+- **Rest:** Solange noch keine Fläche steht, rechnet der Anlauf je Bild ein Stück zu drei Runden auf der Grafikkarte. Über der See von oben (`see_oben`, das ganze Bild ist Wasser) kostet das 9–13 Bilder/s für rund 20 s, an Land 19–28. Die Phasenfelder brauchen nach dem Anlauf mit sieben Fäden niedriger Priorität 21–25 s (vorher 6–7 s auf allen Fäden); die erste Fläche könnte mit mehr Fäden schneller stehen, solange noch keine gezeigt wird. Nicht gebaut.
+- **Szenario Oktober:** In `Sylt.szenen` steht Zeitraffer 300. Dort entsprechen 40 s Bau 3,3 h Modellzeit; die Fläche läuft dem Bild dauernd hinterher. Nicht gemessen.
+
+**Befund Sturmsee** (25.10., 12–14 UTC; im Archiv G3w Hs 4,2–4,3 m am Westrand, 2,0–2,2 m am Riff, Tp 9,3–10 s):
+
+- **Das Modell trägt die Höhe.** Referenz bei Claude am Spülsaum: Hs 2,15 m in 20 m, 2,9 m in 300 m, 3,8 m in 500–1000 m, 4,25 m in 2,5 km Abstand; Kämme bis +3 m.
+- **Die Karte trägt sie in der App.** 20 s nach dem Einsetzen zurückgelesen (U5i, U5j, U5k): 300 m vor der Wasserlinie 4σ der Höhe 2,7–3,3 m auf den Stufen 3–5, Kämme bis +2,4 m, Täler bis −2,7 m; am Strand 1,6–1,9 m, Kämme +1,8 m. Gewicht des Nahfelds 1,00, Fernfeld am Auge Hs 2,61 m.
+- **Das Netz zeichnet sie.** Die Scheitel aus `netz.comp` tragen dieselben Höhen. Im Bild `see_tief` zeichnet das Netz 661 176 Bildpunkte, der alte Weg 341; kein Bildpunkt fällt in die Suche B47.
+- **Die Begrenzung nach der Tiefe ist es nicht.** Mit und ohne (`-Dlauf.tiefenetz=aus`) dasselbe Bild (U5g). Am Strand nimmt sie auf den feinen Stufen rund die Hälfte (Faktor 0,36–0,52), wie sie soll.
+- **Warum sie ruhig wirkt:** (1) Die Flanken haben keinen Kontrast. Im Bild `U5k_see_tief.png` streut die Helligkeit der großen Formen um ±6 von 255 Graustufen bei einem Mittel von 81; erst mit gespreiztem Kontrast sieht man Rücken und Täler (`U5k_Sturmsee_Kontrast.png`). Wasser mit viel Schwebstoff unter einem gleichmäßig grauen Himmel zeigt fast nur seine Eigenfarbe; die Spiegelung des Himmels trennt die zugewandte von der abgewandten Flanke kaum. (2) Die Steuerung hebt das Auge über die Kämme (`Ansicht.hebe`, SF29 A): mit 3,2 m NHN verlangt, stand es 2,1–2,8 m über dem mittleren Wasser statt 1,4 m. Darum steigt in den Proben kein Kamm über die Kimm. Am Spülsaum (0,6 m über dem Boden, in der Sturmflut unter Wasser) ebenso. (3) Zwischen rund 500 m und 1 km trägt die Geometrie nur noch gut ein Drittel der Höhe (Stufe 6 zeichnet Wellen ab 64 m Länge: 4σ 1,0–1,2 m), jenseits davon fast nichts (Stufe 7, ab 128 m). Auf den Kämmen liegt im Bild kaum Schaum.
+- **Daneben gesehen:** Das Schaumband am Strand hat eine Treppenkante (`U5i_hoch.png`; vermutlich die Zellen eines groben Gitters, nicht untersucht).
+
+**U5b-3, nächster Schritt (Vorschlag Claude):** die Optik der Sturmsee im Netz, zuerst als Befund, dann als Vorschlag mit Bildern vorher und nachher: was `netz_rumpf.glsl` bei bedecktem Himmel und hohem Schwebstoff aus Spiegelung und Eigenfarbe macht, wie viel Schaum die Kämme bei 16–24 m/s tragen, und ob das Auge am Strand tiefer stehen darf. Das trifft Hooge mit; deshalb vorher fragen, bevor am Bild gedreht wird.
 
 
 ### U4 bis U12 — Umriss
@@ -1063,7 +1390,15 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 
 ## 11. Offene Punkte
 
-- **Nachlauf `tools\lauf_U3a2.cmd`** starten (rund 45 min, ohne Netz, Fenster der App nicht verdecken); danach die Sichtprüfung U3b.
+- **U5b-3:** Optik der Sturmsee (Kontrast der Flanken, Schaum auf den Kämmen, Höhe des Auges am Strand); Befund in Abschnitt 9, U5b-2. Dazu die Treppenkante am Schaumband, das Mittel der Bilder/s an der Kliffkante (22,8) und der Zeitraffer 300 im Szenario Oktober.
+- **Nicht committet (U5b-2):** im Renderer `lauf/Seegangsflaeche.java`, `lauf/Auflauf.java`, `lauf/Flaechenwart.java`, `lauf/Buehne.java`, `physics/waves/gpu/NahfeldKarte.java`; in Sylt `src/szenen/Sylt_echt.szenen`, `tools/lauf_U5d.cmd` bis `lauf_U5k.cmd`, `tools/SyltSeeMass.java`, `SyltBauProbe.java`, `SyltBauProbe2.java`, die Statusdateien und Bilder `U5d` bis `U5k` und dieses Werkbuch. Die Originale der fünf Dateien des Renderers liegen bei Claude.
+- `Sylt\_transfer\cloud` (Quelle und Archivfenster für Claudes Umgebung, rund 1 GB) kann weg.
+- **Nachtlauf U8a** (22:00, Xaver) rechnet mit dem Renderer von 21:24.
+- **Läufe:** U4a läuft seit 02:09 (Oktober, dann Xaver, dann Bilder; Ende gegen 10:30), danach von selbst `lauf_U5a.cmd` (rund 25 min). Beide startet und überwacht Claude.
+- Erledigt: F49–F53 alle A (01:30).
+- Erledigt: Sichtprüfung U3b („passt“: Menüleiste, HUD, neun Ansichten), U3 abgenommen (01:27).
+- Erledigt: Nachlauf U3a2 (00:32–01:15), Messlatte in allen neun Ansichten gehalten; F48 A (01:21).
+- **U4:** Sommerabend als Archiv mit zwei Tagen Einschwingen (ab 18.07.2026), „live“ als eigenes Szenario (F48 A).
 - Erledigt: F45–F47 alle A (00:29).
 - Erledigt: Lauf U3a (23:46–23:58), alle Prüfsteine von U3a halten.
 - Erledigt: F39–F44 alle A (23:33).
@@ -1079,7 +1414,7 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 - **U6** um den Bewuchs von Heide und Düne erweitern (Vorschlag aus dem Befund U2b), wenn die Stufe beginnt.
 - Erledigt: Lauf U2a (zweiter Lauf 17:32–17:49), ausgewertet.
 - **Netz:** OpenStreetMap und ERA5 lädt das Kartenwerkzeug auf dem Ryzen; Claudes Umgebung kommt an diese Dienste nicht.
-- **Nicht committet:** die Änderungen in Steuerhaus (sechs Dateien) und Renderer (eine Datei), in Sylt die Läufe U1 und U1b, ihre Statusdateien, die Dateien von U2a (`gebiet/`, `tools/kartenmaterial/`, `tools/U2Profile.java`, `tools/klassen/`, `tools/lauf_U2a.cmd`, `lauf_U2a2.cmd`, `lauf_U2_era5.cmd`), ihre Statusdateien und das Werkbuch; von U2b1 in Sylt `gebiet/Sylt.rezept`, `tools/U2Klassen.java`, `tools/klassen/U2Klassen.class`, `tools/vergleich.py`, `tools/lauf_U2b1.cmd`, im Renderer `aufbereitung/Rauheit.java`, `Aufbereitung.java`, `README.md`; von U2b2 in Sylt `tools/u2b2_pruefung.py`, `tools/lauf_U2b2.cmd`, `tools/lauf_U2b1.cmd` und die Statusdateien, im Renderer dazu `aufbereitung/Luftbild.java`, `Gestaltkarte.java`, `core/szene/Boden.java`. Von U2c in Sylt `gebiet/Sylt.rezept`, `tools/lauf_U2c0.cmd`, `tools/lauf_U2c1.cmd`, `tools/u2c_pruefung.py`, im Renderer `aufbereitung/Korn.java`, `Aufbereitung.java`, `README.md`. Von U3a in Sylt `src/com/dan/sylt/Sylt.java`, `src/szenen/` (`Sylt.steuerhaus`, `Sylt.szenen`, `Sylt.png`, `Sylt.ico`), `nbproject/project.properties`, `build.xml`, `Sylt.bat`, `Sylt_Konsole.bat`, `Sylt_klassisch.bat`, `tools/orte/orte.py`, `tools/app_schliessen.ps1`, `tools/u3_probe.ps1`, `tools/lauf_U3a.cmd`. Von U3a2 `src/szenen/wetter/sommerabend.wetter`, `tools/lauf_U3a2.cmd`.
+- **Nicht committet:** die Änderungen in Steuerhaus (sechs Dateien) und Renderer (eine Datei), in Sylt die Läufe U1 und U1b, ihre Statusdateien, die Dateien von U2a (`gebiet/`, `tools/kartenmaterial/`, `tools/U2Profile.java`, `tools/klassen/`, `tools/lauf_U2a.cmd`, `lauf_U2a2.cmd`, `lauf_U2_era5.cmd`), ihre Statusdateien und das Werkbuch; von U2b1 in Sylt `gebiet/Sylt.rezept`, `tools/U2Klassen.java`, `tools/klassen/U2Klassen.class`, `tools/vergleich.py`, `tools/lauf_U2b1.cmd`, im Renderer `aufbereitung/Rauheit.java`, `Aufbereitung.java`, `README.md`; von U2b2 in Sylt `tools/u2b2_pruefung.py`, `tools/lauf_U2b2.cmd`, `tools/lauf_U2b1.cmd` und die Statusdateien, im Renderer dazu `aufbereitung/Luftbild.java`, `Gestaltkarte.java`, `core/szene/Boden.java`. Von U2c in Sylt `gebiet/Sylt.rezept`, `tools/lauf_U2c0.cmd`, `tools/lauf_U2c1.cmd`, `tools/u2c_pruefung.py`, im Renderer `aufbereitung/Korn.java`, `Aufbereitung.java`, `README.md`. Von U3a in Sylt `src/com/dan/sylt/Sylt.java`, `src/szenen/` (`Sylt.steuerhaus`, `Sylt.szenen`, `Sylt.png`, `Sylt.ico`), `nbproject/project.properties`, `build.xml`, `Sylt.bat`, `Sylt_Konsole.bat`, `Sylt_klassisch.bat`, `tools/orte/orte.py`, `tools/app_schliessen.ps1`, `tools/u3_probe.ps1`, `tools/lauf_U3a.cmd`. Von U3a2 `src/szenen/wetter/sommerabend.wetter`, `tools/lauf_U3a2.cmd`. Von U4a `tools/U4Lauf.java`, `tools/klassen/U4Lauf*.class`, `tools/lauf_U4a.cmd`, `src/szenen/Sylt.szenen`, `Sylt.steuerhaus`.
 - **Bekannte Abweichung von Sylt klassisch** (mit U0 abgenommen): „Uwe-Düne: Brandung fern“ in `ant pruefung`. `SoundscapeCheck` ist seit dem Lauf U1 erledigt.
 - **Commits macht Daniel selbst** (entschieden 09.12.). Claude committet und pusht nichts.
 - **Datenbank:** `ant startdaten` schreibt nur die Datei `db/sql/04_startdaten.sql` neu. Ein bestehendes Schema SYLT behält die 956 alten Presetwerte, bis die Startdaten dort neu eingespielt werden; das ist Sache von U11.
@@ -1121,3 +1456,9 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 | 09.12.2026 | U3a | F39–F44 alle A (23:33); gebaut: `com.dan.sylt.Sylt`, `Sylt.steuerhaus`, `Sylt.szenen` (neun Ansichten, Sommerabend live), Start von Sylt 2 und klassisch, Ortsnamen, Umzug, Probe-Skript; Lauf U3a offen | unverändert | unverändert |
 | 10.12.2026 | U3a | Lauf U3a (09.12., 23:46–23:58): Bau, 21 Orte, Umzug 2,46 GB nach `Sylt\daten`, Probe ohne `D:\Daten` mit Menüleiste offen und HUD aus, neun Ansichten mit Bild; 22–43 Bilder/s (v1.0 38–72). Befunde: Live-Wetter von Hooge, Tide im Anlauf, blasse Farbe; F45–F47 offen | 09.12.2026 23:17 (lib) | im Lauf kopiert |
 | 10.12.2026 | U3a2 | F45–F47 alle A (00:29); Wetter des Sommerabends als Regiebuch nach ERA5, Start 12:00 UTC, Messlatte ≥ 20 Bilder/s; Nachlauf U3a2 offen | unverändert | unverändert |
+| 10.12.2026 | U3a2 | Nachlauf U3a2 (00:32–01:15): Wetter wirkt, 20,2–41,7 Bilder/s (Messlatte 20 gehalten); Tide kommt im Live-Lauf nicht an (Einschwingen rund zwei Tage); F48 offen | unverändert | unverändert |
+| 10.12.2026 | U3 | F48 A (01:21): ohne Tide abnehmen, Sommerabend in U4 als Archiv; Sichtprüfung U3b offen | unverändert | unverändert |
+| 10.12.2026 | U3 | Sichtprüfung U3b „passt“; **abgenommen** (01:27); U4 freigegeben | 09.12.2026 23:17 (lib) | unverändert |
+| 10.12.2026 | U4 | Befund (Archive über `Lauf.Einstellung`, zwei Tage Einschwingen, Messung nur Oktober und Xaver), Zuschnitt U4a/U4b, Fragen F49–F53 offen; nichts gebaut | unverändert | unverändert |
+| 10.12.2026 | U4a | F49–F53 alle A (01:30); gebaut: `U4Lauf` (Lauf mit Archiv, Prüfung an Kampen, List, Hörnum), vier Szenarien, `lauf_U4a.cmd`; Prüfteil an Hooges Oktober-Archiv erprobt; Lauf offen | unverändert | unverändert |
+| 10.12.2026 | U5b-2 | Einbrüche der Bildrate behoben (Becken des Baus, Auflauf, `NahfeldKarte.close`, Anlauf vom Ziel): Zeitraffer 30 kleinster Wert 16,5 statt 5,9, erste Fläche nach 41 s; Sturmsee: Karte und Netz tragen 3 m, das Bild zeigt sie kaum (Kontrast, Auge über den Kämmen); U5b-3 offen | 10.12.2026 21:24, 84 719 531 Bytes, MD5 `bd40ff54…` | im Lauf neu gebaut |

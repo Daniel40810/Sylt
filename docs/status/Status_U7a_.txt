@@ -1,0 +1,45 @@
+Lauf U7a (Sylt 2: Bau, Gestalt, Kliff, Bilder/s, Xaver), gestartet 10.12.2026 12:42:25,91
+[10.12.2026 12:42:25,92] Start  0a Sylt schliessen
+[10.12.2026 12:42:27,87] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026 12:42:27,87] Start  0b HalligHooge schliessen
+[10.12.2026 12:42:31,46] Ende   0b HalligHooge schliessen  - Exit 0
+[10.12.2026 12:42:31,48] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[10.12.2026 12:47:04,67] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[10.12.2026 12:47:04,69] Start  1b ant jars und ant jar (Sylt)
+[10.12.2026 12:47:11,34] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84553980 Bytes  10.12.2026 12:47
+[10.12.2026 12:47:11,36] Start  2a Aufbereitung Sylt, Schritte gestalt und kliff
+[10.12.2026 12:47:44,30] Ende   2a Aufbereitung Sylt, Schritte gestalt und kliff  - Exit 0
+[10.12.2026 12:47:44,31] Start  2b gestalt nach Sylt\daten\gebiet
+[10.12.2026 12:47:44,58] Ende   2b gestalt nach Sylt\daten\gebiet  - Exit 0
+  75 Kacheln zu 500 m (150.0 MB), 33 Fethinge, 0 Gräben, 5 Priele, 1491 Wege; Körper: 39 Lahnungen (9510 Pfähle), 10 Steinbuhnen, 0 Anleger und Stege, 4 Brücken mit Deck (von 12 in OSM), 96378 Dreiecke; Prüfstein 7: Mittellinie der Gräben im Wasser NaN %; Prüfstein 11: Fethinge zu 96.6 % Wasser (unter 90 %: 2); Prüfstein 14: Fuß der Pfähle 1.50 m unter dem Gelände
+  Kliff: 3074 Zeilen der Kante (N 6087775–6091723), Netz zu 1,0 m: 76318 Dreiecke (11,0 MB); Albedo der Wand im Mittel 0,443 0,299 0,176; Cliff · Engine (Phase 5), Granit seit Brocken Phase 8, Lockergestein seit Sylt Phase 4, Brodtener Ufer seit Timmendorf Phase 9 · Lockergestein · MEDIUM · Fels ab 40°, Wand ab 50° · Relief 0,4 m bis 1500 m · Klüfte 9,0 m, Runsen alle 3,5 m, 1,4 m tief
+[10.12.2026 12:47:44,68] Start  4 App sommerabend, am_kliff
+[10.12.2026 12:48:52,11] Ende   4 App sommerabend, am_kliff  - Exit 0
+[10.12.2026 12:48:52,13] Start  4 App sommerabend, kliffkante
+[10.12.2026 12:49:58,68] Ende   4 App sommerabend, kliffkante  - Exit 0
+[10.12.2026 12:49:58,71] Start  4 App sommerabend, spuelsaum
+[10.12.2026 12:51:05,33] Ende   4 App sommerabend, spuelsaum  - Exit 0
+[10.12.2026 12:51:05,35] Start  4 App oktober, am_kliff
+[10.12.2026 12:52:12,11] Ende   4 App oktober, am_kliff  - Exit 0
+[10.12.2026 12:52:12,14] Start  4 App oktober, spuelsaum
+[10.12.2026 12:53:18,29] Ende   4 App oktober, spuelsaum  - Exit 2
+--- Bilder/s
+[Status_U7a_3_oktober_am_kliff]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 34,9 Bilder/s, 46,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U7a_3_oktober_am_kliff.txt.ps]
+[Status_U7a_3_oktober_spuelsaum]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 25,3 Bilder/s, 33,6 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U7a_3_oktober_spuelsaum.txt.ps]
+[Status_U7a_3_sommerabend_am_kliff]
+  ok     Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 52,5 Bilder/s, 69,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U7a_3_sommerabend_am_kliff.txt.ps]
+[Status_U7a_3_sommerabend_kliffkante]
+  ok     Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 37,7 Bilder/s, 50,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U7a_3_sommerabend_kliffkante.txt.ps]
+[Status_U7a_3_sommerabend_spuelsaum]
+  ok     Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 32,0 Bilder/s, 42,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U7a_3_sommerabend_spuelsaum.txt.ps]
+[10.12.2026 12:53:18,68] Start  4a Lauf Xaver
+
+ABBRUCH 10.12.2026 14:58 (Xaver von Daniel abgebrochen; Claude gibt U7b frei)

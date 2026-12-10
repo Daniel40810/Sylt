@@ -1,0 +1,44 @@
+Steuerhaus: Prüfstein 1: Startbild nach 1,32 s (seit Start der JVM)
+Steuerhaus: Prüfstein 7: 95 Befehle, keine Taste doppelt oder bei der Kamera
+Sylt: Bühne offen nach 2,8 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Einblendungen, Maß 1.25; Ortsnamen: 24 von 21 aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet\orte.txt
+Steuerhaus: Regie: 0 Regiebücher [], 0 Fahrten, 0 Lesezeichen
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Bühne: langes Bild 3,86 s bei 2026-07-20T12:00:00.000220060Z: vorher 0,001 s, zu 0,136 s (Stände 0,093 s, Seegang 0,016 s, Rest 0,027 s), Auflagen 0,003 s, Karte 3,716 s; in zu: Lesen 0,07 s (36 Sätze, 7,3 MB, langsamster water.h Stand 1 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,04 s
+Steuerhaus: Prüfstein 1: erstes Bild des Szenarios 8,25 s nach dem Start der App, 9,44 s seit Start der JVM
+Bühne:   langes Bild 3,86 s bei 2026-07-20T12:00:00.000220060Z: vorher 0,001 s, zu 0,136 s (Stände 0,093 s, Seegang 0,016 s, Rest 0,027 s), Auflagen 0,003 s, Karte 3,716 s; in zu: Lesen 0,07 s (36 Sätze, 7,3 MB, langsamster water.h Stand 1 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,04 s; Karte danach: Wasser, Himmelslicht 7,64 ms, Wetter, Werte 5,01 ms, Gelände, Himmelslicht 4,18 ms, Gelände, Sicht der Sonne 3,62 ms
+         20.07.2026 14:01:43 MESZ · Pegel Kampen -0,43 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 23,9 Bilder/s · Archiv archiv_sommer · 24 Bilder in 2 s
+         20.07.2026 14:05:05 MESZ · Pegel Kampen -0,38 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 35,1 Bilder/s · Archiv archiv_sommer · 74 Bilder in 2 s
+         20.07.2026 14:08:28 MESZ · Pegel Kampen -0,34 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 43,8 Bilder/s · Archiv archiv_sommer · 92 Bilder in 2 s
+         20.07.2026 14:11:48 MESZ · Pegel Kampen -0,30 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 46,7 Bilder/s · Archiv archiv_sommer · 93 Bilder in 2 s
+         20.07.2026 14:15:07 MESZ · Pegel Kampen -0,27 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 44,6 Bilder/s · Archiv archiv_sommer · 92 Bilder in 2 s
+         20.07.2026 14:18:29 MESZ · Pegel Kampen -0,23 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 46,4 Bilder/s · Archiv archiv_sommer · 96 Bilder in 2 s
+         20.07.2026 14:21:50 MESZ · Pegel Kampen -0,19 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 46,7 Bilder/s · Archiv archiv_sommer · 95 Bilder in 2 s
+         20.07.2026 14:25:10 MESZ · Pegel Kampen -0,16 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 40,8 Bilder/s · Archiv archiv_sommer · 93 Bilder in 2 s
+         20.07.2026 14:28:31 MESZ · Pegel Kampen -0,13 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 46,2 Bilder/s · Archiv archiv_sommer · 95 Bilder in 2 s
+         20.07.2026 14:31:52 MESZ · Pegel Kampen -0,10 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 47,2 Bilder/s · Archiv archiv_sommer · 95 Bilder in 2 s
+         20.07.2026 14:35:10 MESZ · Pegel Kampen -0,07 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 47,3 Bilder/s · Archiv archiv_sommer · 93 Bilder in 2 s
+         20.07.2026 14:38:32 MESZ · Pegel Kampen -0,04 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 47,6 Bilder/s · Archiv archiv_sommer · 94 Bilder in 2 s
+         20.07.2026 14:41:53 MESZ · Pegel Kampen -0,02 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 46,8 Bilder/s · Archiv archiv_sommer · 92 Bilder in 2 s
+         20.07.2026 14:45:14 MESZ · Pegel Kampen +0,00 m NHN · Wind 8,9 m/s · Zeitraffer 100 · 46,3 Bilder/s · Archiv archiv_sommer · 93 Bilder in 2 s
+         20.07.2026 14:48:33 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 47,5 Bilder/s · Archiv archiv_sommer · 83 Bilder in 2 s
+         20.07.2026 14:51:53 MESZ · Pegel Kampen +0,04 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 46,7 Bilder/s · Archiv archiv_sommer · 94 Bilder in 2 s
+         20.07.2026 14:55:14 MESZ · Pegel Kampen +0,06 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 46,1 Bilder/s · Archiv archiv_sommer · 92 Bilder in 2 s
+         20.07.2026 14:58:36 MESZ · Pegel Kampen +0,08 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 45,0 Bilder/s · Archiv archiv_sommer · 90 Bilder in 2 s
+         20.07.2026 15:01:54 MESZ · Pegel Kampen +0,09 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 45,0 Bilder/s · Archiv archiv_sommer · 88 Bilder in 2 s
+         20.07.2026 15:05:15 MESZ · Pegel Kampen +0,11 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 41,7 Bilder/s · Archiv archiv_sommer · 89 Bilder in 2 s
+         20.07.2026 15:08:34 MESZ · Pegel Kampen +0,13 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 35,1 Bilder/s · Archiv archiv_sommer · 72 Bilder in 2 s
+         20.07.2026 15:11:57 MESZ · Pegel Kampen +0,15 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 44,5 Bilder/s · Archiv archiv_sommer · 82 Bilder in 2 s
+         20.07.2026 15:15:16 MESZ · Pegel Kampen +0,17 m NHN · Wind 8,8 m/s · Zeitraffer 100 · 36,5 Bilder/s · Archiv archiv_sommer · 75 Bilder in 2 s
+         20.07.2026 15:18:36 MESZ · Pegel Kampen +0,19 m NHN · Wind 8,7 m/s · Zeitraffer 100 · 45,3 Bilder/s · Archiv archiv_sommer · 91 Bilder in 2 s
+         20.07.2026 15:21:57 MESZ · Pegel Kampen +0,21 m NHN · Wind 8,7 m/s · Zeitraffer 100 · 45,8 Bilder/s · Archiv archiv_sommer · 89 Bilder in 2 s
+         20.07.2026 15:25:20 MESZ · Pegel Kampen +0,22 m NHN · Wind 8,7 m/s · Zeitraffer 100 · 45,8 Bilder/s · Archiv archiv_sommer · 91 Bilder in 2 s
+         20.07.2026 15:28:39 MESZ · Pegel Kampen +0,24 m NHN · Wind 8,7 m/s · Zeitraffer 100 · 46,4 Bilder/s · Archiv archiv_sommer · 89 Bilder in 2 s
+         20.07.2026 15:31:59 MESZ · Pegel Kampen +0,26 m NHN · Wind 8,7 m/s · Zeitraffer 100 · 47,3 Bilder/s · Archiv archiv_sommer · 90 Bilder in 2 s
+  ok     Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 44,3 Bilder/s, 58,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Daten: die Uhr wartete 0-mal auf Stände, zusammen 0,00 s
+         Einblendungen: [], zuletzt 0 Kacheln im Bild, 24 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+         Längstes Bild der Bildschleife: 3,86 s; langes Bild 3,86 s bei 2026-07-20T12:00:00.000220060Z: vorher 0,001 s, zu 0,136 s (Stände 0,093 s, Seegang 0,016 s, Rest 0,027 s), Auflagen 0,003 s, Karte 3,716 s; in zu: Lesen 0,07 s (36 Sätze, 7,3 MB, langsamster water.h Stand 1 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,04 s; Karte danach: Wasser, Himmelslicht 7,64 ms, Wetter, Werte 5,01 ms, Gelände, Himmelslicht 4,18 ms, Gelände, Sicht der Sonne 3,62 ms
+Steuerhaus: Einstellungen gespeichert in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U9a_3_sommerabend_am_kliff.properties

@@ -1,0 +1,5 @@
+Status_U5j_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht see_tief -Sekunden 100 -Aufnahme 90 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5j_see_tief.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5j_bild_see_tief.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht spuelsaum -Sekunden 100 -Aufnahme 90 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5j_spuelsaum.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5j_bild_spuelsaum.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"

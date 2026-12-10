@@ -48,17 +48,17 @@ ansicht.spuelsaum.neigung       = -2
 ansicht.spuelsaum.bildwinkel    = 55
 
 ansicht.quermarkenfeuer.name    = Quermarkenfeuer
-ansicht.quermarkenfeuer.ort     = 457518 6091089      # 120 m südwestlich des Turms (der Turm kommt mit U9)
+ansicht.quermarkenfeuer.ort     = 457603 6091134      # 40 m südlich des Turms auf dem Kiesweg (seit U9a)
 ansicht.quermarkenfeuer.hoehe   = 1.7 boden
-ansicht.quermarkenfeuer.richtung = 45
-ansicht.quermarkenfeuer.neigung = 6
+ansicht.quermarkenfeuer.richtung = 0
+ansicht.quermarkenfeuer.neigung = 8
 ansicht.quermarkenfeuer.bildwinkel = 55
 
 ansicht.leuchtturm.name         = Kampener Leuchtturm
-ansicht.leuchtturm.ort          = 457510 6089007      # 260 m westlich (der Turm kommt mit U9)
+ansicht.leuchtturm.ort          = 457640 6089040      # 135 m westlich des Turms (seit U9a)
 ansicht.leuchtturm.hoehe        = 1.7 boden
-ansicht.leuchtturm.richtung     = 90
-ansicht.leuchtturm.neigung      = 7
+ansicht.leuchtturm.richtung     = 104
+ansicht.leuchtturm.neigung      = 9
 ansicht.leuchtturm.bildwinkel   = 55
 
 ansicht.uwe_duene.name          = Uwe-Düne
@@ -84,17 +84,42 @@ ansicht.vogelauge.bildwinkel    = 55
 
 # ---------------------------------------------------------------- Szenarien
 
-# Sommerabend live (F40 A): der Lauf rechnet neben dem Bild, aus der Ruhe mit Anlauf, Wind und Tide aus ERA5 07/2026
-# (antrieb/); am 20.07.2026 um 19 UTC vor Kampen klar, 18 °C, 9,8 m/s aus NNW, Hs 1,3 m; Sonnenuntergang gegen 20 UTC.
-# Seit U3a2 (F46 A): Start 12:00 UTC – die Tide läuft über 3 h an und liegt am Abend vor Kampen (mit Zeitraffer 100 ist
-# es nach rund 3 min 17 UTC). Wetter (F45 A): Regiebuch wetter\sommerabend.wetter nach ERA5; ohne Zeile wetter nähme ein
-# Live-Szenario das Wetter von heute an der Hallig Hooge.
-# G3 als Fenster um Kampen (F41 A): O 453–461 km, N 6 084–6 094 km = i0 250, j0 200 (Zeilen von Süden), 400 × 500 Zellen
-# zu 20 m, so groß wie Hooges Fenster. G4 kommt mit der Brandung (U5).
-szenario.sommerabend.name       = Sommerabend live ab 20.07.2026, 14:00 Uhr
-szenario.sommerabend.start      = 2026-07-20T12:00:00Z
-szenario.sommerabend.stufen     = G0 | G1 | G2 G3
-szenario.sommerabend.fenster3   = 250 200 400 500      # G3 als Fenster um Kampen: i0 j0 ni nj
+# Seit U4 (F49 A, F53 A): drei Szenarien aus Archiven (tools\U4Lauf, Lauf mit Tide, Strömung und Seegang, Kette
+# G0 | G1 | G2 G3, G3 als Fenster um Kampen, zwei Tage Einschwingen vor dem Ablegen) und „live“ (der Lauf neben dem Bild).
+
+# Sommerabend (F48 A): Lauf ab 18.07.2026 12 UTC, abgelegt 20.07. 12 UTC bis 21.07. 00 UTC; Wetter wie im Archiv nach ERA5
+# (wetter\sommerabend.wetter, Beginn 12:00 UTC); um 19 UTC vor Kampen klar, 18 °C, 9,8 m/s aus NNW, Hs 1,3 m.
+szenario.sommerabend.name       = Sommerabend am Roten Kliff, 20.07.2026
+szenario.sommerabend.archiv     = ${daten}\_u4\archiv_sommer
+szenario.sommerabend.beginn     = 2026-07-20T12:00:00Z
 szenario.sommerabend.zeitraffer = 100
 szenario.sommerabend.ansicht    = am_kliff
 szenario.sommerabend.wetter     = datei wetter\sommerabend.wetter
+
+# Sturmflut im Oktober (F49 A): Lauf ab 23.10.2026 00 UTC, abgelegt 25.10. 06 UTC bis 26.10. 18 UTC; Prüflauf gegen
+# PEGELONLINE (List 2,96 m, Hörnum 3,28 m NHN in der Nacht zum 26.10.)
+szenario.oktober.name           = Sturmflut, 25./26.10.2026
+szenario.oktober.archiv         = ${daten}\_u4\archiv_oktober
+szenario.oktober.beginn         = 2026-10-25T12:00:00Z      # Tageslicht bis 16 UTC; der Scheitel kommt in der Nacht
+szenario.oktober.zeitraffer     = 300
+szenario.oktober.ansicht        = am_kliff
+szenario.oktober.wetter         = lage STURM
+
+# Xaver (F12 A, F49 A): Lauf ab 03.12.2013 06 UTC, abgelegt 05.12. 06 UTC bis 06.12. 18 UTC (wie Hooge)
+szenario.xaver.name             = Sturmflut Xaver, 5./6.12.2013
+szenario.xaver.archiv           = ${daten}\_u4\archiv_xaver
+szenario.xaver.beginn           = 2013-12-05T10:00:00Z      # Tageslicht bis 15 UTC; der Scheitel kommt in der Nacht
+szenario.xaver.zeitraffer       = 300
+szenario.xaver.ansicht          = am_kliff
+szenario.xaver.wetter           = lage ORKAN
+
+# Live (F53 A): der Lauf rechnet neben dem Bild, aus der Ruhe mit Anlauf; Wind und Seegang aus ERA5 07/2026. Die Tide
+# braucht rund zwei Tage zum Einschwingen (U3a2): in den ersten Stunden steht das Wasser. Wetter wie am Sommerabend
+# (ohne Zeile wetter nähme ein Live-Szenario das Wetter von heute an der Hallig Hooge).
+szenario.live.name              = Live ab 20.07.2026, 14:00 Uhr
+szenario.live.start             = 2026-07-20T12:00:00Z
+szenario.live.stufen            = G0 | G1 | G2 G3
+szenario.live.fenster3          = 250 200 400 500      # G3 als Fenster um Kampen: i0 j0 ni nj
+szenario.live.zeitraffer        = 100
+szenario.live.ansicht           = am_kliff
+szenario.live.wetter            = datei wetter\sommerabend.wetter

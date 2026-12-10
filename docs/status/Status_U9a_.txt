@@ -1,0 +1,33 @@
+Lauf U9a (Sylt 2: Bau, Tuerme und Bauwerke am Kliff), gestartet 10.12.2026 15:16:39,17
+[10.12.2026 15:16:39,18] Start  0a Sylt schliessen
+[10.12.2026 15:16:40,73] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026 15:16:40,74] Start  0b HalligHooge schliessen
+[10.12.2026 15:16:44,23] Ende   0b HalligHooge schliessen  - Exit 0
+[10.12.2026 15:16:44,25] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[10.12.2026 15:21:16,22] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[10.12.2026 15:21:16,23] Start  1b ant jars und ant jar (Sylt)
+[10.12.2026 15:21:22,96] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84614813 Bytes  10.12.2026 15:21
+[10.12.2026 15:21:22,99] Start  2a Aufbereitung Sylt, Schritte gestalt und kliff
+[10.12.2026 15:21:34,02] Ende   2a Aufbereitung Sylt, Schritte gestalt und kliff  - Exit 0
+[10.12.2026 15:21:34,03] Start  2b gestalt nach Sylt\daten\gebiet
+[10.12.2026 15:21:34,09] Ende   2b gestalt nach Sylt\daten\gebiet  - Exit 0
+  Kliff: 3074 Zeilen der Kante (N 6087775–6091723), Netz zu 1,0 m: 347838 Dreiecke (50,1 MB), davon Grasnarbe 19 Stücke, 1320 Dreiecke, Findlinge 520, 74880 Dreiecke, Bauwerke 43814 Dreiecke (2 Türme (3.370 Dreiecke); Treppe bei N 6.089.900: 137 Stufen, 69 m; Strandlokal bei N 6.090.600 auf 5,7 m NHN; Treppe, Bohlenweg, Kiesweg, Strandlokal, 3 Rettungstürme (40.444 Dreiecke)); Albedo der Wand im Mittel 0,428 0,272 0,156; Cliff · Engine (Phase 5), Granit seit Brocken Phase 8, Lockergestein seit Sylt Phase 4, Brodtener Ufer seit Timmendorf Phase 9 · Lockergestein · MEDIUM · Fels ab 30°, Wand ab 38° · Relief 0,4 m bis 1500 m · Klüfte 9,0 m, Runsen alle 3,5 m, 1,4 m tief; Türme aus dem LOD2 ausgeblendet: 2
+[10.12.2026 15:21:34,23] Start  4 App sommerabend, leuchtturm
+[10.12.2026 15:22:40,70] Ende   4 App sommerabend, leuchtturm  - Exit 0
+[10.12.2026 15:22:40,72] Start  4 App sommerabend, quermarkenfeuer
+[10.12.2026 15:23:47,46] Ende   4 App sommerabend, quermarkenfeuer  - Exit 0
+[10.12.2026 15:23:47,48] Start  4 App sommerabend, am_kliff
+[10.12.2026 15:24:53,98] Ende   4 App sommerabend, am_kliff  - Exit 0
+--- Bilder/s
+[Status_U9a_3_sommerabend_am_kliff]
+  ok     Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 44,3 Bilder/s, 58,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U9a_3_sommerabend_am_kliff.txt.ps]
+[Status_U9a_3_sommerabend_leuchtturm]
+  ok     Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 55,1 Bilder/s, 73,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U9a_3_sommerabend_leuchtturm.txt.ps]
+[Status_U9a_3_sommerabend_quermarkenfeuer]
+  ok     Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 46,9 Bilder/s, 62,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U9a_3_sommerabend_quermarkenfeuer.txt.ps]
+
+ENDE 10.12.2026 15:24:54,26

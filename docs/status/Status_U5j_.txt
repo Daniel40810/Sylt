@@ -1,0 +1,18 @@
+Lauf U5j (Sylt 2: Auge unter den Kaemmen), gestartet 10.12.2026 21:15:55,10
+[10.12.2026 21:15:55,10] Start  0a Sylt schliessen
+[10.12.2026 21:15:56,70] Ende   0a Sylt schliessen  - Exit 0
+[10.12.2026 21:15:56,70] Start  0b HalligHooge schliessen
+[10.12.2026 21:16:00,18] Ende   0b HalligHooge schliessen  - Exit 0
+[10.12.2026 21:16:00,19] Start  2 App oktober, see_tief
+[10.12.2026 21:17:46,77] Ende   2 App oktober, see_tief  - Exit 0
+[10.12.2026 21:17:46,79] Start  2 App oktober, spuelsaum
+[10.12.2026 21:19:33,77] Ende   2 App oktober, spuelsaum  - Exit 2
+--- Bilder/s
+[Status_U5j_bild_see_tief]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 32,3 Bilder/s, 42,9 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 100 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5j_bild_see_tief.txt.ps]
+[Status_U5j_bild_spuelsaum]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 26,1 Bilder/s, 34,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 100 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5j_bild_spuelsaum.txt.ps]
+
+ENDE 10.12.2026 21:19:33,93

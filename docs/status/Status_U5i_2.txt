@@ -1,0 +1,5 @@
+Status_U5i_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht see_profil -Sekunden 100 -Aufnahme 90 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5i_see_profil.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5i_bild_see_profil.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht brandung_hoch -Sekunden 100 -Aufnahme 90 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5i_hoch.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5i_bild_hoch.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
