@@ -1,0 +1,10 @@
+Abbild Sylt 2.0.0 mit Verknuepfung auf dem Desktop, gestartet 11.12.2026 11:05:33,90
+[11.12.2026 11:05:34,10] Start 1 Abbild 2.0.0
+jpackage: C:\Program Files\Java\jdk-21\bin\jpackage.exe  (gefunden ueber JDK)
+21.0.8
+WiX Toolset 3 nicht gefunden - nur das Abbild, kein Installationsprogramm
+[11.12.2026 11:05:44,46] Ende 1 Abbild - Exit 0
+[11.12.2026 11:05:44,47] Start 2 Verknuepfung
+Verknuepfung: C:\Users\Dan40810\Desktop\Sylt 2.lnk
+[11.12.2026 11:05:45,09] Ende 2 Verknuepfung - Exit 0
+FERTIG 11.12.2026 11:05:45,10

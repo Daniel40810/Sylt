@@ -11,7 +11,9 @@ param(
     [string]$Szenario = 'sommerabend',
     [int]$Sekunden = 60,
     [int]$Aufnahme = 50,
-    [string]$Weitere = ''
+    [string]$Weitere = '',
+    [switch]$Bildschirm,         # seit U11: vom Bildschirm aufnehmen (Startseite und andere Fenster der App über dem Hauptfenster)
+    [string]$Serie = ''          # seit U8d: weitere Aufnahmen, Sekunden nach dem Start, etwa "90,140"; Bild mit _<s> vor .png
 )
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
@@ -39,32 +41,42 @@ $p = Start-Process -FilePath 'java' -ArgumentList $argumente -WorkingDirectory $
     -RedirectStandardOutput $Log -RedirectStandardError "$Log.err"
 $null = $p.Handle          # sonst liefert ExitCode nach Start-Process -PassThru nichts
 $fenster = $false
-$bis = (Get-Date).AddSeconds($Aufnahme)
-while ((Get-Date) -lt $bis -and -not $p.HasExited) { Start-Sleep -Milliseconds 500 }
-if (-not $p.HasExited) {
+function Aufnehmen([string]$ziel) {
     $p.Refresh()
     $h = $p.MainWindowHandle
-    if ($h -ne [IntPtr]::Zero) {
-        [void][U3Fenster]::SetForegroundWindow($h)
-        Start-Sleep -Milliseconds 700
-        $r = New-Object U3Fenster+RECT
-        [void][U3Fenster]::GetWindowRect($h, [ref]$r)
-        $b = [Math]::Max(1, $r.R - $r.L); $hh = [Math]::Max(1, $r.B - $r.T)
-        $bmp = New-Object Drawing.Bitmap($b, $hh)
-        $g = [Drawing.Graphics]::FromImage($bmp)
-        # seit U8j: zuerst das Fenster selbst (PrintWindow, PW_RENDERFULLCONTENT), damit ein Fenster davor nicht ins Bild kommt;
-        # bleibt es schwarz, wie bisher vom Bildschirm
-        $hdc = $g.GetHdc(); $pw = [U3Fenster]::PrintWindow($h, $hdc, 2); $g.ReleaseHdc($hdc)
-        $schwarz = $true
-        foreach ($f in @(0.3, 0.5, 0.7)) { $px = $bmp.GetPixel([int]($b * $f), [int]($hh * 0.4)); if ($px.R + $px.G + $px.B -gt 6) { $schwarz = $false } }
-        if (-not $pw -or $schwarz) { $g.CopyFromScreen($r.L, $r.T, 0, 0, $bmp.Size); $wie = 'Bildschirm' } else { $wie = 'PrintWindow' }
-        $g.Dispose()
-        $bmp.Save($Bild, [Drawing.Imaging.ImageFormat]::Png)
-        $bmp.Dispose()
-        $fenster = $true
-        "Aufnahme ($wie): Fenster $b x $hh bei $($r.L), $($r.T) -> $Bild" | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
-    } else {
+    if ($h -eq [IntPtr]::Zero) {
         'Aufnahme: kein Fenster der App gefunden' | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
+        return $false
+    }
+    [void][U3Fenster]::SetForegroundWindow($h)
+    Start-Sleep -Milliseconds 700
+    $r = New-Object U3Fenster+RECT
+    [void][U3Fenster]::GetWindowRect($h, [ref]$r)
+    $b = [Math]::Max(1, $r.R - $r.L); $hh = [Math]::Max(1, $r.B - $r.T)
+    $bmp = New-Object Drawing.Bitmap($b, $hh)
+    $g = [Drawing.Graphics]::FromImage($bmp)
+    # seit U8j: zuerst das Fenster selbst (PrintWindow, PW_RENDERFULLCONTENT), damit ein Fenster davor nicht ins Bild kommt;
+    # bleibt es schwarz, wie bisher vom Bildschirm
+    $pw = $false
+    if (-not $Bildschirm) { $hdc = $g.GetHdc(); $pw = [U3Fenster]::PrintWindow($h, $hdc, 2); $g.ReleaseHdc($hdc) }
+    $schwarz = $true
+    foreach ($f in @(0.3, 0.5, 0.7)) { $px = $bmp.GetPixel([int]($b * $f), [int]($hh * 0.4)); if ($px.R + $px.G + $px.B -gt 6) { $schwarz = $false } }
+    if (-not $pw -or $schwarz) { $g.CopyFromScreen($r.L, $r.T, 0, 0, $bmp.Size); $wie = 'Bildschirm' } else { $wie = 'PrintWindow' }
+    $g.Dispose()
+    $bmp.Save($ziel, [Drawing.Imaging.ImageFormat]::Png)
+    $bmp.Dispose()
+    "Aufnahme ($wie): Fenster $b x $hh bei $($r.L), $($r.T) -> $ziel" | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
+    return $true
+}
+$start = Get-Date
+$bis = $start.AddSeconds($Aufnahme)
+while ((Get-Date) -lt $bis -and -not $p.HasExited) { Start-Sleep -Milliseconds 500 }
+if (-not $p.HasExited) { $fenster = Aufnehmen $Bild }
+if ($Serie) {
+    foreach ($s in ($Serie -split ',')) {
+        $bis = $start.AddSeconds([double]$s)
+        while ((Get-Date) -lt $bis -and -not $p.HasExited) { Start-Sleep -Milliseconds 500 }
+        if (-not $p.HasExited) { [void](Aufnehmen ([IO.Path]::ChangeExtension($Bild, $null).TrimEnd('.') + "_$s.png")) }
     }
 }
 if (-not $p.WaitForExit(($Sekunden + 180) * 1000)) {

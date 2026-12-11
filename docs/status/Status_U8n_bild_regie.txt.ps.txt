@@ -1,0 +1,8 @@
+﻿Probe am_kliff (xaver, 230 s, Aufnahme nach 40 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8n_bild_regie.properties" --sekunden 230 --regie sturmflut
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8n_regie.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8n_regie_70.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8n_regie_100.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8n_regie_135.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8n_regie_175.png
+Aufnahme (Bildschirm): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8n_regie_205.png
+Exit der App: 2

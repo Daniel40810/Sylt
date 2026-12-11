@@ -1,0 +1,6 @@
+﻿Probe am_kliff (sommerabend, 225 s, Aufnahme nach 50 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U11a_bild_regie_sommerabend.properties" --sekunden 225 --regie sommerabend
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_regie_sommerabend.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_regie_sommerabend_95.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_regie_sommerabend_140.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_regie_sommerabend_185.png
+Exit der App: 2

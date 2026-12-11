@@ -1,0 +1,15 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – Sylt Werkbuch 2, U10: „Ein Nebeltag“ aus
+# com.dan.weather.Scenario, für Sylt angepasst: Beginn 12:00 UTC (Beginn des Archivs), die ersten Schritte kürzer [G].
+# Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Kampen (Sylt)
+# Jahreszeit: SOMMER
+# Quelle: APP
+Szenario: Ein Nebeltag
+Beginn: 12:00
+Zeitraffer: 200
+Schritt: 0.5 | KLAR | Klare Morgendämmerung | WIND=3 DIRECTION=200 COVER=1 VISIBILITY=25 FOG=0 | Aussen1
+Schritt: 1.5 | NEBEL | Eine Nebelbank zieht auf | FOG=0.55 | Drohne
+Schritt: 4 | NEBEL | Dichter Seenebel, das Nebelhorn ruft | WIND=2 FOG=1 | Schiffsbrücke
+Schritt: 2.5 | NEBEL | Flacher Nebel, der Turm ragt heraus | WIND=3 FOG=0.42 | Drohne
+Schritt: 2 | KLAR | Der Nebel lichtet sich | WIND=4 FOG=0.12 HUMIDITY=85 | Möwenflug
+Schritt: 2 | KLAR | Klarer Nachmittag | WIND=5 FOG=0 | Aussen1

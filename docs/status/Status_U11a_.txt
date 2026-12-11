@@ -1,0 +1,354 @@
+Lauf U11a (Sylt 2: physics.kliff, Kliffgeschichte), gestartet 11.12.2026 10:33:17,84
+[11.12.2026 10:33:17,84] Start  0a Sylt schliessen
+[11.12.2026 10:33:19,33] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026 10:33:19,33] Start  0b HalligHooge schliessen
+[11.12.2026 10:33:22,76] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026 10:33:22,77] Start  1 Atlas rechnen
+[11.12.2026 10:34:28,82] Ende   1 Atlas rechnen  - Exit 1
+[11.12.2026 10:34:28,83] Start  2 Startseite
+[11.12.2026 10:35:16,34] Ende   2 Startseite  - Exit 2
+[11.12.2026 10:35:16,34] Start  2b Sandfegen Sommerabend ohne Naesse
+[11.12.2026 10:36:21,96] Ende   2b Sandfegen Sommerabend ohne Naesse  - Exit 2
+[11.12.2026 10:36:21,97] Start  3 App Regiebuch sommerabend
+[11.12.2026 10:40:03,28] Ende   3 App Regiebuch sommerabend  - Exit 2
+[11.12.2026 10:40:03,28] Start  3 App Regiebuch oktober
+[11.12.2026 10:43:54,01] Ende   3 App Regiebuch oktober  - Exit 2
+[11.12.2026 10:43:54,01] Start  3 App Regiebuch wetter
+[11.12.2026 10:47:39,71] Ende   3 App Regiebuch wetter  - Exit 2
+--- Ergebnisse
+[Status_U11a_atlas]
+Atlas: Karte 453000 6084000 461000 6094000, 2,5 m, aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet
+Atlas: Land 3200 × 4000 Bildpunkte in 1,5 s
+Atlas: Ortsnamen: 24 von 21 aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet\orte.txt
+  FEHLT  Ebene niedrig: Zeit „niedrig“ nicht bestimmbar
+  Ebene hoch       Sommerabend am Roten Kliff, 20.07.2026, 2026-07-20T16:30:00Z: Pegel 0,90 m NHN, Wasser 67,4 % der Karte, in 7,6 s
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  Ebene sturmflut  Sturmflut Xaver, 5./6.12.2013, 2013-12-05T14:40:00Z: Pegel 3,29 m NHN, Wasser 70,0 % der Karte, in 5,3 s
+Atlas: 2 Bilder, 24 Orte, 1 Fehler in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\src\szenen\atlas, 1,1 min
+[Status_U11a_bild_regie_oktober]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 5 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff, Sylt – das Rote Kliff], 0 Fahrten, 6 Lesezeichen
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 302 der Änderung, 70 Abbrüche mit 426 Stücken (45.612 Scheitel)
+Steuerhaus: Regiebuch „Oktobersturm“ im Kino gestartet
+         25.10.2026 14:05:53 MEZ · Pegel Kampen +1,82 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 11,2 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 1 s
+         25.10.2026 14:16:09 MEZ · Pegel Kampen +1,80 m NHN · Wind 14,9 m/s · Zeitraffer 300 · 17,8 Bilder/s · Archiv archiv_oktober · 35 Bilder in 2 s · Regie 3 s
+         25.10.2026 14:25:59 MEZ · Pegel Kampen +1,77 m NHN · Wind 14,7 m/s · Zeitraffer 300 · 13,2 Bilder/s · Archiv archiv_oktober · 27 Bilder in 2 s · Regie 5 s
+         25.10.2026 14:35:54 MEZ · Pegel Kampen +1,74 m NHN · Wind 14,5 m/s · Zeitraffer 300 · 15,6 Bilder/s · Archiv archiv_oktober · 29 Bilder in 2 s · Regie 7 s
+         25.10.2026 14:46:01 MEZ · Pegel Kampen +1,70 m NHN · Wind 14,3 m/s · Zeitraffer 300 · 16,5 Bilder/s · Archiv archiv_oktober · 31 Bilder in 2 s · Regie 9 s
+         25.10.2026 14:56:15 MEZ · Pegel Kampen +1,66 m NHN · Wind 14,1 m/s · Zeitraffer 300 · 14,9 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 11 s
+         25.10.2026 15:06:24 MEZ · Pegel Kampen +1,62 m NHN · Wind 14,1 m/s · Zeitraffer 300 · 9,2 Bilder/s · Archiv archiv_oktober · 22 Bilder in 2 s · Regie 13 s
+         25.10.2026 15:16:18 MEZ · Pegel Kampen +1,57 m NHN · Wind 14,2 m/s · Zeitraffer 300 · 10,3 Bilder/s · Archiv archiv_oktober · 21 Bilder in 2 s · Regie 15 s
+         25.10.2026 15:26:25 MEZ · Pegel Kampen +1,51 m NHN · Wind 14,2 m/s · Zeitraffer 300 · 13,7 Bilder/s · Archiv archiv_oktober · 28 Bilder in 2 s · Regie 17 s
+         25.10.2026 15:36:24 MEZ · Pegel Kampen +1,45 m NHN · Wind 14,3 m/s · Zeitraffer 300 · 15,3 Bilder/s · Archiv archiv_oktober · 29 Bilder in 2 s · Regie 19 s
+         25.10.2026 15:46:19 MEZ · Pegel Kampen +1,39 m NHN · Wind 14,4 m/s · Zeitraffer 300 · 17,4 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 21 s
+         25.10.2026 15:56:27 MEZ · Pegel Kampen +1,32 m NHN · Wind 14,5 m/s · Zeitraffer 300 · 18,0 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 23 s
+         25.10.2026 16:06:27 MEZ · Pegel Kampen +1,25 m NHN · Wind 14,6 m/s · Zeitraffer 300 · 18,4 Bilder/s · Archiv archiv_oktober · 35 Bilder in 2 s · Regie 25 s
+         25.10.2026 16:16:23 MEZ · Pegel Kampen +1,19 m NHN · Wind 14,7 m/s · Zeitraffer 300 · 19,9 Bilder/s · Archiv archiv_oktober · 37 Bilder in 2 s · Regie 27 s
+         25.10.2026 16:26:07 MEZ · Pegel Kampen +1,13 m NHN · Wind 14,8 m/s · Zeitraffer 300 · 18,5 Bilder/s · Archiv archiv_oktober · 35 Bilder in 2 s · Regie 29 s
+         25.10.2026 16:36:29 MEZ · Pegel Kampen +1,07 m NHN · Wind 14,9 m/s · Zeitraffer 300 · 21,2 Bilder/s · Archiv archiv_oktober · 38 Bilder in 2 s · Regie 31 s
+         25.10.2026 16:46:31 MEZ · Pegel Kampen +1,02 m NHN · Wind 15,0 m/s · Zeitraffer 300 · 20,2 Bilder/s · Archiv archiv_oktober · 40 Bilder in 2 s · Regie 33 s
+         25.10.2026 16:56:32 MEZ · Pegel Kampen +0,98 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 17,2 Bilder/s · Archiv archiv_oktober · 41 Bilder in 2 s · Regie 35 s
+         25.10.2026 17:06:31 MEZ · Pegel Kampen +0,95 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 20,0 Bilder/s · Archiv archiv_oktober · 36 Bilder in 2 s · Regie 37 s
+         25.10.2026 17:16:43 MEZ · Pegel Kampen +0,92 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 17,3 Bilder/s · Archiv archiv_oktober · 38 Bilder in 2 s · Regie 39 s
+         25.10.2026 17:26:38 MEZ · Pegel Kampen +0,91 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 11,5 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 41 s
+         25.10.2026 17:36:37 MEZ · Pegel Kampen +0,89 m NHN · Wind 15,3 m/s · Zeitraffer 300 · 14,5 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 43 s
+         25.10.2026 17:46:43 MEZ · Pegel Kampen +0,88 m NHN · Wind 15,3 m/s · Zeitraffer 300 · 14,1 Bilder/s · Archiv archiv_oktober · 27 Bilder in 2 s · Regie 45 s
+         25.10.2026 17:56:31 MEZ · Pegel Kampen +0,88 m NHN · Wind 15,4 m/s · Zeitraffer 300 · 14,2 Bilder/s · Archiv archiv_oktober · 31 Bilder in 2 s · Regie 47 s
+         25.10.2026 18:06:35 MEZ · Pegel Kampen +0,90 m NHN · Wind 15,5 m/s · Zeitraffer 300 · 16,2 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 49 s
+         25.10.2026 18:16:42 MEZ · Pegel Kampen +0,92 m NHN · Wind 15,7 m/s · Zeitraffer 300 · 17,7 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 18:26:37 MEZ · Pegel Kampen +0,96 m NHN · Wind 15,8 m/s · Zeitraffer 300 · 16,9 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 18:36:53 MEZ · Pegel Kampen +1,00 m NHN · Wind 16,0 m/s · Zeitraffer 300 · 16,0 Bilder/s · Archiv archiv_oktober · 34 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 18:46:39 MEZ · Pegel Kampen +1,06 m NHN · Wind 16,2 m/s · Zeitraffer 300 · 7,8 Bilder/s · Archiv archiv_oktober · 21 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 18:56:40 MEZ · Pegel Kampen +1,13 m NHN · Wind 16,3 m/s · Zeitraffer 300 · 10,6 Bilder/s · Archiv archiv_oktober · 18 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 19:06:28 MEZ · Pegel Kampen +1,20 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 7,5 Bilder/s · Archiv archiv_oktober · 17 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 19:16:44 MEZ · Pegel Kampen +1,28 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 9,4 Bilder/s · Archiv archiv_oktober · 19 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 19:26:59 MEZ · Pegel Kampen +1,36 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 14,4 Bilder/s · Archiv archiv_oktober · 27 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 19:37:02 MEZ · Pegel Kampen +1,44 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 17,4 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 19:46:26 MEZ · Pegel Kampen +1,50 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 8,6 Bilder/s · Archiv archiv_oktober · 25 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 19:56:46 MEZ · Pegel Kampen +1,55 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 9,5 Bilder/s · Archiv archiv_oktober · 19 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 20:06:53 MEZ · Pegel Kampen +1,60 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 10,3 Bilder/s · Archiv archiv_oktober · 20 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 20:17:03 MEZ · Pegel Kampen +1,63 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 15,9 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 20:27:06 MEZ · Pegel Kampen +1,67 m NHN · Wind 16,3 m/s · Zeitraffer 300 · 15,8 Bilder/s · Archiv archiv_oktober · 36 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 20:37:07 MEZ · Pegel Kampen +1,70 m NHN · Wind 16,3 m/s · Zeitraffer 300 · 15,0 Bilder/s · Archiv archiv_oktober · 31 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 20:47:03 MEZ · Pegel Kampen +1,73 m NHN · Wind 16,2 m/s · Zeitraffer 300 · 19,3 Bilder/s · Archiv archiv_oktober · 35 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 20:57:19 MEZ · Pegel Kampen +1,76 m NHN · Wind 16,2 m/s · Zeitraffer 300 · 16,2 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 21:07:19 MEZ · Pegel Kampen +1,78 m NHN · Wind 16,2 m/s · Zeitraffer 300 · 16,5 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 21:17:14 MEZ · Pegel Kampen +1,81 m NHN · Wind 16,2 m/s · Zeitraffer 300 · 17,7 Bilder/s · Archiv archiv_oktober · 31 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 21:27:20 MEZ · Pegel Kampen +1,84 m NHN · Wind 16,2 m/s · Zeitraffer 300 · 15,2 Bilder/s · Archiv archiv_oktober · 34 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 21:36:39 MEZ · Pegel Kampen +1,86 m NHN · Wind 16,1 m/s · Zeitraffer 300 · 9,2 Bilder/s · Archiv archiv_oktober · 17 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 21:46:58 MEZ · Pegel Kampen +1,89 m NHN · Wind 16,1 m/s · Zeitraffer 300 · 9,9 Bilder/s · Archiv archiv_oktober · 17 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 21:57:01 MEZ · Pegel Kampen +1,93 m NHN · Wind 16,1 m/s · Zeitraffer 300 · 9,0 Bilder/s · Archiv archiv_oktober · 17 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 22:07:21 MEZ · Pegel Kampen +1,97 m NHN · Wind 16,0 m/s · Zeitraffer 300 · 9,4 Bilder/s · Archiv archiv_oktober · 20 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 22:17:18 MEZ · Pegel Kampen +2,01 m NHN · Wind 15,8 m/s · Zeitraffer 300 · 15,7 Bilder/s · Archiv archiv_oktober · 29 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 22:27:32 MEZ · Pegel Kampen +2,06 m NHN · Wind 15,6 m/s · Zeitraffer 300 · 13,7 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 22:37:01 MEZ · Pegel Kampen +2,10 m NHN · Wind 15,4 m/s · Zeitraffer 300 · 9,6 Bilder/s · Archiv archiv_oktober · 23 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 22:47:20 MEZ · Pegel Kampen +2,14 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 8,8 Bilder/s · Archiv archiv_oktober · 20 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 22:57:20 MEZ · Pegel Kampen +2,18 m NHN · Wind 15,0 m/s · Zeitraffer 300 · 11,9 Bilder/s · Archiv archiv_oktober · 21 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 23:07:28 MEZ · Pegel Kampen +2,22 m NHN · Wind 14,9 m/s · Zeitraffer 300 · 16,5 Bilder/s · Archiv archiv_oktober · 35 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 23:17:22 MEZ · Pegel Kampen +2,25 m NHN · Wind 15,0 m/s · Zeitraffer 300 · 9,9 Bilder/s · Archiv archiv_oktober · 27 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 23:27:36 MEZ · Pegel Kampen +2,28 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 18,1 Bilder/s · Archiv archiv_oktober · 34 Bilder in 2 s · Regie 50 s (wartet: warte pegel > 2,3)
+         25.10.2026 23:37:23 MEZ · Pegel Kampen +2,32 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 13,4 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s · Regie 51 s
+         25.10.2026 23:47:30 MEZ · Pegel Kampen +2,36 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 17,3 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 53 s
+         25.10.2026 23:57:27 MEZ · Pegel Kampen +2,39 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 17,7 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s · Regie 55 s
+         26.10.2026 00:07:38 MEZ · Pegel Kampen +2,43 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 15,5 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 57 s
+         26.10.2026 00:17:22 MEZ · Pegel Kampen +2,45 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 8,7 Bilder/s · Archiv archiv_oktober · 26 Bilder in 2 s · Regie 59 s
+         26.10.2026 00:27:21 MEZ · Pegel Kampen +2,48 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 7,6 Bilder/s · Archiv archiv_oktober · 17 Bilder in 2 s · Regie 61 s
+         26.10.2026 00:37:15 MEZ · Pegel Kampen +2,51 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 7,6 Bilder/s · Archiv archiv_oktober · 15 Bilder in 2 s · Regie 63 s
+         26.10.2026 00:47:14 MEZ · Pegel Kampen +2,53 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 9,4 Bilder/s · Archiv archiv_oktober · 18 Bilder in 2 s · Regie 65 s
+         26.10.2026 00:57:31 MEZ · Pegel Kampen +2,55 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 14,5 Bilder/s · Archiv archiv_oktober · 25 Bilder in 2 s · Regie 67 s
+         26.10.2026 01:07:51 MEZ · Pegel Kampen +2,56 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 17,1 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 69 s
+         26.10.2026 01:17:24 MEZ · Pegel Kampen +2,56 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 9,1 Bilder/s · Archiv archiv_oktober · 25 Bilder in 2 s · Regie 71 s
+         26.10.2026 01:27:21 MEZ · Pegel Kampen +2,56 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 8,4 Bilder/s · Archiv archiv_oktober · 17 Bilder in 2 s · Regie 73 s
+         26.10.2026 01:37:20 MEZ · Pegel Kampen +2,55 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 9,9 Bilder/s · Archiv archiv_oktober · 18 Bilder in 2 s · Regie 75 s
+         26.10.2026 01:47:47 MEZ · Pegel Kampen +2,54 m NHN · Wind 15,1 m/s · Zeitraffer 300 · 15,6 Bilder/s · Archiv archiv_oktober · 29 Bilder in 2 s · Regie 77 s
+         26.10.2026 01:57:50 MEZ · Pegel Kampen +2,53 m NHN · Wind 15,0 m/s · Zeitraffer 300 · 12,8 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 79 s
+         26.10.2026 02:07:52 MEZ · Pegel Kampen +2,51 m NHN · Wind 14,9 m/s · Zeitraffer 300 · 16,3 Bilder/s · Archiv archiv_oktober · 29 Bilder in 2 s · Regie 81 s
+         26.10.2026 02:17:51 MEZ · Pegel Kampen +2,49 m NHN · Wind 14,7 m/s · Zeitraffer 300 · 16,4 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s · Regie 83 s
+         26.10.2026 02:27:48 MEZ · Pegel Kampen +2,46 m NHN · Wind 14,4 m/s · Zeitraffer 300 · 13,8 Bilder/s · Archiv archiv_oktober · 26 Bilder in 2 s · Regie 85 s
+         26.10.2026 02:37:53 MEZ · Pegel Kampen +2,43 m NHN · Wind 14,2 m/s · Zeitraffer 300 · 15,7 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 87 s
+         26.10.2026 02:47:56 MEZ · Pegel Kampen +2,39 m NHN · Wind 14,0 m/s · Zeitraffer 300 · 14,8 Bilder/s · Archiv archiv_oktober · 31 Bilder in 2 s · Regie 89 s
+         26.10.2026 09:01:46 MEZ · Pegel Kampen +1,40 m NHN · Wind 12,6 m/s · Zeitraffer 120 · 9,5 Bilder/s · Archiv archiv_oktober · 25 Bilder in 2 s · Regie 91 s
+         26.10.2026 09:05:49 MEZ · Pegel Kampen +1,41 m NHN · Wind 12,5 m/s · Zeitraffer 120 · 15,9 Bilder/s · Archiv archiv_oktober · 34 Bilder in 2 s · Regie 93 s
+         26.10.2026 09:09:43 MEZ · Pegel Kampen +1,41 m NHN · Wind 12,5 m/s · Zeitraffer 120 · 15,2 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 95 s
+         26.10.2026 09:13:50 MEZ · Pegel Kampen +1,42 m NHN · Wind 12,5 m/s · Zeitraffer 120 · 16,4 Bilder/s · Archiv archiv_oktober · 28 Bilder in 2 s · Regie 97 s
+         26.10.2026 09:17:45 MEZ · Pegel Kampen +1,43 m NHN · Wind 12,4 m/s · Zeitraffer 120 · 15,3 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 99 s
+         26.10.2026 09:21:50 MEZ · Pegel Kampen +1,44 m NHN · Wind 12,4 m/s · Zeitraffer 120 · 16,0 Bilder/s · Archiv archiv_oktober · 31 Bilder in 2 s · Regie 101 s
+         26.10.2026 09:25:52 MEZ · Pegel Kampen +1,45 m NHN · Wind 12,3 m/s · Zeitraffer 120 · 15,4 Bilder/s · Archiv archiv_oktober · 31 Bilder in 2 s · Regie 103 s
+         26.10.2026 09:29:45 MEZ · Pegel Kampen +1,45 m NHN · Wind 12,3 m/s · Zeitraffer 120 · 10,1 Bilder/s · Archiv archiv_oktober · 23 Bilder in 2 s · Regie 105 s
+         26.10.2026 09:33:47 MEZ · Pegel Kampen +1,46 m NHN · Wind 12,2 m/s · Zeitraffer 120 · 9,7 Bilder/s · Archiv archiv_oktober · 18 Bilder in 2 s · Regie 107 s
+         26.10.2026 09:37:49 MEZ · Pegel Kampen +1,46 m NHN · Wind 12,2 m/s · Zeitraffer 120 · 8,3 Bilder/s · Archiv archiv_oktober · 18 Bilder in 2 s · Regie 109 s
+         26.10.2026 09:41:50 MEZ · Pegel Kampen +1,47 m NHN · Wind 12,1 m/s · Zeitraffer 120 · 8,2 Bilder/s · Archiv archiv_oktober · 18 Bilder in 2 s · Regie 111 s
+         26.10.2026 09:45:52 MEZ · Pegel Kampen +1,48 m NHN · Wind 12,1 m/s · Zeitraffer 120 · 13,1 Bilder/s · Archiv archiv_oktober · 25 Bilder in 2 s · Regie 113 s
+         26.10.2026 09:49:56 MEZ · Pegel Kampen +1,49 m NHN · Wind 12,1 m/s · Zeitraffer 120 · 16,9 Bilder/s · Archiv archiv_oktober · 32 Bilder in 2 s · Regie 115 s
+         26.10.2026 09:53:45 MEZ · Pegel Kampen +1,50 m NHN · Wind 12,0 m/s · Zeitraffer 120 · 10,0 Bilder/s · Archiv archiv_oktober · 26 Bilder in 2 s · Regie 117 s
+         26.10.2026 09:57:46 MEZ · Pegel Kampen +1,51 m NHN · Wind 12,0 m/s · Zeitraffer 120 · 10,7 Bilder/s · Archiv archiv_oktober · 21 Bilder in 2 s · Regie 119 s
+         26.10.2026 10:01:55 MEZ · Pegel Kampen +1,52 m NHN · Wind 11,9 m/s · Zeitraffer 120 · 12,2 Bilder/s · Archiv archiv_oktober · 22 Bilder in 2 s · Regie 121 s
+         26.10.2026 10:06:00 MEZ · Pegel Kampen +1,53 m NHN · Wind 11,8 m/s · Zeitraffer 120 · 15,9 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s · Regie 123 s
+         26.10.2026 10:09:55 MEZ · Pegel Kampen +1,54 m NHN · Wind 11,7 m/s · Zeitraffer 120 · 18,1 Bilder/s · Archiv archiv_oktober · 36 Bilder in 2 s · Regie 125 s
+         26.10.2026 10:14:01 MEZ · Pegel Kampen +1,55 m NHN · Wind 11,5 m/s · Zeitraffer 120 · 18,6 Bilder/s · Archiv archiv_oktober · 30 Bilder in 2 s · Regie 127 s
+         26.10.2026 10:17:57 MEZ · Pegel Kampen +1,57 m NHN · Wind 11,4 m/s · Zeitraffer 120 · 18,3 Bilder/s · Archiv archiv_oktober · 33 Bilder in 2 s · Regie 129 s
+         26.10.2026 10:22:05 MEZ · Pegel Kampen +1,58 m NHN · Wind 11,5 m/s · Zeitraffer 120 · 17,6 Bilder/s · Archiv archiv_oktober · 29 Bilder in 2 s · Regie 131 s
+         26.10.2026 10:26:09 MEZ · Pegel Kampen +1,60 m NHN · Wind 11,4 m/s · Zeitraffer 120 · 18,3 Bilder/s · Archiv archiv_oktober · 40 Bilder in 2 s · Regie 133 s
+         26.10.2026 10:29:59 MEZ · Pegel Kampen +1,61 m NHN · Wind 11,3 m/s · Zeitraffer 120 · 19,7 Bilder/s · Archiv archiv_oktober · 37 Bilder in 2 s · Regie 135 s
+         26.10.2026 10:33:59 MEZ · Pegel Kampen +1,63 m NHN · Wind 11,2 m/s · Zeitraffer 120 · 17,9 Bilder/s · Archiv archiv_oktober · 35 Bilder in 2 s · Regie 137 s
+         26.10.2026 10:37:58 MEZ · Pegel Kampen +1,64 m NHN · Wind 11,1 m/s · Zeitraffer 120 · 11,2 Bilder/s · Archiv archiv_oktober · 21 Bilder in 2 s · Regie 139 s
+         26.10.2026 10:42:03 MEZ · Pegel Kampen +1,66 m NHN · Wind 11,0 m/s · Zeitraffer 120 · 10,8 Bilder/s · Archiv archiv_oktober · 21 Bilder in 2 s · Regie 141 s
+         26.10.2026 10:46:02 MEZ · Pegel Kampen +1,68 m NHN · Wind 10,9 m/s · Zeitraffer 120 · 9,8 Bilder/s · Archiv archiv_oktober · 22 Bilder in 2 s · Regie 143 s
+         26.10.2026 10:50:04 MEZ · Pegel Kampen +1,69 m NHN · Wind 10,8 m/s · Zeitraffer 120 · 18,0 Bilder/s · Archiv archiv_oktober · 28 Bilder in 2 s · Regie 145 s
+         26.10.2026 10:54:12 MEZ · Pegel Kampen +1,71 m NHN · Wind 10,7 m/s · Zeitraffer 120 · 18,3 Bilder/s · Archiv archiv_oktober · 36 Bilder in 2 s · Regie 147 s
+         26.10.2026 10:58:08 MEZ · Pegel Kampen +1,72 m NHN · Wind 10,5 m/s · Zeitraffer 120 · 17,6 Bilder/s · Archiv archiv_oktober · 36 Bilder in 2 s · Regie 149 s
+         26.10.2026 11:02:08 MEZ · Pegel Kampen +1,74 m NHN · Wind 10,5 m/s · Zeitraffer 120 · 12,5 Bilder/s · Archiv archiv_oktober · 24 Bilder in 2 s · Regie 151 s
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1920 × 972: 13,8 Bilder/s, 25,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 224 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+  FEHLT  Prüfstein 9: Bildrate im Fenster im Kino (Buch ohne Fahrt): 14,1 Bilder/s im Mittel, kleinste 7,5 (108 Proben zu 2 s)  [≥ 30 Bilder/s]
+  FEHLT  Regiebuch „Oktobersturm“: 15 von 16 Zeilen gelaufen, Kino gesehen
+[Status_U11a_bild_regie_oktober.txt.ps]
+[Status_U11a_bild_regie_sommerabend]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 5 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff, Sylt – das Rote Kliff], 0 Fahrten, 6 Lesezeichen
+Steuerhaus: Regiebuch „Ein Sommerabend am Roten Kliff“ im Kino gestartet
+         20.07.2026 14:32:05 MESZ · Pegel Kampen -0,09 m NHN · Wind 8,9 m/s · Zeitraffer 120 · 20,8 Bilder/s · Archiv archiv_sommer · 50 Bilder in 2 s · Regie 1 s
+         20.07.2026 14:36:07 MESZ · Pegel Kampen -0,06 m NHN · Wind 8,9 m/s · Zeitraffer 120 · 31,1 Bilder/s · Archiv archiv_sommer · 69 Bilder in 2 s · Regie 3 s
+         20.07.2026 14:40:00 MESZ · Pegel Kampen -0,03 m NHN · Wind 8,9 m/s · Zeitraffer 120 · 33,2 Bilder/s · Archiv archiv_sommer · 68 Bilder in 2 s · Regie 5 s
+         20.07.2026 14:44:07 MESZ · Pegel Kampen -0,01 m NHN · Wind 8,9 m/s · Zeitraffer 120 · 29,4 Bilder/s · Archiv archiv_sommer · 64 Bilder in 2 s · Regie 7 s
+         20.07.2026 14:48:05 MESZ · Pegel Kampen +0,02 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 28,7 Bilder/s · Archiv archiv_sommer · 56 Bilder in 2 s · Regie 9 s
+         20.07.2026 14:52:09 MESZ · Pegel Kampen +0,04 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 21,3 Bilder/s · Archiv archiv_sommer · 42 Bilder in 2 s · Regie 11 s
+         20.07.2026 14:56:05 MESZ · Pegel Kampen +0,06 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 23,3 Bilder/s · Archiv archiv_sommer · 48 Bilder in 2 s · Regie 13 s
+         20.07.2026 15:00:02 MESZ · Pegel Kampen +0,08 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 23,1 Bilder/s · Archiv archiv_sommer · 49 Bilder in 2 s · Regie 15 s
+         20.07.2026 15:04:00 MESZ · Pegel Kampen +0,11 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 14,8 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 17 s
+         20.07.2026 15:08:03 MESZ · Pegel Kampen +0,13 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 16,0 Bilder/s · Archiv archiv_sommer · 30 Bilder in 2 s · Regie 19 s
+         20.07.2026 15:12:05 MESZ · Pegel Kampen +0,15 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 15,3 Bilder/s · Archiv archiv_sommer · 32 Bilder in 2 s · Regie 21 s
+         20.07.2026 15:16:04 MESZ · Pegel Kampen +0,17 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 17,4 Bilder/s · Archiv archiv_sommer · 33 Bilder in 2 s · Regie 23 s
+         20.07.2026 15:19:58 MESZ · Pegel Kampen +0,19 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 19,0 Bilder/s · Archiv archiv_sommer · 35 Bilder in 2 s · Regie 25 s
+         20.07.2026 15:24:05 MESZ · Pegel Kampen +0,22 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 12,6 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 27 s
+         20.07.2026 15:28:07 MESZ · Pegel Kampen +0,24 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 16,2 Bilder/s · Archiv archiv_sommer · 33 Bilder in 2 s · Regie 29 s
+         20.07.2026 15:32:11 MESZ · Pegel Kampen +0,26 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 21,0 Bilder/s · Archiv archiv_sommer · 39 Bilder in 2 s · Regie 31 s
+         20.07.2026 15:36:16 MESZ · Pegel Kampen +0,28 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 27,4 Bilder/s · Archiv archiv_sommer · 55 Bilder in 2 s · Regie 33 s
+         20.07.2026 15:40:15 MESZ · Pegel Kampen +0,30 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 28,6 Bilder/s · Archiv archiv_sommer · 54 Bilder in 2 s · Regie 35 s
+         20.07.2026 15:44:14 MESZ · Pegel Kampen +0,32 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 29,7 Bilder/s · Archiv archiv_sommer · 57 Bilder in 2 s · Regie 37 s
+         20.07.2026 15:48:17 MESZ · Pegel Kampen +0,34 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 30,4 Bilder/s · Archiv archiv_sommer · 60 Bilder in 2 s · Regie 39 s
+         20.07.2026 15:52:15 MESZ · Pegel Kampen +0,36 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 23,2 Bilder/s · Archiv archiv_sommer · 44 Bilder in 2 s · Regie 41 s
+         20.07.2026 15:56:16 MESZ · Pegel Kampen +0,38 m NHN · Wind 8,5 m/s · Zeitraffer 120 · 24,5 Bilder/s · Archiv archiv_sommer · 46 Bilder in 2 s · Regie 43 s
+         20.07.2026 16:00:16 MESZ · Pegel Kampen +0,39 m NHN · Wind 8,5 m/s · Zeitraffer 120 · 20,3 Bilder/s · Archiv archiv_sommer · 40 Bilder in 2 s · Regie 45 s
+         20.07.2026 16:04:16 MESZ · Pegel Kampen +0,41 m NHN · Wind 8,5 m/s · Zeitraffer 120 · 16,7 Bilder/s · Archiv archiv_sommer · 35 Bilder in 2 s · Regie 47 s
+         20.07.2026 16:08:18 MESZ · Pegel Kampen +0,43 m NHN · Wind 8,5 m/s · Zeitraffer 120 · 17,2 Bilder/s · Archiv archiv_sommer · 34 Bilder in 2 s · Regie 49 s
+         20.07.2026 16:12:06 MESZ · Pegel Kampen +0,45 m NHN · Wind 8,5 m/s · Zeitraffer 120 · 16,6 Bilder/s · Archiv archiv_sommer · 32 Bilder in 2 s · Regie 51 s
+         20.07.2026 16:16:03 MESZ · Pegel Kampen +0,47 m NHN · Wind 8,5 m/s · Zeitraffer 120 · 10,1 Bilder/s · Archiv archiv_sommer · 20 Bilder in 2 s · Regie 53 s
+         20.07.2026 16:19:59 MESZ · Pegel Kampen +0,49 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 10,0 Bilder/s · Archiv archiv_sommer · 20 Bilder in 2 s · Regie 55 s
+         20.07.2026 16:24:10 MESZ · Pegel Kampen +0,51 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 10,9 Bilder/s · Archiv archiv_sommer · 20 Bilder in 2 s · Regie 57 s
+         20.07.2026 16:28:18 MESZ · Pegel Kampen +0,53 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 15,2 Bilder/s · Archiv archiv_sommer · 24 Bilder in 2 s · Regie 59 s
+         20.07.2026 16:32:17 MESZ · Pegel Kampen +0,55 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 15,2 Bilder/s · Archiv archiv_sommer · 30 Bilder in 2 s · Regie 61 s
+         20.07.2026 16:36:14 MESZ · Pegel Kampen +0,57 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 15,7 Bilder/s · Archiv archiv_sommer · 34 Bilder in 2 s · Regie 63 s
+         20.07.2026 16:40:18 MESZ · Pegel Kampen +0,59 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 17,7 Bilder/s · Archiv archiv_sommer · 35 Bilder in 2 s · Regie 65 s
+         20.07.2026 16:44:19 MESZ · Pegel Kampen +0,61 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 20,4 Bilder/s · Archiv archiv_sommer · 39 Bilder in 2 s · Regie 67 s
+         20.07.2026 16:48:17 MESZ · Pegel Kampen +0,63 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 12,9 Bilder/s · Archiv archiv_sommer · 27 Bilder in 2 s · Regie 69 s
+         20.07.2026 16:52:13 MESZ · Pegel Kampen +0,65 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 13,0 Bilder/s · Archiv archiv_sommer · 24 Bilder in 2 s · Regie 71 s
+         20.07.2026 16:56:22 MESZ · Pegel Kampen +0,67 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 17,1 Bilder/s · Archiv archiv_sommer · 32 Bilder in 2 s · Regie 73 s
+         20.07.2026 17:00:26 MESZ · Pegel Kampen +0,69 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 23,6 Bilder/s · Archiv archiv_sommer · 45 Bilder in 2 s · Regie 75 s
+         20.07.2026 17:04:21 MESZ · Pegel Kampen +0,71 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 19,8 Bilder/s · Archiv archiv_sommer · 41 Bilder in 2 s · Regie 77 s
+         20.07.2026 17:08:22 MESZ · Pegel Kampen +0,73 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 23,4 Bilder/s · Archiv archiv_sommer · 46 Bilder in 2 s · Regie 79 s
+         20.07.2026 21:00:38 MESZ · Pegel Kampen +0,40 m NHN · Wind 9,6 m/s · Zeitraffer 60 · 16,3 Bilder/s · Archiv archiv_sommer · 37 Bilder in 2 s · Regie 81 s
+         20.07.2026 21:02:42 MESZ · Pegel Kampen +0,38 m NHN · Wind 9,5 m/s · Zeitraffer 60 · 24,3 Bilder/s · Archiv archiv_sommer · 43 Bilder in 2 s · Regie 83 s
+         20.07.2026 21:04:42 MESZ · Pegel Kampen +0,37 m NHN · Wind 9,5 m/s · Zeitraffer 60 · 23,5 Bilder/s · Archiv archiv_sommer · 47 Bilder in 2 s · Regie 85 s
+         20.07.2026 21:06:42 MESZ · Pegel Kampen +0,35 m NHN · Wind 9,5 m/s · Zeitraffer 60 · 22,4 Bilder/s · Archiv archiv_sommer · 40 Bilder in 2 s · Regie 87 s
+         20.07.2026 21:08:43 MESZ · Pegel Kampen +0,33 m NHN · Wind 9,5 m/s · Zeitraffer 60 · 22,2 Bilder/s · Archiv archiv_sommer · 44 Bilder in 2 s · Regie 89 s
+         20.07.2026 21:10:42 MESZ · Pegel Kampen +0,32 m NHN · Wind 9,5 m/s · Zeitraffer 60 · 17,4 Bilder/s · Archiv archiv_sommer · 37 Bilder in 2 s · Regie 91 s
+         20.07.2026 21:12:41 MESZ · Pegel Kampen +0,30 m NHN · Wind 9,4 m/s · Zeitraffer 60 · 12,7 Bilder/s · Archiv archiv_sommer · 25 Bilder in 2 s · Regie 93 s
+         20.07.2026 21:14:39 MESZ · Pegel Kampen +0,28 m NHN · Wind 9,4 m/s · Zeitraffer 60 · 14,1 Bilder/s · Archiv archiv_sommer · 26 Bilder in 2 s · Regie 95 s
+         20.07.2026 21:16:40 MESZ · Pegel Kampen +0,27 m NHN · Wind 9,4 m/s · Zeitraffer 60 · 11,7 Bilder/s · Archiv archiv_sommer · 25 Bilder in 2 s · Regie 97 s
+         20.07.2026 21:18:43 MESZ · Pegel Kampen +0,25 m NHN · Wind 9,4 m/s · Zeitraffer 60 · 18,9 Bilder/s · Archiv archiv_sommer · 35 Bilder in 2 s · Regie 99 s
+         20.07.2026 21:20:43 MESZ · Pegel Kampen +0,23 m NHN · Wind 9,4 m/s · Zeitraffer 60 · 21,2 Bilder/s · Archiv archiv_sommer · 42 Bilder in 2 s · Regie 101 s
+         20.07.2026 21:22:44 MESZ · Pegel Kampen +0,22 m NHN · Wind 9,3 m/s · Zeitraffer 60 · 14,3 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 103 s
+         20.07.2026 21:24:43 MESZ · Pegel Kampen +0,20 m NHN · Wind 9,3 m/s · Zeitraffer 60 · 14,3 Bilder/s · Archiv archiv_sommer · 30 Bilder in 2 s · Regie 105 s
+         20.07.2026 22:20:52 MESZ · Pegel Kampen -0,31 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 20,7 Bilder/s · Archiv archiv_sommer · 39 Bilder in 2 s · Regie 107 s
+         20.07.2026 22:21:52 MESZ · Pegel Kampen -0,31 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 33,5 Bilder/s · Archiv archiv_sommer · 62 Bilder in 2 s · Regie 109 s
+         20.07.2026 22:22:51 MESZ · Pegel Kampen -0,32 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 32,9 Bilder/s · Archiv archiv_sommer · 65 Bilder in 2 s · Regie 111 s
+         20.07.2026 22:23:52 MESZ · Pegel Kampen -0,33 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 29,8 Bilder/s · Archiv archiv_sommer · 60 Bilder in 2 s · Regie 113 s
+         20.07.2026 22:24:52 MESZ · Pegel Kampen -0,34 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 28,8 Bilder/s · Archiv archiv_sommer · 57 Bilder in 2 s · Regie 115 s
+         20.07.2026 22:25:52 MESZ · Pegel Kampen -0,35 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 29,9 Bilder/s · Archiv archiv_sommer · 59 Bilder in 2 s · Regie 117 s
+         20.07.2026 22:26:50 MESZ · Pegel Kampen -0,36 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 25,3 Bilder/s · Archiv archiv_sommer · 55 Bilder in 2 s · Regie 119 s
+         20.07.2026 22:27:52 MESZ · Pegel Kampen -0,36 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 15,8 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 121 s
+         20.07.2026 22:28:52 MESZ · Pegel Kampen -0,37 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 17,7 Bilder/s · Archiv archiv_sommer · 38 Bilder in 2 s · Regie 123 s
+         20.07.2026 22:29:51 MESZ · Pegel Kampen -0,38 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 16,6 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 125 s
+         20.07.2026 22:30:53 MESZ · Pegel Kampen -0,39 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 25,8 Bilder/s · Archiv archiv_sommer · 46 Bilder in 2 s · Regie 127 s
+         20.07.2026 22:31:53 MESZ · Pegel Kampen -0,40 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 30,5 Bilder/s · Archiv archiv_sommer · 57 Bilder in 2 s · Regie 129 s
+         20.07.2026 22:32:53 MESZ · Pegel Kampen -0,40 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 21,5 Bilder/s · Archiv archiv_sommer · 41 Bilder in 2 s · Regie 131 s
+         20.07.2026 22:33:53 MESZ · Pegel Kampen -0,41 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 21,6 Bilder/s · Archiv archiv_sommer · 42 Bilder in 2 s · Regie 133 s
+         20.07.2026 22:34:53 MESZ · Pegel Kampen -0,42 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 30,3 Bilder/s · Archiv archiv_sommer · 59 Bilder in 2 s · Regie 135 s
+         20.07.2026 22:35:54 MESZ · Pegel Kampen -0,43 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 33,6 Bilder/s · Archiv archiv_sommer · 68 Bilder in 2 s · Regie 137 s
+         20.07.2026 22:36:54 MESZ · Pegel Kampen -0,43 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 32,9 Bilder/s · Archiv archiv_sommer · 63 Bilder in 2 s · Regie 139 s
+         20.07.2026 22:37:53 MESZ · Pegel Kampen -0,44 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 20,9 Bilder/s · Archiv archiv_sommer · 53 Bilder in 2 s · Regie 141 s
+         20.07.2026 22:38:53 MESZ · Pegel Kampen -0,45 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 22,8 Bilder/s · Archiv archiv_sommer · 42 Bilder in 2 s · Regie 143 s
+         20.07.2026 22:39:53 MESZ · Pegel Kampen -0,46 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 23,1 Bilder/s · Archiv archiv_sommer · 45 Bilder in 2 s · Regie 145 s
+         20.07.2026 22:40:53 MESZ · Pegel Kampen -0,46 m NHN · Wind 8,7 m/s · Zeitraffer 30 · 22,4 Bilder/s · Archiv archiv_sommer · 44 Bilder in 2 s · Regie 147 s
+         20.07.2026 22:41:54 MESZ · Pegel Kampen -0,47 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 22,9 Bilder/s · Archiv archiv_sommer · 45 Bilder in 2 s · Regie 149 s
+         20.07.2026 22:42:52 MESZ · Pegel Kampen -0,48 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 21,3 Bilder/s · Archiv archiv_sommer · 42 Bilder in 2 s · Regie 151 s
+         20.07.2026 22:43:52 MESZ · Pegel Kampen -0,48 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 12,9 Bilder/s · Archiv archiv_sommer · 26 Bilder in 2 s · Regie 153 s
+         20.07.2026 22:44:54 MESZ · Pegel Kampen -0,49 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 13,4 Bilder/s · Archiv archiv_sommer · 26 Bilder in 2 s · Regie 155 s
+         20.07.2026 22:45:53 MESZ · Pegel Kampen -0,50 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 13,4 Bilder/s · Archiv archiv_sommer · 24 Bilder in 2 s · Regie 157 s
+         20.07.2026 22:46:54 MESZ · Pegel Kampen -0,51 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 17,6 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 159 s
+         20.07.2026 22:47:54 MESZ · Pegel Kampen -0,51 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 19,9 Bilder/s · Archiv archiv_sommer · 40 Bilder in 2 s · Regie 161 s
+         20.07.2026 22:48:55 MESZ · Pegel Kampen -0,52 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 22,4 Bilder/s · Archiv archiv_sommer · 45 Bilder in 2 s · Regie 163 s
+         20.07.2026 22:49:53 MESZ · Pegel Kampen -0,53 m NHN · Wind 8,6 m/s · Zeitraffer 30 · 13,5 Bilder/s · Archiv archiv_sommer · 39 Bilder in 2 s · Regie 165 s
+         20.07.2026 22:50:53 MESZ · Pegel Kampen -0,53 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 12,7 Bilder/s · Archiv archiv_sommer · 28 Bilder in 2 s · Regie 167 s
+         20.07.2026 22:51:55 MESZ · Pegel Kampen -0,54 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 13,2 Bilder/s · Archiv archiv_sommer · 29 Bilder in 2 s · Regie 169 s
+         20.07.2026 22:52:56 MESZ · Pegel Kampen -0,55 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 23,8 Bilder/s · Archiv archiv_sommer · 47 Bilder in 2 s · Regie 171 s
+         20.07.2026 22:53:55 MESZ · Pegel Kampen -0,55 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 21,0 Bilder/s · Archiv archiv_sommer · 46 Bilder in 2 s · Regie 173 s
+         20.07.2026 22:54:55 MESZ · Pegel Kampen -0,56 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 22,7 Bilder/s · Archiv archiv_sommer · 45 Bilder in 2 s · Regie 175 s
+         20.07.2026 22:55:56 MESZ · Pegel Kampen -0,56 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 23,5 Bilder/s · Archiv archiv_sommer · 48 Bilder in 2 s · Regie 177 s
+         20.07.2026 22:56:56 MESZ · Pegel Kampen -0,57 m NHN · Wind 8,5 m/s · Zeitraffer 30 · 16,3 Bilder/s · Archiv archiv_sommer · 39 Bilder in 2 s · Regie 179 s
+  FEHLT  Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 20,8 Bilder/s, 27,6 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 214 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+  FEHLT  Prüfstein 9: Bildrate im Fenster im Kino (Buch ohne Fahrt): 20,3 Bilder/s im Mittel, kleinste 10,0 (103 Proben zu 2 s)  [≥ 30 Bilder/s]
+  ok     Regiebuch „Ein Sommerabend am Roten Kliff“: 19 von 19 Zeilen gelaufen, Kino gesehen
+[Status_U11a_bild_regie_sommerabend.txt.ps]
+[Status_U11a_bild_regie_wetter]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 5 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff, Sylt – das Rote Kliff], 0 Fahrten, 6 Lesezeichen
+Steuerhaus: Regiebuch „Wetter über dem Kliff“ im Kino gestartet
+         20.07.2026 16:31:02 MESZ · Pegel Kampen +0,54 m NHN · Wind 2,3 m/s · Zeitraffer 120 · 19,3 Bilder/s · Archiv archiv_sommer · 43 Bilder in 2 s · Regie 0 s
+         20.07.2026 16:35:01 MESZ · Pegel Kampen +0,56 m NHN · Wind 2,3 m/s · Zeitraffer 120 · 34,0 Bilder/s · Archiv archiv_sommer · 63 Bilder in 2 s · Regie 3 s
+         20.07.2026 16:39:04 MESZ · Pegel Kampen +0,59 m NHN · Wind 2,3 m/s · Zeitraffer 120 · 32,7 Bilder/s · Archiv archiv_sommer · 66 Bilder in 2 s · Regie 5 s
+         20.07.2026 16:43:05 MESZ · Pegel Kampen +0,61 m NHN · Wind 2,2 m/s · Zeitraffer 120 · 31,8 Bilder/s · Archiv archiv_sommer · 61 Bilder in 2 s · Regie 7 s
+         20.07.2026 16:47:06 MESZ · Pegel Kampen +0,63 m NHN · Wind 2,2 m/s · Zeitraffer 120 · 28,4 Bilder/s · Archiv archiv_sommer · 56 Bilder in 2 s · Regie 9 s
+         20.07.2026 16:51:05 MESZ · Pegel Kampen +0,65 m NHN · Wind 2,2 m/s · Zeitraffer 120 · 23,1 Bilder/s · Archiv archiv_sommer · 50 Bilder in 2 s · Regie 11 s
+         20.07.2026 16:54:58 MESZ · Pegel Kampen +0,67 m NHN · Wind 2,2 m/s · Zeitraffer 120 · 22,2 Bilder/s · Archiv archiv_sommer · 38 Bilder in 2 s · Regie 12 s
+         20.07.2026 16:59:01 MESZ · Pegel Kampen +0,69 m NHN · Wind 2,2 m/s · Zeitraffer 120 · 21,2 Bilder/s · Archiv archiv_sommer · 46 Bilder in 2 s · Regie 15 s
+         20.07.2026 17:03:06 MESZ · Pegel Kampen +0,71 m NHN · Wind 2,2 m/s · Zeitraffer 120 · 29,8 Bilder/s · Archiv archiv_sommer · 55 Bilder in 2 s · Regie 17 s
+         20.07.2026 17:07:08 MESZ · Pegel Kampen +0,73 m NHN · Wind 2,1 m/s · Zeitraffer 120 · 30,7 Bilder/s · Archiv archiv_sommer · 55 Bilder in 2 s · Regie 19 s
+         20.07.2026 17:11:09 MESZ · Pegel Kampen +0,75 m NHN · Wind 2,1 m/s · Zeitraffer 120 · 23,6 Bilder/s · Archiv archiv_sommer · 53 Bilder in 2 s · Regie 21 s
+         20.07.2026 17:15:11 MESZ · Pegel Kampen +0,77 m NHN · Wind 2,1 m/s · Zeitraffer 120 · 28,0 Bilder/s · Archiv archiv_sommer · 57 Bilder in 2 s · Regie 23 s
+         20.07.2026 17:19:09 MESZ · Pegel Kampen +0,78 m NHN · Wind 2,1 m/s · Zeitraffer 120 · 31,8 Bilder/s · Archiv archiv_sommer · 62 Bilder in 2 s · Regie 25 s
+         20.07.2026 17:23:06 MESZ · Pegel Kampen +0,80 m NHN · Wind 2,1 m/s · Zeitraffer 120 · 26,1 Bilder/s · Archiv archiv_sommer · 53 Bilder in 2 s · Regie 27 s
+         20.07.2026 17:27:10 MESZ · Pegel Kampen +0,81 m NHN · Wind 2,1 m/s · Zeitraffer 120 · 23,3 Bilder/s · Archiv archiv_sommer · 44 Bilder in 2 s · Regie 29 s
+         20.07.2026 17:30:17 MESZ · Pegel Kampen +0,82 m NHN · Wind 2,1 m/s · Zeitraffer 120 · 28,6 Bilder/s · Archiv archiv_sommer · 42 Bilder in 2 s · Regie 30 s
+         20.07.2026 15:46:48 MESZ · Pegel Kampen +0,33 m NHN · Wind 12,4 m/s · Zeitraffer 60 · 15,4 Bilder/s · Archiv archiv_sommer · 24 Bilder in 2 s · Regie 32 s
+         20.07.2026 15:48:51 MESZ · Pegel Kampen +0,34 m NHN · Wind 12,6 m/s · Zeitraffer 60 · 15,1 Bilder/s · Archiv archiv_sommer · 32 Bilder in 2 s · Regie 34 s
+         20.07.2026 15:50:50 MESZ · Pegel Kampen +0,35 m NHN · Wind 12,9 m/s · Zeitraffer 60 · 15,2 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 36 s
+         20.07.2026 15:52:50 MESZ · Pegel Kampen +0,36 m NHN · Wind 13,1 m/s · Zeitraffer 60 · 18,6 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 38 s
+         20.07.2026 15:54:52 MESZ · Pegel Kampen +0,37 m NHN · Wind 13,3 m/s · Zeitraffer 60 · 17,8 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 40 s
+         20.07.2026 15:56:52 MESZ · Pegel Kampen +0,38 m NHN · Wind 13,5 m/s · Zeitraffer 60 · 15,5 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 42 s
+         20.07.2026 15:58:52 MESZ · Pegel Kampen +0,39 m NHN · Wind 13,6 m/s · Zeitraffer 60 · 16,4 Bilder/s · Archiv archiv_sommer · 33 Bilder in 2 s · Regie 44 s
+         20.07.2026 16:00:48 MESZ · Pegel Kampen +0,40 m NHN · Wind 13,8 m/s · Zeitraffer 60 · 9,2 Bilder/s · Archiv archiv_sommer · 25 Bilder in 2 s · Regie 46 s
+         20.07.2026 16:02:49 MESZ · Pegel Kampen +0,41 m NHN · Wind 13,9 m/s · Zeitraffer 60 · 10,1 Bilder/s · Archiv archiv_sommer · 20 Bilder in 2 s · Regie 48 s
+         20.07.2026 16:04:46 MESZ · Pegel Kampen +0,42 m NHN · Wind 14,0 m/s · Zeitraffer 60 · 10,4 Bilder/s · Archiv archiv_sommer · 19 Bilder in 2 s · Regie 50 s
+         20.07.2026 16:06:47 MESZ · Pegel Kampen +0,43 m NHN · Wind 14,1 m/s · Zeitraffer 60 · 10,3 Bilder/s · Archiv archiv_sommer · 20 Bilder in 2 s · Regie 52 s
+         20.07.2026 16:08:51 MESZ · Pegel Kampen +0,43 m NHN · Wind 14,0 m/s · Zeitraffer 60 · 14,3 Bilder/s · Archiv archiv_sommer · 26 Bilder in 2 s · Regie 54 s
+         20.07.2026 16:10:53 MESZ · Pegel Kampen +0,44 m NHN · Wind 13,9 m/s · Zeitraffer 60 · 14,8 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 56 s
+         20.07.2026 16:12:50 MESZ · Pegel Kampen +0,45 m NHN · Wind 13,8 m/s · Zeitraffer 60 · 11,5 Bilder/s · Archiv archiv_sommer · 25 Bilder in 2 s · Regie 58 s
+         20.07.2026 16:14:52 MESZ · Pegel Kampen +0,46 m NHN · Wind 13,7 m/s · Zeitraffer 60 · 12,7 Bilder/s · Archiv archiv_sommer · 24 Bilder in 2 s · Regie 60 s
+         20.07.2026 15:20:38 MESZ · Pegel Kampen +0,20 m NHN · Wind 5,7 m/s · Zeitraffer 30 · 23,4 Bilder/s · Archiv archiv_sommer · 30 Bilder in 2 s · Regie 62 s
+         20.07.2026 15:21:38 MESZ · Pegel Kampen +0,20 m NHN · Wind 5,9 m/s · Zeitraffer 30 · 35,7 Bilder/s · Archiv archiv_sommer · 70 Bilder in 2 s · Regie 64 s
+         20.07.2026 15:22:39 MESZ · Pegel Kampen +0,21 m NHN · Wind 6,1 m/s · Zeitraffer 30 · 32,0 Bilder/s · Archiv archiv_sommer · 69 Bilder in 2 s · Regie 66 s
+         20.07.2026 15:23:39 MESZ · Pegel Kampen +0,22 m NHN · Wind 6,4 m/s · Zeitraffer 30 · 30,8 Bilder/s · Archiv archiv_sommer · 64 Bilder in 2 s · Regie 68 s
+         20.07.2026 15:24:39 MESZ · Pegel Kampen +0,22 m NHN · Wind 6,5 m/s · Zeitraffer 30 · 17,5 Bilder/s · Archiv archiv_sommer · 45 Bilder in 2 s · Regie 70 s
+         20.07.2026 15:25:39 MESZ · Pegel Kampen +0,23 m NHN · Wind 6,7 m/s · Zeitraffer 30 · 17,8 Bilder/s · Archiv archiv_sommer · 37 Bilder in 2 s · Regie 72 s
+         20.07.2026 15:26:40 MESZ · Pegel Kampen +0,23 m NHN · Wind 6,9 m/s · Zeitraffer 30 · 16,7 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 74 s
+         20.07.2026 15:27:39 MESZ · Pegel Kampen +0,24 m NHN · Wind 7,1 m/s · Zeitraffer 30 · 20,3 Bilder/s · Archiv archiv_sommer · 39 Bilder in 2 s · Regie 76 s
+         20.07.2026 15:28:40 MESZ · Pegel Kampen +0,24 m NHN · Wind 7,3 m/s · Zeitraffer 30 · 33,3 Bilder/s · Archiv archiv_sommer · 64 Bilder in 2 s · Regie 78 s
+         20.07.2026 15:29:39 MESZ · Pegel Kampen +0,25 m NHN · Wind 7,4 m/s · Zeitraffer 30 · 27,9 Bilder/s · Archiv archiv_sommer · 58 Bilder in 2 s · Regie 80 s
+         20.07.2026 15:30:41 MESZ · Pegel Kampen +0,25 m NHN · Wind 7,6 m/s · Zeitraffer 30 · 29,0 Bilder/s · Archiv archiv_sommer · 55 Bilder in 2 s · Regie 82 s
+         20.07.2026 15:31:41 MESZ · Pegel Kampen +0,25 m NHN · Wind 7,7 m/s · Zeitraffer 30 · 29,9 Bilder/s · Archiv archiv_sommer · 62 Bilder in 2 s · Regie 84 s
+         20.07.2026 15:32:41 MESZ · Pegel Kampen +0,26 m NHN · Wind 7,8 m/s · Zeitraffer 30 · 29,5 Bilder/s · Archiv archiv_sommer · 62 Bilder in 2 s · Regie 86 s
+         20.07.2026 15:33:41 MESZ · Pegel Kampen +0,26 m NHN · Wind 7,9 m/s · Zeitraffer 30 · 33,5 Bilder/s · Archiv archiv_sommer · 64 Bilder in 2 s · Regie 88 s
+         20.07.2026 15:34:42 MESZ · Pegel Kampen +0,27 m NHN · Wind 8,0 m/s · Zeitraffer 30 · 37,6 Bilder/s · Archiv archiv_sommer · 70 Bilder in 2 s · Regie 90 s
+         20.07.2026 16:00:53 MESZ · Pegel Kampen +0,40 m NHN · Wind 8,4 m/s · Zeitraffer 120 · 4,3 Bilder/s · Archiv archiv_sommer · 17 Bilder in 2 s · Regie 91 s
+         20.07.2026 16:04:57 MESZ · Pegel Kampen +0,42 m NHN · Wind 8,4 m/s · Zeitraffer 120 · 22,0 Bilder/s · Archiv archiv_sommer · 43 Bilder in 2 s · Regie 93 s
+         20.07.2026 16:08:57 MESZ · Pegel Kampen +0,44 m NHN · Wind 8,5 m/s · Zeitraffer 120 · 22,3 Bilder/s · Archiv archiv_sommer · 44 Bilder in 2 s · Regie 95 s
+         20.07.2026 16:12:59 MESZ · Pegel Kampen +0,46 m NHN · Wind 8,5 m/s · Zeitraffer 120 · 19,7 Bilder/s · Archiv archiv_sommer · 40 Bilder in 2 s · Regie 97 s
+         20.07.2026 16:16:58 MESZ · Pegel Kampen +0,47 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 19,4 Bilder/s · Archiv archiv_sommer · 39 Bilder in 2 s · Regie 99 s
+         20.07.2026 16:20:52 MESZ · Pegel Kampen +0,49 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 14,3 Bilder/s · Archiv archiv_sommer · 35 Bilder in 2 s · Regie 101 s
+         20.07.2026 16:24:54 MESZ · Pegel Kampen +0,51 m NHN · Wind 8,6 m/s · Zeitraffer 120 · 15,6 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 103 s
+         20.07.2026 16:28:59 MESZ · Pegel Kampen +0,53 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 14,9 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 105 s
+         20.07.2026 16:32:57 MESZ · Pegel Kampen +0,55 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 15,9 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 107 s
+         20.07.2026 16:36:58 MESZ · Pegel Kampen +0,57 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 16,5 Bilder/s · Archiv archiv_sommer · 30 Bilder in 2 s · Regie 109 s
+         20.07.2026 16:41:01 MESZ · Pegel Kampen +0,60 m NHN · Wind 8,7 m/s · Zeitraffer 120 · 15,6 Bilder/s · Archiv archiv_sommer · 34 Bilder in 2 s · Regie 111 s
+         20.07.2026 16:44:59 MESZ · Pegel Kampen +0,62 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 19,6 Bilder/s · Archiv archiv_sommer · 37 Bilder in 2 s · Regie 113 s
+         20.07.2026 16:49:05 MESZ · Pegel Kampen +0,64 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 20,3 Bilder/s · Archiv archiv_sommer · 42 Bilder in 2 s · Regie 115 s
+         20.07.2026 16:52:59 MESZ · Pegel Kampen +0,66 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 18,0 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 117 s
+         20.07.2026 16:57:06 MESZ · Pegel Kampen +0,68 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 18,6 Bilder/s · Archiv archiv_sommer · 37 Bilder in 2 s · Regie 119 s
+         20.07.2026 17:00:05 MESZ · Pegel Kampen +0,69 m NHN · Wind 8,8 m/s · Zeitraffer 120 · 18,1 Bilder/s · Archiv archiv_sommer · 26 Bilder in 2 s · Regie 120 s
+         20.07.2026 19:33:38 MESZ · Pegel Kampen +0,82 m NHN · Wind 15,9 m/s · Zeitraffer 120 · 22,5 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 122 s
+         20.07.2026 19:37:40 MESZ · Pegel Kampen +0,81 m NHN · Wind 16,1 m/s · Zeitraffer 120 · 25,2 Bilder/s · Archiv archiv_sommer · 50 Bilder in 2 s · Regie 124 s
+         20.07.2026 19:41:42 MESZ · Pegel Kampen +0,80 m NHN · Wind 16,3 m/s · Zeitraffer 120 · 27,4 Bilder/s · Archiv archiv_sommer · 55 Bilder in 2 s · Regie 126 s
+         20.07.2026 19:45:42 MESZ · Pegel Kampen +0,79 m NHN · Wind 16,6 m/s · Zeitraffer 120 · 24,1 Bilder/s · Archiv archiv_sommer · 55 Bilder in 2 s · Regie 128 s
+         20.07.2026 19:49:43 MESZ · Pegel Kampen +0,78 m NHN · Wind 16,8 m/s · Zeitraffer 120 · 28,6 Bilder/s · Archiv archiv_sommer · 52 Bilder in 2 s · Regie 130 s
+         20.07.2026 19:53:37 MESZ · Pegel Kampen +0,77 m NHN · Wind 16,9 m/s · Zeitraffer 120 · 18,4 Bilder/s · Archiv archiv_sommer · 37 Bilder in 2 s · Regie 132 s
+         20.07.2026 19:57:40 MESZ · Pegel Kampen +0,75 m NHN · Wind 17,1 m/s · Zeitraffer 120 · 16,3 Bilder/s · Archiv archiv_sommer · 34 Bilder in 2 s · Regie 134 s
+         20.07.2026 20:01:38 MESZ · Pegel Kampen +0,74 m NHN · Wind 17,2 m/s · Zeitraffer 120 · 16,3 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 136 s
+         20.07.2026 20:05:37 MESZ · Pegel Kampen +0,72 m NHN · Wind 17,4 m/s · Zeitraffer 120 · 19,5 Bilder/s · Archiv archiv_sommer · 38 Bilder in 2 s · Regie 138 s
+         20.07.2026 20:09:43 MESZ · Pegel Kampen +0,70 m NHN · Wind 17,5 m/s · Zeitraffer 120 · 22,5 Bilder/s · Archiv archiv_sommer · 45 Bilder in 2 s · Regie 140 s
+         20.07.2026 20:13:45 MESZ · Pegel Kampen +0,68 m NHN · Wind 17,6 m/s · Zeitraffer 120 · 24,4 Bilder/s · Archiv archiv_sommer · 47 Bilder in 2 s · Regie 142 s
+         20.07.2026 20:17:47 MESZ · Pegel Kampen +0,66 m NHN · Wind 17,7 m/s · Zeitraffer 120 · 23,8 Bilder/s · Archiv archiv_sommer · 46 Bilder in 2 s · Regie 144 s
+         20.07.2026 20:21:48 MESZ · Pegel Kampen +0,64 m NHN · Wind 17,8 m/s · Zeitraffer 120 · 26,4 Bilder/s · Archiv archiv_sommer · 50 Bilder in 2 s · Regie 146 s
+         20.07.2026 20:25:50 MESZ · Pegel Kampen +0,62 m NHN · Wind 17,9 m/s · Zeitraffer 120 · 26,9 Bilder/s · Archiv archiv_sommer · 53 Bilder in 2 s · Regie 148 s
+         20.07.2026 20:29:45 MESZ · Pegel Kampen +0,60 m NHN · Wind 18,0 m/s · Zeitraffer 120 · 24,0 Bilder/s · Archiv archiv_sommer · 45 Bilder in 2 s · Regie 150 s
+         20.07.2026 18:02:50 MESZ · Pegel Kampen +0,89 m NHN · Wind 3,2 m/s · Zeitraffer 120 · 14,0 Bilder/s · Archiv archiv_sommer · 17 Bilder in 2 s · Regie 152 s
+         20.07.2026 18:06:54 MESZ · Pegel Kampen +0,89 m NHN · Wind 3,2 m/s · Zeitraffer 120 · 20,2 Bilder/s · Archiv archiv_sommer · 32 Bilder in 2 s · Regie 154 s
+         20.07.2026 18:10:55 MESZ · Pegel Kampen +0,90 m NHN · Wind 3,1 m/s · Zeitraffer 120 · 17,6 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 156 s
+         20.07.2026 18:14:56 MESZ · Pegel Kampen +0,90 m NHN · Wind 3,1 m/s · Zeitraffer 120 · 21,7 Bilder/s · Archiv archiv_sommer · 40 Bilder in 2 s · Regie 158 s
+         20.07.2026 18:18:57 MESZ · Pegel Kampen +0,90 m NHN · Wind 3,0 m/s · Zeitraffer 120 · 22,4 Bilder/s · Archiv archiv_sommer · 43 Bilder in 2 s · Regie 160 s
+         20.07.2026 18:22:57 MESZ · Pegel Kampen +0,90 m NHN · Wind 3,0 m/s · Zeitraffer 120 · 20,2 Bilder/s · Archiv archiv_sommer · 41 Bilder in 2 s · Regie 162 s
+         20.07.2026 18:26:54 MESZ · Pegel Kampen +0,90 m NHN · Wind 2,9 m/s · Zeitraffer 120 · 20,7 Bilder/s · Archiv archiv_sommer · 39 Bilder in 2 s · Regie 164 s
+         20.07.2026 18:30:46 MESZ · Pegel Kampen +0,90 m NHN · Wind 2,9 m/s · Zeitraffer 120 · 16,9 Bilder/s · Archiv archiv_sommer · 35 Bilder in 2 s · Regie 166 s
+         20.07.2026 18:34:52 MESZ · Pegel Kampen +0,90 m NHN · Wind 2,9 m/s · Zeitraffer 120 · 12,3 Bilder/s · Archiv archiv_sommer · 25 Bilder in 2 s · Regie 168 s
+         20.07.2026 18:38:57 MESZ · Pegel Kampen +0,90 m NHN · Wind 2,8 m/s · Zeitraffer 120 · 16,1 Bilder/s · Archiv archiv_sommer · 31 Bilder in 2 s · Regie 170 s
+         20.07.2026 18:42:55 MESZ · Pegel Kampen +0,90 m NHN · Wind 2,8 m/s · Zeitraffer 120 · 14,4 Bilder/s · Archiv archiv_sommer · 29 Bilder in 2 s · Regie 172 s
+         20.07.2026 18:46:54 MESZ · Pegel Kampen +0,89 m NHN · Wind 2,8 m/s · Zeitraffer 120 · 14,6 Bilder/s · Archiv archiv_sommer · 28 Bilder in 2 s · Regie 174 s
+         20.07.2026 18:50:56 MESZ · Pegel Kampen +0,89 m NHN · Wind 2,8 m/s · Zeitraffer 120 · 15,9 Bilder/s · Archiv archiv_sommer · 34 Bilder in 2 s · Regie 176 s
+         20.07.2026 18:54:54 MESZ · Pegel Kampen +0,89 m NHN · Wind 2,7 m/s · Zeitraffer 120 · 18,4 Bilder/s · Archiv archiv_sommer · 36 Bilder in 2 s · Regie 178 s
+         20.07.2026 18:59:02 MESZ · Pegel Kampen +0,88 m NHN · Wind 2,7 m/s · Zeitraffer 120 · 19,9 Bilder/s · Archiv archiv_sommer · 40 Bilder in 2 s · Regie 180 s
+  FEHLT  Prüfstein 4: Ein Wintertag, Bild 1890 × 702: 18,6 Bilder/s, 24,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 218 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+  FEHLT  Prüfstein 9: Bildrate im Fenster im Kino (Buch ohne Fahrt): 20,6 Bilder/s im Mittel, kleinste 4,3 (105 Proben zu 2 s)  [≥ 30 Bilder/s]
+  ok     Regiebuch „Wetter über dem Kliff“: 30 von 30 Zeilen gelaufen, Kino gesehen
+[Status_U11a_bild_regie_wetter.txt.ps]
+[Status_U11a_bild_sand_ohne_naesse]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+  FEHLT  Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 25,7 Bilder/s, 34,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U11a_bild_sand_ohne_naesse.txt.ps]
+[Status_U11a_bild_startseite]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+  FEHLT  Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 0,2 Bilder/s, 0,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 40 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U11a_bild_startseite.txt.ps]
+
+ENDE 11.12.2026 10:47:40,17

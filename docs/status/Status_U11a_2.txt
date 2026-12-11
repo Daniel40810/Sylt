@@ -1,0 +1,11 @@
+Status_U11a_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht am_kliff -Sekunden 40 -Aufnahme 25 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_startseite.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U11a_bild_startseite.txt" -Weitere "--startseite"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht sandfegen -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_sand_ohne_naesse.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U11a_bild_sand_ohne_naesse.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht am_kliff -Sekunden 225 -Aufnahme 50 -Serie "95,140,185" -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_regie_sommerabend.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U11a_bild_regie_sommerabend.txt" -Weitere "--regie sommerabend"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht am_kliff -Sekunden 225 -Aufnahme 50 -Serie "95,140,185" -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_regie_oktober.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U11a_bild_regie_oktober.txt" -Weitere "--regie oktober"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario seenebel -Ansicht am_kliff -Sekunden 225 -Aufnahme 50 -Serie "95,140,185" -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U11a_regie_wetter.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U11a_bild_regie_wetter.txt" -Weitere "--regie wetter"

@@ -1,0 +1,14 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – Sylt Werkbuch 2, U10: „Ein Nebelmorgen im Herbst“ aus
+# com.dan.weather.Scenario, für Sylt angepasst: Beginn 12:00 UTC (Beginn des Archivs), die ersten Schritte kürzer [G].
+# Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Kampen (Sylt)
+# Jahreszeit: HERBST
+# Quelle: APP
+Szenario: Ein Nebelmorgen im Herbst
+Beginn: 12:00
+Zeitraffer: 240
+Schritt: 1.5 | NEBEL | Nebel vor Tag, windstill | WIND=0.6 DIRECTION=160 GUST=0.05 COVER=0.5 VISIBILITY=10 FOG=0.9 PRESSURE=1026 TEMPERATURE=5 HUMIDITY=99 | Hochburg
+Schritt: 1.25 | NEBEL | Sonnenaufgang im Nebel | WIND=0.8 FOG=0.85 TEMPERATURE=5.5 HUMIDITY=99 | Hochburg
+Schritt: 1.5 | NEBEL | Der Nebel steigt | WIND=1.4 FOG=0.6 TEMPERATURE=8 HUMIDITY=96 | Hochburg
+Schritt: 1.25 | KLAR | Nebelfetzen über dem Wasser | WIND=2.2 COVER=1 FOG=0.22 TEMPERATURE=10 HUMIDITY=88 | Vom Noor
+Schritt: 4.5 | KLAR | Ein klarer Herbsttag | WIND=3 COVER=2 VISIBILITY=30 FOG=0 TEMPERATURE=13 HUMIDITY=75 | Vom Noor

@@ -1,0 +1,19 @@
+Status_U10a_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht sandfegen -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_sand_sommer.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_sand_sommer.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver -Ansicht sandfegen -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_sand_xaver.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_sand_xaver.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario seenebel -Ansicht am_kliff -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_seenebel.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_seenebel.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario nebelmorgen -Ansicht leuchtturm -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_nebelmorgen.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_nebelmorgen.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario gewitter -Ansicht spuelsaum -Sekunden 75 -Aufnahme 65 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_gewitter.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_gewitter.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario landregen -Ansicht kliffkante -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_landregen.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_landregen.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario hagel -Ansicht am_kliff -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_hagel.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_hagel.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario schneesturm -Ansicht uwe_duene -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_schneesturm.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_schneesturm.txt"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario wintertag -Ansicht kliffkante -Sekunden 60 -Aufnahme 50 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_wintertag.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_wintertag.txt"

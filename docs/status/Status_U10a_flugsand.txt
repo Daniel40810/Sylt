@@ -1,0 +1,7 @@
+
+>javac --release 21 -encoding UTF-8 -nowarn -cp "lib\Renderer.jar;lib\lwjgl\*" -d tools\klassen tools\U6Flugsand.java
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx16g -cp "tools\klassen;lib\Renderer.jar;lib\lwjgl\*" U6Flugsand --gebiet daten\gebiet --archive daten\_u4\archiv_sommer --vorlauf 0
+U6 archiv_sommer: 2026-07-20T12:00:00Z bis 2026-07-21T00:00:00Z, 145 Stände; Hinweise: keine
+U6 archiv_sommer fertig in 0,1 min: Abtrag 431105,1, Auftrag 431105,1, ausgeflogen 0,0, ins Wasser 75634,4 (Einheiten von Aeolian); Boden −265 / +265 m³ ; Bilanz 2,390e-07
+Alles in Ordnung.

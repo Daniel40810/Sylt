@@ -1,0 +1,17 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx16g -cp "tools\klassen;lib\Renderer.jar;lib\lwjgl\*" U6Flugsand --gebiet daten\gebiet --archive daten\_u4\archiv_sommer
+Fehler: Beim Laden der Klasse U6Flugsand ist ein LinkageError aufgetreten
+	java.lang.UnsupportedClassVersionError: U6Flugsand has been compiled by a more recent version of the Java Runtime (class file version 66.0), this version of the Java Runtime only recognizes class file versions up to 65.0
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx16g -cp "tools\klassen;lib\Renderer.jar;lib\lwjgl\*" U6Flugsand --gebiet daten\gebiet --archive daten\_u4\archiv_sommer
+U6 archiv_sommer: 2026-07-20T12:00:00Z bis 2026-07-21T00:00:00Z, 145 Stände; Hinweise: keine
+U6 daten\_u4\archiv_sommer FEHLT: java.lang.IllegalStateException: Archivspeiser: der Vorlauf braucht einen ganzen Tag im Archiv, es hält 43200.0 s
+java.lang.IllegalStateException: Archivspeiser: der Vorlauf braucht einen ganzen Tag im Archiv, es hält 43200.0 s
+	at com.dan.lauf.Archivspeiser.archivzeit(Archivspeiser.java:69)
+	at com.dan.lauf.Archivspeiser.lege(Archivspeiser.java:78)
+	at com.dan.lauf.Archivspeiser.schritt(Archivspeiser.java:75)
+	at com.dan.core.takt.Takt.schritt(Takt.java:118)
+	at com.dan.core.takt.Takt.bis(Takt.java:143)
+	at com.dan.lauf.Nachlauf.rechne(Nachlauf.java:197)
+	at U6Flugsand.main(U6Flugsand.java:32)
+1 Archive mit Fehler.

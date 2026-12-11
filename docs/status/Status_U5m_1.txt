@@ -1,28 +1,28 @@
 Status_U5m_1
 
 >call "C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\tools\bauen.cmd" "C:\Users\Dan40810\Documents\NetBeansProjects"
-[ 1:10:12,10] Renderer bauen ...
+[10:11:10,15] Renderer bauen ...
     [javac] Hinweis: Einige Eingabedateien verwenden nicht gepr?fte oder unsichere Vorg?nge.
     [javac] Hinweis: Wiederholen Sie die Kompilierung mit -Xlint:unchecked, um Details zu erhalten.
 
 BUILD SUCCESSFUL
-Total time: 3 minutes 46 seconds
-[ 1:13:58,79] Steuerhaus bauen ...
+Total time: 3 minutes 27 seconds
+[10:14:38,41] Steuerhaus bauen ...
     [javac] Hinweis: Einige Eingabedateien verwenden nicht gepr?fte oder unsichere Vorg?nge.
     [javac] Hinweis: Wiederholen Sie die Kompilierung mit -Xlint:unchecked, um Details zu erhalten.
 
 BUILD SUCCESSFUL
 Total time: 14 seconds
-[ 1:14:15,21] HalligHooge bauen ...
+[10:14:54,69] HalligHooge bauen ...
 
 BUILD SUCCESSFUL
-Total time: 14 seconds
-[ 1:14:30,12] Abbild und Verknuepfung ...
-[ 1:14:30,35] 1 Abbild 2.8.1 ...
-[ 1:14:40,63] 2 Verknuepfung auf dem Desktop ...
-[ 1:14:41,26] Fertig: C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\dist\abbild\HalligHooge\HalligHooge.exe
+Total time: 13 seconds
+[10:15:08,93] Abbild und Verknuepfung ...
+[10:15:09,13] 1 Abbild 2.8.1 ...
+[10:15:19,51] 2 Verknuepfung auf dem Desktop ...
+[10:15:20,11] Fertig: C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\dist\abbild\HalligHooge\HalligHooge.exe
            Verknuepfung "HalligHooge" auf dem Desktop.
-[ 1:14:41,26] Fertig: C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\dist\HalligHooge.jar und dist\abbild\HalligHooge\HalligHooge.exe
+[10:15:20,12] Fertig: C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\dist\HalligHooge.jar und dist\abbild\HalligHooge\HalligHooge.exe
 
 >call "ant" -f build.xml jars jar
 Buildfile: C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\build.xml
@@ -30,7 +30,7 @@ Buildfile: C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\build.xml
 jars:
      [copy] Copying 1 file to C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\lib
      [copy] Copying 1 file to C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\lib
-     [echo] lib/Renderer.jar 0a715ea61256786ce2dd10dcaf61421c, lib/Steuerhaus.jar a16eb11753df1caf1c1a9349bb221e6f
+     [echo] lib/Renderer.jar 9feb9dfc0ebeea5bc894974f121b9b36, lib/Steuerhaus.jar 469f204f09cbd843155e59382a72aff3
 
 -pre-init:
 
@@ -151,7 +151,7 @@ deps-jar:
 -compile-depend:
 
 -do-compile:
-     [copy] Copying 2 files to C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\build\classes
+     [copy] Copying 1 file to C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\build\classes
 
 check-packages:
      [exec] check-packages: Renderer.jar mit 82 Packages (Quelle: Projekt Renderer)
@@ -242,4 +242,4 @@ deploy:
 jar:
 
 BUILD SUCCESSFUL
-Total time: 6 seconds
+Total time: 5 seconds

@@ -3,7 +3,7 @@
 
 app.titel          = Sylt
 app.unterzeile     = Rotes Kliff bei Kampen – das Projekt der Brandung
-app.version        = 2.0-U4
+app.version        = 2.0
 app.logo           = HARBOR
 app.icon           = Sylt.png
 app.szenen         = Sylt.szenen
@@ -45,12 +45,50 @@ quelle.9  = Küste und Szene: © OpenStreetMap-Mitwirkende (ODbL 1.0); Natural E
 # Die Türme (U9), Treppe und Bohlenweg (U9) zeigen bis zu ihrer Stufe nur Gelände, Wasser und Himmel (F42 A).
 katalog.szenarien.1 = Sommer: sommerabend, live
 katalog.szenarien.2 = Sturm: oktober, xaver
+katalog.szenarien.3 = Wetter: seenebel, nebelmorgen, gewitter, landregen, hagel, schneesturm, wintertag
 
 # Vorschaubilder (seit U4): die Szenarien zu ihrer Zeit
 vorschau.szenario.sommerabend = 2026-07-20T19:00:00Z
 vorschau.szenario.oktober     = 2026-10-25T15:00:00Z
 vorschau.szenario.xaver       = 2013-12-05T13:00:00Z
-katalog.ansichten.1 = Kliff: am_kliff, treppe, kliffkante
-katalog.ansichten.2 = Strand: spuelsaum, bohlenweg
+vorschau.szenario.seenebel    = 2026-07-20T14:30:00Z      # seit U10: die Wetterlagen
+vorschau.szenario.nebelmorgen = 2026-07-20T12:45:00Z
+vorschau.szenario.gewitter    = 2026-07-20T13:45:00Z
+vorschau.szenario.landregen   = 2026-07-20T14:00:00Z
+vorschau.szenario.hagel       = 2026-07-20T13:25:00Z
+vorschau.szenario.schneesturm = 2026-07-20T17:30:00Z
+vorschau.szenario.wintertag   = 2026-07-20T16:00:00Z
+vorschau.ansicht.abbruchstelle = xaver 2013-12-05T14:00:00Z
+vorschau.ansicht.sandfegen     = sommerabend 2026-07-20T15:00:00Z
+katalog.ansichten.1 = Kliff: am_kliff, abbruchstelle, treppe, kliffkante
+katalog.ansichten.2 = Strand: spuelsaum, sandfegen, bohlenweg
 katalog.ansichten.3 = Türme und Dünen: quermarkenfeuer, leuchtturm, uwe_duene
 katalog.ansichten.4 = Überblick: vogelauge
+
+# Regie (seit U8d): Regiebücher (Menü Regie › Regiebuch im Kino); „Die Sturmflut“ folgt Xaver am Kliff
+regie.1          = regie/sturmflut.regie
+regie.2          = regie/sommerabend.regie             # seit U11
+regie.3          = regie/oktober.regie
+regie.4          = regie/wetter.regie
+regie.5          = regie/sylt.regie                    # seit U12: alle vier hintereinander (Dauerlauf)
+app.lesezeichen  = Sylt.lesezeichen
+
+# Chronik der Abbrüche (seit U8d): Menü Labor; aus den Kliffgeschichten der Archive (KliffLauf). Blick von See: Abstand vor dem
+# Fuß und Höhe des Auges über NHN [G]
+abbrueche.name     = Chronik der Abbrüche
+abbrueche.abstand  = 90
+abbrueche.auge     = 6
+
+# Startseite und Atlas (seit U11, wie HalligHooge X1): den Atlas rechnet einmal
+#   java -jar dist\Sylt.jar --manifest src\szenen\Sylt.steuerhaus --atlas   (Gebiet und Archive)
+# danach liest die Startseite nur noch src\szenen\atlas\ und die Texte in Sylt.atlas.
+app.startseite = an
+atlas.texte    = Sylt.atlas
+atlas.karte    = 453000 6084000 461000 6094000
+atlas.zelle    = 2.5
+atlas.blick    = 457000 6089500 5000
+atlas.ebene.1  = niedrig; Niedrigwasser; sommerabend; 2026-07-20T23:50:00Z   # der Sommerabend endet vor dem Niedrigwasser
+atlas.ebene.2  = hoch; Hochwasser; sommerabend; hoch
+atlas.ebene.3  = sturmflut; Xaver im Scheitel; xaver; scheitel
+atlas.sturm    = xaver
+atlas.ruhig    = sommerabend

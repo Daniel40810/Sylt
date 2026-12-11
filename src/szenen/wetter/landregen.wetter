@@ -1,0 +1,13 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – Sylt Werkbuch 2, U10: „Landregen“ aus
+# com.dan.weather.Scenario, für Sylt angepasst: Beginn 12:00 UTC (Beginn des Archivs), die ersten Schritte kürzer [G].
+# Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Kampen (Sylt)
+# Jahreszeit: SOMMER
+# Quelle: APP
+Szenario: Landregen
+Beginn: 12:00
+Zeitraffer: 270
+Schritt: 0.75 | AUFZIEHEND | Der Himmel zieht zu | WIND=6 DIRECTION=220 COVER=6 HIGH=0.6 | Aussen1
+Schritt: 10 | FRONT | Landregen | WIND=9 COVER=8 CLOUD=3 RAIN=2.5 VISIBILITY=10 | Aussen1
+Schritt: 3 | FRONT | Nieselregen | WIND=7 CLOUD=2 RAIN=0.25 VISIBILITY=6 | Aussen1
+Schritt: 3 | ABKLINGEND | Es hört auf zu regnen | COVER=6 CLOUD=1 RAIN=0 | Aussen1

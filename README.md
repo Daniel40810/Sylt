@@ -2,7 +2,7 @@
 
 Der Weststrand von Sylt zwischen Wenningstedt und Kampen als 3D-Echtzeitszene in Java 21 und OpenGL 4.3: die Brandung über Riff und Rinnen, Auflauf und Rücklauf auf nassem Sand, Flugsand über Strand und Dünen, das Rote Kliff mit seinen Schichten, das Quermarkenfeuer und der Kampener Leuchtturm – vom stillen Sommerabend bis zur Sturmflut, in der das Kliff abbricht. Gelände, Kante und Häuser kommen aus den amtlichen Daten (DGM1, DOP20, LOD2), die Wellen, der Sand und der Bruch werden gerechnet. Fortsetzung von Brocken („Projekt der Luft“), mit den Packages aus `lib/Renderer.jar`; neu entstanden sind `surf` (die Brandung) und `dune` (Flugsand und Dünen), erweitert wurden `cliff`, `fracture`, `reed`, `flock` und `soundscape`, geholt wurde `beacon` aus Lighthouse.
 
-**Stand: v1.0, Phase 19 von 19 abgeschlossen** (28.10.2026). Plan, Fortschritt und der Abschluss mit den offenen Punkten stehen im Artefakt „Sylt Werkbuch“.
+**Stand: v2.0 (Sylt 2, Dezember 2026)** auf dem neuen Kern – siehe [Sylt 2](#sylt-2-v20-dezember-2026). Sylt klassisch: v1.0, Phase 19 von 19 abgeschlossen (28.10.2026); Plan und Abschluss im Artefakt „Sylt Werkbuch“. Die folgenden Abschnitte ab „Was die Szene kann“ beschreiben Sylt klassisch.
 
 [![Abend am Kliff](docs/bilder/Abend_am_Kliff.png)](docs/video/Sylt_Vorschau.mp4)
 
@@ -20,6 +20,30 @@ Der Weststrand von Sylt zwischen Wenningstedt und Kampen als 3D-Echtzeitszene in
 | **Wetter** – neun Lagen der Deutschen Bucht, Gewitter mit Fang an den Türmen, Regen in Vorhängen. | **Seenebel** – Nebel und Seerauch aus `fog`, die Leuchtfeuer streuen darin. |
 
 Die Bilder rechnet `ant vorschaubilder` (Stufe Hoch, Full HD, ohne HUD), das Video `python3 tools/vorschau/vorschau.py` aus deren Bildfolgen und den Hörproben.
+
+## Sylt 2 (v2.0, Dezember 2026)
+
+Sylt 2 ist dieselbe Szene auf dem neuen Kern: Vulkan-Renderer aus `lib/Renderer.jar` (wie HalligHooge) und die Oberfläche
+des Steuerhauses. Sylt klassisch (v1.0, OpenGL) bleibt daneben startbar (`Sylt_klassisch.bat`, Ant-Ziel `klassisch`). Plan und
+Stand stehen im Werkbuch `docs/claude/SYLT_WERKBUCH_2.md`.
+
+**Starten:** `Sylt.bat`, oder `java -jar dist\Sylt.jar` (Java 21); als Abbild mit eigener Laufzeit `tools\abbild.cmd`
+(legt `dist\abbild\Sylt\Sylt.exe` und die Verknüpfung „Sylt 2“ auf dem Desktop an). Beim Start zeigt die Startseite den Atlas
+der Küste mit Tafeln zu Rotem Kliff, Kampener Leuchtturm, Quermarkenfeuer und Uwe-Düne; die Kacheln führen in die Szenen.
+
+**Szenarien** (`src/szenen/Sylt.szenen`): Sommerabend am Roten Kliff (20.07.2026), Sturmflut 25./26.10.2026, Sturmflut Xaver
+(5./6.12.2013) – jeweils aus einem abgelegten Lauf (Tide, Strömung, Seegang, Atmosphäre und Flugsand) – dazu sieben Wetterlagen
+über dem Sommertag (Seenebel, Nebelmorgen, Gewitter, Landregen, Hagel, Schneesturm, Wintertag) und „live“.
+
+**Das Kliff:** Die Geschichte des Kliffs rechnet ein Nachlauf über das Archiv (`physics.kliff`, `KliffLauf`): Kehle aus Pegel
+und Auflauf, Abbruch mit `fracture`, Sturzkegel, Sandbilanz. Die App spielt sie ab: Gelände und Wand ändern sich zur Modellzeit,
+ein Abbruch poltert. Labor › Chronik der Abbrüche (Strg+Umschalt+K) listet alle Abbrüche und springt zur Stelle.
+
+**Regie:** fünf Regiebücher (Regie › Regiebuch im Kino): Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter
+über dem Kliff und alle vier hintereinander; sechs Lesezeichen.
+
+**Daten:** Gebiet und Archive liegen in `daten\` (Ort einstellbar: Datei › Ort der Daten). Sylt 2 schreibt nicht in die
+Datenbank; das Schema SYLT gehört zu Sylt klassisch.
 
 ## Was die Szene kann
 

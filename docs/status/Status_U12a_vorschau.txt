@@ -1,0 +1,46 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --vorschau
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Vorschau szenario_sommerabend                 Sommerabend am Roten Kliff, 20.07.2026, Am Kliff, Wetter Sommerabend am Roten Kliff: klar, Bft 5 (Böen 10 m/s), trocken, Sicht 30 km, 19 °C in 4,6 s
+  Vorschau ansicht_am_kliff                     Sommerabend am Roten Kliff, 20.07.2026, Am Kliff in 1,0 s
+  Vorschau ansicht_treppe                       Sommerabend am Roten Kliff, 20.07.2026, Treppe in 0,8 s
+  Vorschau ansicht_kliffkante                   Sommerabend am Roten Kliff, 20.07.2026, Kliffkante in 0,8 s
+  Vorschau ansicht_spuelsaum                    Sommerabend am Roten Kliff, 20.07.2026, Spülsaum in 0,7 s
+  Vorschau ansicht_quermarkenfeuer              Sommerabend am Roten Kliff, 20.07.2026, Quermarkenfeuer in 0,8 s
+  Vorschau ansicht_leuchtturm                   Sommerabend am Roten Kliff, 20.07.2026, Kampener Leuchtturm in 0,9 s
+  Vorschau ansicht_uwe_duene                    Sommerabend am Roten Kliff, 20.07.2026, Uwe-Düne in 0,7 s
+  Vorschau ansicht_bohlenweg                    Sommerabend am Roten Kliff, 20.07.2026, Bohlenweg in 0,7 s
+  Vorschau ansicht_vogelauge                    Sommerabend am Roten Kliff, 20.07.2026, Vogelauge in 0,8 s
+  Vorschau ansicht_sandfegen                    Sommerabend am Roten Kliff, 20.07.2026, Sandfegen am Strand in 0,8 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 302 der Änderung, 70 Abbrüche mit 426 Stücken (45.612 Scheitel)
+  Vorschau szenario_oktober                     Sturmflut, 25./26.10.2026, Am Kliff, Wetter freie Regie: Sturm, Bft 7 (Böen 14 m/s), Regen 6,0 mm/h, Sicht 6 km, 12 °C in 2,8 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  Vorschau szenario_xaver                       Sturmflut Xaver, 5./6.12.2013, Am Kliff, Wetter freie Regie: Orkan, Bft 9 (Böen 23 m/s), Regen 8,0 mm/h, Sicht 3 km, 8 °C in 2,4 s
+  Vorschau ansicht_abbruchstelle                Sturmflut Xaver, 5./6.12.2013, Abbruchstelle in 0,6 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Vorschau szenario_seenebel                    Seenebel am Roten Kliff, Am Kliff, Wetter Ein Nebeltag: Seenebel, Bft 2 (Böen 2 m/s), trocken, Sicht 365 m, 15 °C in 2,6 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Vorschau szenario_nebelmorgen                 Nebelmorgen im Herbst, Kampener Leuchtturm, Wetter Ein Nebelmorgen im Herbst: Seenebel, Bft 1 (Böen 1 m/s), trocken, Sicht 127 m, 8 °C in 2,6 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Vorschau szenario_gewitter                    Gewitter über dem Roten Kliff, Spülsaum, Wetter Ein Gewitter über dem Roten Kliff: Gewitter, Bft 6 (Böen 12 m/s), Graupel, Regen 14,2 mm/h, Sicht 8 km, 24 °C in 2,6 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Vorschau szenario_landregen                   Landregen, Kliffkante, Wetter Landregen: Front, Bft 5 (Böen 8 m/s), Regen 2,5 mm/h, Sicht 12 km, 14 °C in 2,5 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Vorschau szenario_hagel                       Hagelschauer, Am Kliff, Wetter Ein Hagelschauer: Hagelschauer, Bft 4 (Böen 7 m/s), Graupel, Regen 1,8 mm/h, Sicht 16 km, 26 °C in 2,5 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Vorschau szenario_schneesturm                 Schneesturm über Kampen, Uwe-Düne, Wetter Ein Schneesturm: Schneesturm, Bft 7 (Böen 16 m/s), Schnee 3,3 cm/h, Sicht 819 m, -3 °C in 2,7 s
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Vorschau szenario_wintertag                   Ein Wintertag, Kliffkante, Wetter Ein Wintertag: Schneefall, Bft 2 (Böen 3 m/s), Schnee 0,5 cm/h, Sicht 9 km, -2 °C in 2,6 s
+Vorschau: 21 Bilder in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\src\szenen\vorschau, 0 Fehler, 0,8 min

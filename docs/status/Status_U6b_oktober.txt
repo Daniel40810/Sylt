@@ -1,0 +1,9 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx16g -cp "tools\klassen;lib\Renderer.jar;lib\lwjgl\*" U6Flugsand --gebiet daten\gebiet --archive daten\_u4\archiv_oktober
+Fehler: Beim Laden der Klasse U6Flugsand ist ein LinkageError aufgetreten
+	java.lang.UnsupportedClassVersionError: U6Flugsand has been compiled by a more recent version of the Java Runtime (class file version 66.0), this version of the Java Runtime only recognizes class file versions up to 65.0
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx16g -cp "tools\klassen;lib\Renderer.jar;lib\lwjgl\*" U6Flugsand --gebiet daten\gebiet --archive daten\_u4\archiv_oktober
+U6 archiv_oktober: 2026-10-25T06:00:00Z bis 2026-10-26T18:00:00Z, 433 Stände; Hinweise: keine
+U6 archiv_oktober fertig in 0,3 min: Abtrag 2035885,5, Auftrag 2035092,6, ausgeflogen 793,0, ins Wasser 24875,4 (Einheiten von Aeolian); Boden −1183 / +1183 m³ ; Bilanz -2,488e+04
+Alles in Ordnung.

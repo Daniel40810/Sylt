@@ -1,0 +1,3 @@
+﻿Probe spuelsaum (gewitter, 75 s, Aufnahme nach 65 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U10a_bild_gewitter.properties" --sekunden 75
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U10a_gewitter.png
+Exit der App: 2

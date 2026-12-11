@@ -1,0 +1,7 @@
+﻿Probe am_kliff (sommerabend, 780 s, Aufnahme nach 60 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U12a_bild_dauer.properties" --sekunden 780 --regie sylt
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U12a_dauer.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U12a_dauer_240.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U12a_dauer_420.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U12a_dauer_600.png
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U12a_dauer_760.png
+Exit der App: 2

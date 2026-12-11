@@ -1,0 +1,30 @@
+# Sylt 2 · Regiebuch „Die Sturmflut“ (Sylt Werkbuch 2, U8d). Zeiten in MEZ. Zahlen aus dem Lauf U8a (Pegel Kampen im Modell) und
+# der Kliffgeschichte (KliffLauf, archiv_xaver/kliff/kliff.txt): erste Abbrüche 05.12. 13:25, die meisten in der zweiten Flut
+# 06.12. 04–07 Uhr (rund 6 300 m³), zusammen 207 Abbrüche mit 18 300 m³. Die Abbrüche sind gerechnet, nicht beobachtet; die
+# Stücke fallen im Modell kaum (Werkbuch U8c, zum Nivellieren F76). Gestaltet [G]: Abfolge, Blicke, Wortlaut.
+Regiebuch: Die Sturmflut
+Beschreibung: Orkantief Xaver am Roten Kliff: die Brandung läuft auf, höhlt den Fuß aus, und in der Nacht bricht das Kliff
+Länge: 3:00
+0:00 szenario xaver
+0:00 zeit 05.12.2013 12:00 | 5. Dezember 2013, 12:00 – Orkantief Xaver. Am Pegel Kampen +1,8 m NHN, Wind 20 m/s: Die Brandung läuft gegen das Rote Kliff
+0:00 raffer 300
+0:00 einblendung aus
+0:00 ansicht spuelsaum
+0:12 ansicht am_kliff | Der Auflauf der Brecher reicht über den Fuß – das Wasser höhlt die Kehle aus
+0:24 ansicht abbruchstelle | 13:30: Am Fuß lösen sich die ersten Stücke
+0:24 raffer 180
+0:30 sage Die Kehle frisst sich in den Geschiebelehm, der Überhang darüber bricht nach
+0:42 warte pegel > 3,2 | Scheitel am Nachmittag: im Modell +3,29 m NHN am Pegel Kampen
+0:50 ansicht kliffkante | Oben an der Kante peitscht der Orkan über die Heide
+1:05 zeit 06.12.2013 04:00 | 6. Dezember, 04:00 – die zweite Flut in der Nacht, +3,0 m NHN
+1:05 raffer 300
+1:05 ansicht abbruchstelle
+1:15 sage Zwischen 4 und 7 Uhr brechen im Modell über 6 000 m³ aus dem Kliff
+1:40 zeit 06.12.2013 09:30 | Der Morgen danach, 09:30, Pegel +1,6 m NHN: Am Fuß liegt der Schutt
+1:40 raffer 60
+1:40 ansicht am_kliff
+2:00 ansicht abbruchstelle | Gebrochen ist der Fuß – die Kante oben weicht kaum zurück
+2:20 ansicht vogelauge
+2:30 einblendung uhr
+2:35 sage Xaver am Roten Kliff, im Modell: 207 Abbrüche, 18 300 m³ Kliff, 23 800 m³ Schutt am Fuß
+3:00 einblendung aus

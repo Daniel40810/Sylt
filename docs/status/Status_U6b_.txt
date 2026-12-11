@@ -1,0 +1,24 @@
+Lauf U6b (Sylt 2: physics.kliff, Kliffgeschichte), gestartet 11.12.2026 10:15:50,49
+[11.12.2026 10:15:50,49] Start  1 javac U6Flugsand
+[11.12.2026 10:15:51,47] Ende   1 javac U6Flugsand  - Exit 0
+[11.12.2026 10:15:51,47] Start  2 Flugsand Xaver
+[11.12.2026 10:16:12,66] Ende   2 Flugsand Xaver  - Exit 0
+[11.12.2026 10:16:12,66] Start  3 Flugsand Oktober
+[11.12.2026 10:16:34,49] Ende   3 Flugsand Oktober  - Exit 0
+[11.12.2026 10:16:34,50] Start  4 Flugsand Sommerabend
+[11.12.2026 10:16:40,28] Ende   4 Flugsand Sommerabend  - Exit 1
+--- Ergebnisse
+[Status_U6b_xaver]
+U6 archiv_xaver: 2013-12-05T06:00:00Z bis 2013-12-06T18:00:00Z, 433 Stände; Hinweise: keine
+U6 archiv_xaver fertig in 0,3 min: Abtrag 15015074,8, Auftrag 15009029,9, ausgeflogen 6044,9, ins Wasser 9215,7 (Einheiten von Aeolian); Boden −8355 / +8361 m³ ; Bilanz -9,216e+03
+Alles in Ordnung.
+[Status_U6b_oktober]
+U6 archiv_oktober: 2026-10-25T06:00:00Z bis 2026-10-26T18:00:00Z, 433 Stände; Hinweise: keine
+U6 archiv_oktober fertig in 0,3 min: Abtrag 2035885,5, Auftrag 2035092,6, ausgeflogen 793,0, ins Wasser 24875,4 (Einheiten von Aeolian); Boden −1183 / +1183 m³ ; Bilanz -2,488e+04
+Alles in Ordnung.
+[Status_U6b_sommer]
+U6 archiv_sommer: 2026-07-20T12:00:00Z bis 2026-07-21T00:00:00Z, 145 Stände; Hinweise: keine
+U6 daten\_u4\archiv_sommer FEHLT: java.lang.IllegalStateException: Archivspeiser: der Vorlauf braucht einen ganzen Tag im Archiv, es hält 43200.0 s
+java.lang.IllegalStateException: Archivspeiser: der Vorlauf braucht einen ganzen Tag im Archiv, es hält 43200.0 s
+
+ENDE 11.12.2026 10:16:40,39

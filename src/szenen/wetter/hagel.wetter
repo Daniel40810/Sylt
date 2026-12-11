@@ -1,0 +1,15 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – Sylt Werkbuch 2, U10: „Ein Hagelschauer“ aus
+# com.dan.weather.Scenario, für Sylt angepasst: Beginn 12:00 UTC (Beginn des Archivs), die ersten Schritte kürzer [G].
+# Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Kampen (Sylt)
+# Jahreszeit: SOMMER
+# Quelle: APP
+Szenario: Ein Hagelschauer
+Beginn: 12:00
+Zeitraffer: 80
+Schritt: 0.5 | KLAR | Schwüler Nachmittag | WIND=3 DIRECTION=200 COVER=2 CLOUD=0 TEMPERATURE=24 HUMIDITY=68 | Aussen1
+Schritt: 0.75 | AUFZIEHEND | Ein Gewitterturm wächst | WIND=5 COVER=5 CLOUD=4 TEMPERATURE=23 | Drohne
+Schritt: 0.25 | HAGELSCHAUER | Die Böenwalze kommt | WIND=16 DIRECTION=260 RAIN=4 TEMPERATURE=19 THUNDER=1 HAIL=0.2 | Aussen1
+Schritt: 0.4 | HAGELSCHAUER | Hagel prasselt | RAIN=20 VISIBILITY=1.5 TEMPERATURE=15 THUNDER=2 HAIL=0.9 | Aussen1
+Schritt: 0.6 | GEWITTER | Starkregen mit Gewitter | RAIN=12 TEMPERATURE=15 THUNDER=3 HAIL=0.1 | Aussen1
+Schritt: 1.75 | AUFKLAREND | Es klart auf, der Boden dampft | COVER=3 RAIN=0 TEMPERATURE=17 HUMIDITY=92 THUNDER=0 HAIL=0 | Aussen1

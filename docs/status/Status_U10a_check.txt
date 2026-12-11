@@ -1,0 +1,15 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -cp "lib\Renderer.jar;lib\lwjgl\*" com.dan.lauf.demo.KliffspielCheck daten\_u4\archiv_xaver
+  ok     Geschichte lesbar: Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)  [ja]
+  ok     Raster ändert sich über die Zeit: 356 Stände mit Änderung  [> 0]
+  ok     Korrektur am Ende: Abbruch (−) und Kegel (+): -7,31 bis +0,20 m  [< −0,5 und > +0,2 m]
+  ok     außerhalb des Rechtecks 0: 0.0  [0]
+  ok     zurück vor den ersten Stand: keine Änderung: 0.0  [0]
+Kliff: Abbruch 273 spielt (97 Stücke, 90,0 s)
+  ok     Abbruch spielt, wenn die Uhr über seine Zeit läuft: Nr. 273, 97 Stücke  [spielt]
+Kliff: Abbruch 273 nach 1,0 s: 0 Stücke im Bild
+  ok     Lagen der Stücke: Drehung orthonormal: 12635 Lagen, Fehler 4,4e-16  [< 1e-4]
+  ok     Stücke am Kliff (UTM, NHN): O 457073, N 6090443, 3,9 m  [im Kliff]
+  ok     die Stücke fallen: 1,9 m tiefer, 13,3 m weit  [> 0,5 m]
+  ok     nach dem Abbruch keine Stücke mehr: keine  [keine]
+Alles in Ordnung.

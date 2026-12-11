@@ -1,0 +1,107 @@
+Lauf U10a (Sylt 2: physics.kliff, Kliffgeschichte), gestartet 11.12.2026 10:19:14,00
+[11.12.2026 10:19:14,00] Start  0a Sylt schliessen
+[11.12.2026 10:19:15,46] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026 10:19:15,47] Start  0b HalligHooge schliessen
+[11.12.2026 10:19:18,90] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026 10:19:18,91] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[11.12.2026 10:22:08,92] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[11.12.2026 10:22:08,93] Start  1b ant jars und ant jar (Sylt)
+[11.12.2026 10:22:12,56] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 85030334 Bytes  11.12.2026 10:22
+[11.12.2026 10:22:12,57] Start  2a javac U6Flugsand
+[11.12.2026 10:22:13,59] Ende   2a javac U6Flugsand  - Exit 0
+[11.12.2026 10:22:13,60] Start  2b Flugsand Sommerabend
+[11.12.2026 10:22:21,51] Ende   2b Flugsand Sommerabend  - Exit 0
+[11.12.2026 10:22:21,51] Start  2c KliffspielCheck Xaver
+[11.12.2026 10:22:22,29] Ende   2c KliffspielCheck Xaver  - Exit 0
+[11.12.2026 10:22:22,30] Start  3 App sommerabend, sand_sommer
+[11.12.2026 10:23:28,95] Ende   3 App sommerabend, sand_sommer  - Exit 2
+[11.12.2026 10:23:28,96] Start  3 App xaver, sand_xaver
+[11.12.2026 10:24:34,82] Ende   3 App xaver, sand_xaver  - Exit 2
+[11.12.2026 10:24:34,84] Start  3 App seenebel, seenebel
+[11.12.2026 10:25:40,66] Ende   3 App seenebel, seenebel  - Exit 2
+[11.12.2026 10:25:40,67] Start  3 App nebelmorgen, nebelmorgen
+[11.12.2026 10:26:47,14] Ende   3 App nebelmorgen, nebelmorgen  - Exit 2
+[11.12.2026 10:26:47,14] Start  3 App gewitter, gewitter
+[11.12.2026 10:28:07,80] Ende   3 App gewitter, gewitter  - Exit 2
+[11.12.2026 10:28:07,81] Start  3 App landregen, landregen
+[11.12.2026 10:29:13,81] Ende   3 App landregen, landregen  - Exit 2
+[11.12.2026 10:29:13,82] Start  3 App hagel, hagel
+[11.12.2026 10:30:20,76] Ende   3 App hagel, hagel  - Exit 0
+[11.12.2026 10:30:20,77] Start  3 App schneesturm, schneesturm
+[11.12.2026 10:31:26,67] Ende   3 App schneesturm, schneesturm  - Exit 2
+[11.12.2026 10:31:26,69] Start  3 App wintertag, wintertag
+[11.12.2026 10:32:33,63] Ende   3 App wintertag, wintertag  - Exit 2
+--- Ergebnisse
+[Status_U10a_flugsand]
+U6 archiv_sommer: 2026-07-20T12:00:00Z bis 2026-07-21T00:00:00Z, 145 Stände; Hinweise: keine
+U6 archiv_sommer fertig in 0,1 min: Abtrag 431105,1, Auftrag 431105,1, ausgeflogen 0,0, ins Wasser 75634,4 (Einheiten von Aeolian); Boden −265 / +265 m³ ; Bilanz 2,390e-07
+Alles in Ordnung.
+[Status_U10a_check]
+  ok     Geschichte lesbar: Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)  [ja]
+  ok     Raster ändert sich über die Zeit: 356 Stände mit Änderung  [> 0]
+  ok     Korrektur am Ende: Abbruch (−) und Kegel (+): -7,31 bis +0,20 m  [< −0,5 und > +0,2 m]
+  ok     außerhalb des Rechtecks 0: 0.0  [0]
+  ok     zurück vor den ersten Stand: keine Änderung: 0.0  [0]
+Kliff: Abbruch 273 spielt (97 Stücke, 90,0 s)
+  ok     Abbruch spielt, wenn die Uhr über seine Zeit läuft: Nr. 273, 97 Stücke  [spielt]
+Kliff: Abbruch 273 nach 1,0 s: 0 Stücke im Bild
+  ok     Lagen der Stücke: Drehung orthonormal: 12635 Lagen, Fehler 4,4e-16  [< 1e-4]
+  ok     Stücke am Kliff (UTM, NHN): O 457073, N 6090443, 3,9 m  [im Kliff]
+  ok     die Stücke fallen: 1,9 m tiefer, 13,3 m weit  [> 0,5 m]
+  ok     nach dem Abbruch keine Stücke mehr: keine  [keine]
+Alles in Ordnung.
+[Status_U10a_bild_gewitter]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+Bühne:   langes Bild 4,17 s bei 2026-07-20T13:00:00.000072002Z: vorher 0,001 s, zu 0,123 s (Stände 0,065 s, Seegang 0,020 s, Atmos 0,005 s, Flugsand 0,012 s, Rest 0,021 s), Auflagen 0,011 s, Karte 4,031 s; in zu: Lesen 0,04 s (39 Sätze, 9,0 MB, langsamster water.eta Stand 12 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Wetter, Wolken 70,00 ms, Wasser, Himmelslicht 34,40 ms, Wetter, Werte 13,63 ms, Schwimmer, Kopf 10,90 ms
+  FEHLT  Prüfstein 4: Gewitter über dem Roten Kliff, Bild 1890 × 702: 17,0 Bilder/s, 22,6 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 74 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Längstes Bild der Bildschleife: 4,17 s; langes Bild 4,17 s bei 2026-07-20T13:00:00.000072002Z: vorher 0,001 s, zu 0,123 s (Stände 0,065 s, Seegang 0,020 s, Atmos 0,005 s, Flugsand 0,012 s, Rest 0,021 s), Auflagen 0,011 s, Karte 4,031 s; in zu: Lesen 0,04 s (39 Sätze, 9,0 MB, langsamster water.eta Stand 12 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Wetter, Wolken 70,00 ms, Wasser, Himmelslicht 34,40 ms, Wetter, Werte 13,63 ms, Schwimmer, Kopf 10,90 ms
+[Status_U10a_bild_gewitter.txt.ps]
+[Status_U10a_bild_hagel]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+Bühne:   langes Bild 4,57 s bei 2026-07-20T12:00:00.000068903Z: vorher 0,001 s, zu 0,140 s (Stände 0,078 s, Seegang 0,020 s, Atmos 0,005 s, Flugsand 0,014 s, Rest 0,023 s), Auflagen 0,013 s, Karte 4,419 s; in zu: Lesen 0,06 s (39 Sätze, 9,0 MB, langsamster air.u10 Stand 0 0,02 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Wasser, Himmelslicht 39,15 ms, Wetter, Werte 13,62 ms, Schwimmer, Kopf 10,64 ms, Gelände, Sicht der Sonne 9,52 ms
+  ok     Prüfstein 4: Hagelschauer, Bild 1890 × 702: 32,5 Bilder/s, 43,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Längstes Bild der Bildschleife: 4,57 s; langes Bild 4,57 s bei 2026-07-20T12:00:00.000068903Z: vorher 0,001 s, zu 0,140 s (Stände 0,078 s, Seegang 0,020 s, Atmos 0,005 s, Flugsand 0,014 s, Rest 0,023 s), Auflagen 0,013 s, Karte 4,419 s; in zu: Lesen 0,06 s (39 Sätze, 9,0 MB, langsamster air.u10 Stand 0 0,02 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,07 s; Karte danach: Wasser, Himmelslicht 39,15 ms, Wetter, Werte 13,62 ms, Schwimmer, Kopf 10,64 ms, Gelände, Sicht der Sonne 9,52 ms
+[Status_U10a_bild_hagel.txt.ps]
+[Status_U10a_bild_landregen]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+  FEHLT  Prüfstein 4: Landregen, Bild 1890 × 702: 17,3 Bilder/s, 23,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U10a_bild_landregen.txt.ps]
+[Status_U10a_bild_nebelmorgen]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+  FEHLT  Prüfstein 4: Nebelmorgen im Herbst, Bild 1890 × 702: 27,2 Bilder/s, 36,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U10a_bild_nebelmorgen.txt.ps]
+[Status_U10a_bild_sand_sommer]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+  FEHLT  Prüfstein 4: Sommerabend am Roten Kliff, 20.07.2026, Bild 1890 × 702: 29,9 Bilder/s, 39,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U10a_bild_sand_sommer.txt.ps]
+[Status_U10a_bild_sand_xaver]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1890 × 702: 20,4 Bilder/s, 27,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U10a_bild_sand_xaver.txt.ps]
+[Status_U10a_bild_schneesturm]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+  FEHLT  Prüfstein 4: Schneesturm über Kampen, Bild 1890 × 702: 22,9 Bilder/s, 30,4 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U10a_bild_schneesturm.txt.ps]
+[Status_U10a_bild_seenebel]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+Bühne:   langes Bild 4,28 s bei 2026-07-20T12:00:00.000155926Z: vorher 0,001 s, zu 0,124 s (Stände 0,070 s, Seegang 0,017 s, Atmos 0,005 s, Flugsand 0,009 s, Rest 0,023 s), Auflagen 0,012 s, Karte 4,139 s; in zu: Lesen 0,05 s (39 Sätze, 9,0 MB, langsamster water.wetAge Stand 0 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,05 s; Karte danach: Wasser, Himmelslicht 38,76 ms, Wetter, Werte 13,78 ms, Schwimmer, Kopf 11,56 ms, Gelände, Sicht der Sonne 9,52 ms
+  FEHLT  Prüfstein 4: Seenebel am Roten Kliff, Bild 1890 × 702: 23,3 Bilder/s, 30,9 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Längstes Bild der Bildschleife: 4,28 s; langes Bild 4,28 s bei 2026-07-20T12:00:00.000155926Z: vorher 0,001 s, zu 0,124 s (Stände 0,070 s, Seegang 0,017 s, Atmos 0,005 s, Flugsand 0,009 s, Rest 0,023 s), Auflagen 0,012 s, Karte 4,139 s; in zu: Lesen 0,05 s (39 Sätze, 9,0 MB, langsamster water.wetAge Stand 0 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,05 s; Karte danach: Wasser, Himmelslicht 38,76 ms, Wetter, Werte 13,78 ms, Schwimmer, Kopf 11,56 ms, Gelände, Sicht der Sonne 9,52 ms
+[Status_U10a_bild_seenebel.txt.ps]
+[Status_U10a_bild_wintertag]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Regie: 4 Regiebücher [Die Sturmflut, Ein Sommerabend am Roten Kliff, Oktobersturm, Wetter über dem Kliff], 0 Fahrten, 6 Lesezeichen
+  FEHLT  Prüfstein 4: Ein Wintertag, Bild 1890 × 702: 19,7 Bilder/s, 26,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 60 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U10a_bild_wintertag.txt.ps]
+
+ENDE 11.12.2026 10:32:34,39

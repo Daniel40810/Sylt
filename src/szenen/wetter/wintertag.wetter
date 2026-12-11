@@ -1,0 +1,15 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – Sylt Werkbuch 2, U10: „Ein Wintertag“ aus
+# com.dan.weather.Scenario, für Sylt angepasst: Beginn 12:00 UTC (Beginn des Archivs), die ersten Schritte kürzer [G].
+# Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Kampen (Sylt)
+# Jahreszeit: WINTER
+# Quelle: APP
+Szenario: Ein Wintertag
+Beginn: 12:00
+Zeitraffer: 240
+Schritt: 0.5 | KLAR | Frostiger Morgen mit Reif | WIND=1.5 DIRECTION=120 COVER=0.5 VISIBILITY=15 TEMPERATURE=-7 HUMIDITY=92 | Aussen1
+Schritt: 1 | KLAR | Sonniger Wintertag | WIND=3 COVER=1.5 VISIBILITY=30 TEMPERATURE=-3 HUMIDITY=80 | Aussen1
+Schritt: 2 | AUFZIEHEND | Schneewolken ziehen auf | WIND=4 COVER=7 TEMPERATURE=-2 | Drohne
+Schritt: 4 | SCHNEEFALL | Leise rieselt der Schnee | WIND=2.5 VISIBILITY=3 TEMPERATURE=-1.5 SNOW=0.6 | Aussen1
+Schritt: 2 | SCHNEEFALL | Kräftiger Schneefall am Abend | WIND=4 VISIBILITY=1.5 TEMPERATURE=-2 SNOW=1.4 | Aussen1
+Schritt: 2 | AUFKLAREND | Sternklare Frostnacht | WIND=2 COVER=1 VISIBILITY=30 TEMPERATURE=-9 SNOW=0 | Aussen1

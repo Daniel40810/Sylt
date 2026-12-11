@@ -1,0 +1,16 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – Sylt Werkbuch 2, U10 (nach Hooges gewitter.wetter)
+# Ein Sommergewitter über dem Roten Kliff: Türme über der See, die Böenwalze aus Westsüdwest, Wolkenbruch mit Graupel, Blitz und
+# Donner, danach klart es auf. Gestaltet [G]. Gelesen von Sylt.szenen (szenario.gewitter.wetter = datei wetter\gewitter.wetter).
+# Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Kampen (Sylt)
+# Jahreszeit: SOMMER
+# Quelle: APP
+Szenario: Ein Gewitter über dem Roten Kliff
+Beginn: 12:00
+Zeitraffer: 60
+Schritt: 0.75 | AUFZIEHEND | Türme über der See, die Luft wird schwül | WIND=5 DIRECTION=200 COVER=4 HIGH=0.6 CLOUD=0 TEMPERATURE=26 HUMIDITY=78 VISIBILITY=25 PRESSURE=1012 | Aussen1
+Schritt: 0.5 | AUFZIEHEND | Die Wand rückt von Westen heran | WIND=8 COVER=6.5 CLOUD=4 THUNDER=1 | Aussen1
+Schritt: 0.35 | GEWITTER | Die Böenwalze erreicht das Kliff | WIND=19 DIRECTION=250 RAIN=6 THUNDER=2 VISIBILITY=4 TEMPERATURE=19 | Aussen1
+Schritt: 0.5 | GEWITTER | Wolkenbruch mit Graupel, Blitz und Donner | RAIN=28 THUNDER=4 VISIBILITY=1.2 HAIL=0.15 | Aussen1
+Schritt: 0.75 | GEWITTER | Das Gewitter zieht nach Osten ab | WIND=11 RAIN=6 THUNDER=2 VISIBILITY=6 HAIL=0 | Aussen1
+Schritt: 1.25 | AUFKLAREND | Es klart auf über der See | WIND=8 DIRECTION=280 COVER=3 CLOUD=0 RAIN=0 THUNDER=0 VISIBILITY=30 TEMPERATURE=20 | Aussen1

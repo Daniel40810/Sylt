@@ -1,0 +1,5 @@
+Status_U12a_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht am_kliff -Sekunden 45 -Aufnahme 35 -Bildschirm -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U12a_startseite.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U12a_bild_startseite.txt" -Weitere "--startseite"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario sommerabend -Ansicht am_kliff -Sekunden 780 -Aufnahme 60 -Serie "240,420,600,760" -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U12a_dauer.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U12a_bild_dauer.txt" -Weitere "--regie sylt"

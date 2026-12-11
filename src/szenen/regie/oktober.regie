@@ -1,0 +1,21 @@
+# Sylt 2 · Regiebuch „Oktobersturm“ (Sylt Werkbuch 2, U11). Zeiten in Ortszeit. Archiv der Sturmflut vom 25./26.10.2026,
+# Kliffgeschichte aus KliffLauf (70 Abbrüche, rund 3 300 m³). Die Abbrüche sind gerechnet, nicht beobachtet. Gestaltet [G].
+Regiebuch: Oktobersturm
+Beschreibung: Sturmflut am 25. und 26. Oktober 2026: kleiner als Xaver, doch der Auflauf treibt die Kehle in den Fuß des Kliffs
+Länge: 3:00
+0:00 szenario oktober
+0:00 zeit 25.10.2026 14:00 | 25. Oktober 2026, 14:00 – Sturm aus West
+0:00 raffer 300
+0:00 einblendung aus
+0:00 ansicht spuelsaum
+0:15 ansicht am_kliff | Die Brandung läuft bis an den Fuß des Kliffs
+0:35 ansicht abbruchstelle | Am Fuß höhlt das Wasser die Kehle aus
+0:50 warte pegel > 2,3 | Die Flut steigt über +2,3 m NHN am Pegel Kampen
+1:10 ansicht kliffkante | Oben an der Kante: Sturm über der Heide
+1:30 zeit 26.10.2026 09:00 | 26. Oktober, 09:00 – der Morgen nach dem Sturm
+1:30 raffer 120
+1:30 ansicht abbruchstelle
+1:50 sage Im Modell: 70 Abbrüche, rund 3 300 m³ – kleiner als bei Xaver, doch jeder nagt am Fuß
+2:10 ansicht vogelauge | Die ganze Küste von Wenningstedt bis List
+2:30 einblendung uhr
+2:50 einblendung aus

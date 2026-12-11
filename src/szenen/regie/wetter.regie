@@ -1,0 +1,36 @@
+# Sylt 2 · Regiebuch „Wetter über dem Kliff“ (Sylt Werkbuch 2, U11): durch die Wetterlagen von U10, jede über dem ruhigen
+# Sommertag (Archiv des Sommerabends); das Wetter gibt das Regiebuch der Wetter-Engine, die Zeiten (MESZ) fallen in seine
+# stärkste Phase. Gestaltet [G].
+Regiebuch: Wetter über dem Kliff
+Beschreibung: Seenebel, Gewitter, Hagel, Landregen, Schneesturm und ein klarer Wintertag am Roten Kliff
+Länge: 3:00
+0:00 szenario seenebel
+0:00 zeit 20.07.2026 16:30
+0:00 raffer 120
+0:00 einblendung aus
+0:00 ansicht am_kliff
+0:02 sage Seenebel: Das Kliff verschwindet im Grau
+0:30 szenario gewitter
+0:30 zeit 20.07.2026 15:45
+0:30 raffer 60
+0:30 ansicht spuelsaum
+0:32 sage Ein Sommergewitter: Böenwalze, Wolkenbruch, Blitz und Donner
+1:00 szenario hagel
+1:00 zeit 20.07.2026 15:20
+1:00 raffer 30
+1:00 ansicht am_kliff
+1:02 sage Hagelschauer am Kliff
+1:30 szenario landregen
+1:30 zeit 20.07.2026 16:00
+1:30 raffer 120
+1:30 ansicht kliffkante
+1:32 sage Landregen über der Heide
+2:00 szenario schneesturm
+2:00 zeit 20.07.2026 19:30
+2:00 ansicht uwe_duene
+2:02 sage Schneesturm über Kampen
+2:30 szenario wintertag
+2:30 zeit 20.07.2026 18:00
+2:30 ansicht kliffkante
+2:32 sage Ein klarer Wintertag
+2:58 einblendung aus

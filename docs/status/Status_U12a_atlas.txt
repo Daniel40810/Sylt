@@ -1,0 +1,18 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --atlas
+Atlas: Karte 453000 6084000 461000 6094000, 2,5 m, aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet
+Atlas: Land 3200 × 4000 Bildpunkte in 1,5 s
+Atlas: Ortsnamen: 24 von 21 aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet\orte.txt
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+  Sommerabend am Roten Kliff, 20.07.2026 geöffnet in 1,7 s; Pegel Kampen: Zelle 150, 274 von G3, Grund -7,98 m NHN, 145 Stände
+  Ebene niedrig    Sommerabend am Roten Kliff, 20.07.2026, 2026-07-20T23:50:00Z: Pegel -1,04 m NHN, Wasser 59,8 % der Karte, in 6,9 s
+  Ebene hoch       Sommerabend am Roten Kliff, 20.07.2026, 2026-07-20T16:30:00Z: Pegel 0,90 m NHN, Wasser 67,4 % der Karte, in 3,7 s
+  Ruhiger Tag: trocken an 0 Sänden {}
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  Sturmflut Xaver, 5./6.12.2013 geöffnet in 1,2 s; Pegel Kampen: Zelle 150, 274 von G3, Grund -7,98 m NHN, 433 Stände
+  Ebene sturmflut  Sturmflut Xaver, 5./6.12.2013, 2013-12-05T14:40:00Z: Pegel 3,29 m NHN, Wasser 70,0 % der Karte, in 5,2 s
+  Sturm: Scheitel Sturmflut Xaver, 5./6.12.2013; 3.29; 2013-12-05T14:40:00Z; Landunter ; Wasser am Fuß bei 1 Orten
+Atlas: 3 Bilder, 24 Orte, 0 Fehler in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\src\szenen\atlas, 0,3 min

@@ -1,0 +1,37 @@
+# Sylt 2 – Texte der Infotafeln im Atlas (Sylt Werkbuch 2, U11; Entwurf Claude nach den genannten Quellen, gelesen am
+# 11.12.2026). Format wie das Manifest. Schlüssel: der Name des Orts klein, Umlaute ausgeschrieben, nur Buchstaben und
+# Ziffern (Uwe-Düne → uweduene). Knöpfe: tafel.<ort>.knopf.N = Titel; Szenario; Ansicht; Zeit (UTC, wahlweise).
+# Kein Doppelkreuz im Text.
+
+start.titel  = Rotes Kliff bei Kampen
+start.text   = Zwischen Wenningstedt und Kampen bricht die Geest von Sylt in einer gut vier Kilometer langen Steilkante zur Nordsee ab: das Rote Kliff, rund 30 m hoch. Seine Farbe kommt vom eisenhaltigen Geschiebelehm, der an der Luft rostet und abends rot leuchtet.
+start.text2  = Die Karte zeigt die Küste, wie das Modell sie rechnet: bei Niedrig- und Hochwasser des Sommerabends am 20. Juli 2026 und im Scheitel der Sturmflut Xaver vom 5. Dezember 2013. Jeder Ort öffnet eine Tafel mit Knöpfen in die Szenen.
+start.quelle = Wikipedia (Rotes Kliff); Sylt Marketing (Rotes Kliff Kampen); Werte: eigene Rechnung
+
+tafel.roteskliff.text    = Das Rote Kliff ist ein Kliff aus der Eiszeit: Geschiebelehm über Kaolinsand, gespickt mit Steinen, die das Eis aus Skandinavien brachte – Feuerstein, Rhombenporphyr, Rapakivi-Granit. An ihnen lässt sich noch heute ablesen, woher sie kamen.
+tafel.roteskliff.text2   = Sturmfluten nagen am Fuß: Die Brandung höhlt eine Kehle aus, der Überhang darüber bricht nach. Im Modell bricht das Kliff bei Xaver 207 Mal, zusammen rund 18 000 m³. Bei Wenningstedt liegt es heute großenteils hinter Dünen.
+tafel.roteskliff.quelle  = Wikipedia (Rotes Kliff); ADAC (Rotes Kliff); Werte: KliffLauf (Sylt 2, U8)
+tafel.roteskliff.bild    = am_kliff
+tafel.roteskliff.knopf.1 = Am Kliff; sommerabend; am_kliff
+tafel.roteskliff.knopf.2 = Die Sturmflut; xaver; abbruchstelle; 2013-12-05T13:30:00Z
+tafel.roteskliff.knopf.3 = Oben an der Kante; sommerabend; kliffkante
+
+tafel.kampenerleuchtturm.text    = Den Leuchtturm ließ der dänische König Friedrich VII. 1853 auf dem höchsten Punkt der Geest bauen; am 1. März 1856 brannte sein Feuer zum ersten Mal. Der Turm ist 40 m hoch, weiß mit einem breiten schwarzen Band, das Feuer steht 62 m über dem Meer.
+tafel.kampenerleuchtturm.text2   = Bis 1975 hieß er Leuchtfeuer Rotes Kliff. Seit das Quermarkenfeuer erloschen ist, zeigt sein Feuer einen roten Sektor über dem Kliff.
+tafel.kampenerleuchtturm.quelle  = Wikipedia (Leuchtturm Kampen, über Structurae); Wikipedia (Rotes Kliff Lighthouse)
+tafel.kampenerleuchtturm.bild    = leuchtturm
+tafel.kampenerleuchtturm.knopf.1 = Am Tag; sommerabend; leuchtturm
+tafel.kampenerleuchtturm.knopf.2 = Bei Nacht; sommerabend; leuchtturm; 2026-07-20T20:50:00Z
+
+tafel.quermarkenfeuer.text    = Das achteckige Türmchen aus Klinker am Nordende des Kliffs wurde 1912 und 1913 gebaut: ein Quermarkenfeuer, das die Schiffe vor einer Sandbank in der Zufahrt zum Lister Tief warnte, als Ergänzung zum Kampener Feuer. 1975 erlosch es.
+tafel.quermarkenfeuer.text2   = Heute ist es ein Tagzeichen ohne Licht und gehört der Gemeinde Kampen, die es 1993 restaurieren ließ. Im Modell steht sein Feuer auf aus.
+tafel.quermarkenfeuer.quelle  = Wikipedia (Rotes Kliff Lighthouse); schleswig-holstein.de (Leuchttürme)
+tafel.quermarkenfeuer.bild    = quermarkenfeuer
+tafel.quermarkenfeuer.knopf.1 = Ansehen; sommerabend; quermarkenfeuer
+
+tafel.uweduene.text    = Mit 52,5 m ist die Uwe-Düne die höchste natürliche Erhebung von Sylt. Über eine Holztreppe geht es auf die Plattform; bei klarem Wetter reicht der Blick über die Insel bis nach Amrum und Föhr.
+tafel.uweduene.text2   = Ihren Namen trägt sie nach dem Sylter Juristen Uwe Jens Lornsen (1793–1838), einem frühen Vorkämpfer für ein verfassungsmäßiges, vereintes Schleswig-Holstein.
+tafel.uweduene.quelle  = Sylt Marketing (Uwe-Düne); Lonely Planet (Uwe Dune)
+tafel.uweduene.bild    = uwe_duene
+tafel.uweduene.knopf.1 = Rundblick; sommerabend; uwe_duene
+tafel.uweduene.knopf.2 = Schneesturm; schneesturm; uwe_duene

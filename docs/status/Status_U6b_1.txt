@@ -1,0 +1,3 @@
+Status_U6b_1
+
+>javac --release 21 -encoding UTF-8 -nowarn -cp "lib\Renderer.jar;lib\lwjgl\*" -d tools\klassen tools\U6Flugsand.java

@@ -1,0 +1,5 @@
+Status_U8n_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver -Ansicht am_kliff -Sekunden 230 -Aufnahme 40 -Serie "70,100,135,175,205" -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8n_regie.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8n_bild_regie.txt" -Weitere "--regie sturmflut"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario oktober -Ansicht am_kliff -Sekunden 75 -Aufnahme 30 -Serie "50,65" -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8n_chronik.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8n_bild_chronik.txt"

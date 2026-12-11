@@ -84,6 +84,23 @@ ansicht.vogelauge.richtung      = 74                  # auf die ganze Küste
 ansicht.vogelauge.neigung       = -11
 ansicht.vogelauge.bildwinkel    = 55
 
+# Seit U6 (Sand): am trockenen Strand gegen den Wind; der Flugsand kommt aus dem Nachlauf (aeolian_G3 im Archiv)
+ansicht.sandfegen.name          = Sandfegen am Strand
+ansicht.sandfegen.ort           = 456600 6089250      # oberer Strand vor dem Kliff, trocken
+ansicht.sandfegen.hoehe         = 1.7 boden
+ansicht.sandfegen.richtung      = 320                 # gegen den Nordwest
+ansicht.sandfegen.neigung       = -3
+ansicht.sandfegen.bildwinkel    = 55
+
+# Seit U8d (wie Sylt.szenen)
+ansicht.abbruchstelle.name      = Abbruchstelle
+ansicht.abbruchstelle.ort       = 456950 6090300
+ansicht.abbruchstelle.hoehe     = 6 nhn
+ansicht.abbruchstelle.richtung  = 90
+ansicht.abbruchstelle.neigung   = 6
+ansicht.abbruchstelle.bildwinkel = 55
+ansicht.abbruchstelle.wasser    = 0.2
+
 # Nur für Proben (Sylt Werkbuch 2, U5b-2): vom Ort der Ansicht „Am Kliff“ quer zum Strand in die anlaufende See
 ansicht.brandung.name           = Brandung (Probe)
 ansicht.brandung.ort            = 456548 6089300
@@ -157,6 +174,65 @@ szenario.xaver2.beginn           = 2013-12-05T14:15:31Z      # Probe U8b: kurz v
 szenario.xaver2.zeitraffer       = 1
 szenario.xaver2.ansicht          = am_kliff
 szenario.xaver2.wetter           = lage ORKAN
+
+# Seit U10 (Wetter und Klang): Wetterlagen über dem ruhigen Sommertag (Archiv des Sommerabends: Tide, Strömung, Seegang); den Wind
+# gibt das Regiebuch des Wetters (wetter.wind = regie). Die Regiebücher in wetter\\ sind die aus com.dan.weather.Scenario, Beginn 12:00 UTC.
+szenario.seenebel.name          = Seenebel am Roten Kliff
+szenario.seenebel.archiv        = ${daten}\_u4\archiv_sommer
+szenario.seenebel.beginn        = 2026-07-20T12:00:00Z
+szenario.seenebel.zeitraffer    = 120
+szenario.seenebel.ansicht       = am_kliff
+szenario.seenebel.wetter        = datei wetter\nebeltag.wetter
+szenario.seenebel.wetter.wind   = regie
+
+szenario.nebelmorgen.name       = Nebelmorgen im Herbst
+szenario.nebelmorgen.archiv     = ${daten}\_u4\archiv_sommer
+szenario.nebelmorgen.beginn     = 2026-07-20T12:00:00Z
+szenario.nebelmorgen.zeitraffer = 120
+szenario.nebelmorgen.ansicht    = leuchtturm
+szenario.nebelmorgen.wetter     = datei wetter\nebelmorgen.wetter
+szenario.nebelmorgen.wetter.wind = regie
+
+szenario.gewitter.name          = Gewitter über dem Roten Kliff
+szenario.gewitter.archiv        = ${daten}\_u4\archiv_sommer
+szenario.gewitter.beginn        = 2026-07-20T12:00:00Z
+szenario.gewitter.zeitraffer    = 60
+szenario.gewitter.ansicht       = spuelsaum
+szenario.gewitter.wetter        = datei wetter\gewitter.wetter
+szenario.gewitter.wetter.wind   = regie
+
+szenario.landregen.name         = Landregen
+szenario.landregen.archiv       = ${daten}\_u4\archiv_sommer
+szenario.landregen.beginn       = 2026-07-20T12:00:00Z
+szenario.landregen.zeitraffer   = 120
+szenario.landregen.ansicht      = kliffkante
+szenario.landregen.wetter       = datei wetter\landregen.wetter
+szenario.landregen.wetter.wind  = regie
+
+szenario.hagel.name             = Hagelschauer
+szenario.hagel.archiv           = ${daten}\_u4\archiv_sommer
+szenario.hagel.beginn           = 2026-07-20T12:00:00Z
+szenario.hagel.zeitraffer       = 30
+szenario.hagel.ansicht          = am_kliff
+szenario.hagel.wetter           = datei wetter\hagel.wetter
+szenario.hagel.wetter.wind      = regie
+
+szenario.schneesturm.name       = Schneesturm über Kampen
+szenario.schneesturm.archiv     = ${daten}\_u4\archiv_sommer
+szenario.schneesturm.beginn     = 2026-07-20T12:00:00Z
+szenario.schneesturm.zeitraffer = 120
+szenario.schneesturm.ansicht    = uwe_duene
+szenario.schneesturm.wetter     = datei wetter\schneesturm.wetter
+szenario.schneesturm.wetter.wind = regie
+
+szenario.wintertag.name         = Ein Wintertag
+szenario.wintertag.archiv       = ${daten}\_u4\archiv_sommer
+szenario.wintertag.beginn       = 2026-07-20T12:00:00Z
+szenario.wintertag.zeitraffer   = 120
+szenario.wintertag.ansicht      = kliffkante
+szenario.wintertag.wetter       = datei wetter\wintertag.wetter
+szenario.wintertag.wetter.wind  = regie
+
 
 # Live (F53 A): der Lauf rechnet neben dem Bild, aus der Ruhe mit Anlauf; Wind und Seegang aus ERA5 07/2026. Die Tide
 # braucht rund zwei Tage zum Einschwingen (U3a2): in den ersten Stunden steht das Wasser. Wetter wie am Sommerabend

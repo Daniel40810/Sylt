@@ -1,0 +1,9 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx16g -cp "tools\klassen;lib\Renderer.jar;lib\lwjgl\*" U6Flugsand --gebiet daten\gebiet --archive daten\_u4\archiv_xaver
+Fehler: Beim Laden der Klasse U6Flugsand ist ein LinkageError aufgetreten
+	java.lang.UnsupportedClassVersionError: U6Flugsand has been compiled by a more recent version of the Java Runtime (class file version 66.0), this version of the Java Runtime only recognizes class file versions up to 65.0
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx16g -cp "tools\klassen;lib\Renderer.jar;lib\lwjgl\*" U6Flugsand --gebiet daten\gebiet --archive daten\_u4\archiv_xaver
+U6 archiv_xaver: 2013-12-05T06:00:00Z bis 2013-12-06T18:00:00Z, 433 Stände; Hinweise: keine
+U6 archiv_xaver fertig in 0,3 min: Abtrag 15015074,8, Auftrag 15009029,9, ausgeflogen 6044,9, ins Wasser 9215,7 (Einheiten von Aeolian); Boden −8355 / +8361 m³ ; Bilanz -9,216e+03
+Alles in Ordnung.

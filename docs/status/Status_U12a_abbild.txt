@@ -1,0 +1,6 @@
+
+>call "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\abbild.cmd" 2.0.0 still
+[11:05:34,10] 1 Abbild 2.0.0 ...
+[11:05:44,47] 2 Verknuepfung auf dem Desktop ...
+[11:05:45,11] Fertig: C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\dist\abbild\Sylt\Sylt.exe
+           Verknuepfung "Sylt 2" auf dem Desktop.

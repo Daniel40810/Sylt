@@ -1,0 +1,15 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – Sylt Werkbuch 2, U10: „Ein Schneesturm“ aus
+# com.dan.weather.Scenario, für Sylt angepasst: Beginn 12:00 UTC (Beginn des Archivs), die ersten Schritte kürzer [G].
+# Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Kampen (Sylt)
+# Jahreszeit: WINTER
+# Quelle: APP
+Szenario: Ein Schneesturm
+Beginn: 12:00
+Zeitraffer: 240
+Schritt: 0.5 | KLAR | Kalter, klarer Morgen | WIND=3 DIRECTION=90 COVER=1 VISIBILITY=30 TEMPERATURE=-6 HUMIDITY=80 | Aussen1
+Schritt: 1 | AUFZIEHEND | Eine graue Decke zieht aus Osten auf | WIND=7 DIRECTION=80 COVER=7 TEMPERATURE=-4 | Drohne
+Schritt: 3 | SCHNEEFALL | Leichter Schneefall | WIND=8 VISIBILITY=4 TEMPERATURE=-3 SNOW=0.8 | Aussen1
+Schritt: 4 | SCHNEESTURM | Schneesturm aus Nordost, Bft 8 | WIND=19 VISIBILITY=0.4 TEMPERATURE=-5 SNOW=3.5 | Aussen1
+Schritt: 2 | SCHNEEFALL | Der Sturm lässt nach | WIND=11 VISIBILITY=2 TEMPERATURE=-5 SNOW=1 | Aussen1
+Schritt: 2 | AUFKLAREND | Aufklaren über frischem Schnee | WIND=6 COVER=2 VISIBILITY=35 TEMPERATURE=-8 SNOW=0 | Drohne
