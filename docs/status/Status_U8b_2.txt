@@ -1,0 +1,9 @@
+Status_U8b_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver -Ansicht am_kliff -Sekunden 120 -Aufnahme 110 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8b_am_kliff.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8b_bild_am_kliff.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver -Ansicht kliffkante -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8b_kliffkante.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8b_bild_kliffkante.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver -Ansicht spuelsaum -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8b_spuelsaum.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8b_bild_spuelsaum.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver -Ansicht see_tief_auge -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8b_see_tief_auge.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8b_bild_see_tief_auge.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"

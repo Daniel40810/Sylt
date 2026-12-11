@@ -1,0 +1,28 @@
+Lauf U8b (Sylt 2: Xaver in der App), gestartet 11.12.2026  6:37:23,80
+[11.12.2026  6:37:23,81] Start  0a Sylt schliessen
+[11.12.2026  6:37:25,48] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  6:37:25,48] Start  0b HalligHooge schliessen
+[11.12.2026  6:37:28,97] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  6:37:28,98] Start  2 App xaver, am_kliff
+[11.12.2026  6:39:36,61] Ende   2 App xaver, am_kliff  - Exit 0
+[11.12.2026  6:39:36,63] Start  2 App xaver, kliffkante
+[11.12.2026  6:41:12,88] Ende   2 App xaver, kliffkante  - Exit 2
+[11.12.2026  6:41:12,90] Start  2 App xaver, spuelsaum
+[11.12.2026  6:42:49,18] Ende   2 App xaver, spuelsaum  - Exit 2
+[11.12.2026  6:42:49,20] Start  2 App xaver, see_tief_auge
+[11.12.2026  6:44:25,45] Ende   2 App xaver, see_tief_auge  - Exit 2
+--- Bilder/s
+[Status_U8b_bild_am_kliff]
+  ok     Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1890 × 702: 33,8 Bilder/s, 44,9 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 120 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8b_bild_am_kliff.txt.ps]
+[Status_U8b_bild_kliffkante]
+  FEHLT  Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1890 × 702: 23,0 Bilder/s, 30,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8b_bild_kliffkante.txt.ps]
+[Status_U8b_bild_see_tief_auge]
+  FEHLT  Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1890 × 702: 27,7 Bilder/s, 36,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8b_bild_see_tief_auge.txt.ps]
+[Status_U8b_bild_spuelsaum]
+  FEHLT  Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1890 × 702: 27,9 Bilder/s, 37,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8b_bild_spuelsaum.txt.ps]
+
+ENDE 11.12.2026  6:44:25,77
