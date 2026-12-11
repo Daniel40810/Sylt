@@ -1,0 +1,107 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx8g -cp "lib\Renderer.jar;lib\lwjgl\*" com.dan.lauf.demo.KliffLauf --gebiet daten\gebiet --archiv daten\_u4\archiv_oktober --kante daten\kliff\kante.csv
+KliffLauf 0.1 (physics.kliff 0.1): daten\_u4\archiv_oktober
+  Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m
+  Seegang aus G3w (100 m), 109 Stände; Pegel aus G3
+  2026-10-25T13:20:00Z  Stück 1 bei N 6.090.473: hält, Kante bis 0,0 m zurück
+  2026-10-25T13:45:00Z  Stück 2 bei N 6.090.456: 10 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T14:40:00Z  Stück 3 bei N 6.090.440: 8 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T19:05:00Z  Stück 4 bei N 6.090.421: 6 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T19:10:00Z  Stück 5 bei N 6.090.473: 22 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T19:15:00Z  Stück 6 bei N 6.090.335: 11 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T19:25:00Z  Stück 7 bei N 6.090.308: 18 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T20:00:00Z  Stück 8 bei N 6.090.456: 17 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T20:05:00Z  Stück 9 bei N 6.090.278: hält, Kante bis 0,0 m zurück
+  2026-10-25T20:10:00Z  Stück 10 bei N 6.090.110: 10 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T20:15:00Z  Stück 11 bei N 6.090.403: hält, Kante bis 0,0 m zurück
+  2026-10-25T20:45:00Z  Stück 12 bei N 6.090.382: 11 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T20:55:00Z  Stück 13 bei N 6.090.437: 14 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T21:00:00Z  Stück 14 bei N 6.090.362: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T21:10:00Z  Stück 15 bei N 6.090.473: 25 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T21:30:00Z  Stück 16 bei N 6.090.421: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T21:50:00Z  Stück 17 bei N 6.090.456: 51 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T21:55:00Z  Stück 18 bei N 6.090.335: 31 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T22:00:00Z  Stück 19 bei N 6.090.250: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T22:05:00Z  Stück 20 bei N 6.090.308: 30 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T22:30:00Z  Stück 21 bei N 6.090.278: 7 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T22:35:00Z  Stück 22 bei N 6.090.110: 6 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T22:40:00Z  Stück 23 bei N 6.090.403: 14 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T22:45:00Z  Stück 24 bei N 6.090.473: hält, Kante bis 0,0 m zurück
+  2026-10-25T22:50:00Z  Stück 25 bei N 6.090.437: hält, Kante bis 0,0 m zurück
+  2026-10-25T23:00:00Z  Stück 26 bei N 6.090.382: 1 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:05:00Z  Stück 27 bei N 6.090.456: 110 m³ gebrochen, 11 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:10:00Z  Stück 28 bei N 6.090.362: 11 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:15:00Z  Stück 29 bei N 6.090.421: 30 m³ gebrochen, 9 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:25:00Z  Stück 30 bei N 6.090.335: 26 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:30:00Z  Stück 31 bei N 6.090.501: 7 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:35:00Z  Stück 32 bei N 6.090.224: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:40:00Z  Stück 33 bei N 6.090.305: 45 m³ gebrochen, 10 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:45:00Z  Stück 34 bei N 6.090.473: 61 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:50:00Z  Stück 35 bei N 6.090.199: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-25T23:55:00Z  Stück 36 bei N 6.090.250: hält, Kante bis 0,0 m zurück
+  2026-10-26T00:00:00Z  Stück 37 bei N 6.090.437: 73 m³ gebrochen, 12 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:05:00Z  Stück 38 bei N 6.090.110: 37 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:10:00Z  Stück 39 bei N 6.090.278: 11 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:15:00Z  Stück 40 bei N 6.090.456: hält, Kante bis 0,0 m zurück
+  2026-10-26T00:20:00Z  Stück 41 bei N 6.090.403: 9 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:25:00Z  Stück 42 bei N 6.090.094: 11 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:30:00Z  Stück 43 bei N 6.090.150: 16 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:35:00Z  Stück 44 bei N 6.090.382: 161 m³ gebrochen, 26 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:40:00Z  Stück 45 bei N 6.090.421: 12 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:45:00Z  Stück 46 bei N 6.090.362: hält, Kante bis 0,0 m zurück
+  2026-10-26T00:50:00Z  Stück 47 bei N 6.090.473: 68 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T00:55:00Z  Stück 48 bei N 6.090.335: 559 m³ gebrochen, 61 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:00:00Z  Stück 49 bei N 6.090.305: 11 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:05:00Z  Stück 50 bei N 6.088.600: hält, Kante bis 0,0 m zurück
+  2026-10-26T01:10:00Z  Stück 51 bei N 6.090.128: hält, Kante bis 0,0 m zurück
+  2026-10-26T01:15:00Z  Stück 52 bei N 6.090.456: 31 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:20:00Z  Stück 53 bei N 6.090.437: 17 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:25:00Z  Stück 54 bei N 6.090.110: 10 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:30:00Z  Stück 55 bei N 6.090.250: 14 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:35:00Z  Stück 56 bei N 6.090.278: 23 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:40:00Z  Stück 57 bei N 6.090.501: 9 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:45:00Z  Stück 58 bei N 6.090.224: 7 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:50:00Z  Stück 59 bei N 6.090.403: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T01:55:00Z  Stück 60 bei N 6.090.473: 64 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T02:00:00Z  Stück 61 bei N 6.090.199: hält, Kante bis 0,0 m zurück
+  2026-10-26T02:05:00Z  Stück 62 bei N 6.088.626: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T02:10:00Z  Stück 63 bei N 6.090.421: 55 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T02:15:00Z  Stück 64 bei N 6.090.382: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T02:20:00Z  Stück 65 bei N 6.090.362: 344 m³ gebrochen, 40 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T02:25:00Z  Stück 66 bei N 6.090.335: 47 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T02:30:00Z  Stück 67 bei N 6.090.456: hält, Kante bis 0,0 m zurück
+  2026-10-26T02:35:00Z  Stück 68 bei N 6.090.305: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T02:40:00Z  Stück 69 bei N 6.088.539: 6 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T02:45:00Z  Stück 70 bei N 6.090.437: 64 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T03:20:00Z  Stück 71 bei N 6.090.473: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T03:50:00Z  Stück 72 bei N 6.090.110: hält, Kante bis 0,0 m zurück
+  2026-10-26T07:55:00Z  Stück 73 bei N 6.090.456: 32 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T08:05:00Z  Stück 74 bei N 6.090.278: 16 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T08:10:00Z  Stück 75 bei N 6.090.421: hält, Kante bis 0,0 m zurück
+  2026-10-26T08:55:00Z  Stück 76 bei N 6.090.473: hält, Kante bis 0,0 m zurück
+  2026-10-26T09:00:00Z  Stück 77 bei N 6.090.405: hält, Kante bis 0,0 m zurück
+  2026-10-26T09:10:00Z  Stück 78 bei N 6.090.437: 23 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T10:00:00Z  Stück 79 bei N 6.090.335: hält, Kante bis 0,0 m zurück
+  2026-10-26T10:25:00Z  Stück 80 bei N 6.090.308: 145 m³ gebrochen, 19 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T10:40:00Z  Stück 81 bei N 6.090.382: 5 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T10:45:00Z  Stück 82 bei N 6.090.456: 29 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T10:50:00Z  Stück 83 bei N 6.090.250: hält, Kante bis 0,0 m zurück
+  2026-10-26T11:05:00Z  Stück 84 bei N 6.090.473: hält, Kante bis 0,0 m zurück
+  2026-10-26T11:10:00Z  Stück 85 bei N 6.090.362: hält, Kante bis 0,0 m zurück
+  2026-10-26T11:15:00Z  Stück 86 bei N 6.090.421: 7 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T11:45:00Z  Stück 87 bei N 6.090.110: 39 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T11:50:00Z  Stück 88 bei N 6.090.437: hält, Kante bis 0,0 m zurück
+  2026-10-26T11:55:00Z  Stück 89 bei N 6.090.094: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T12:15:00Z  Stück 90 bei N 6.090.278: hält, Kante bis 0,0 m zurück
+  2026-10-26T12:55:00Z  Stück 91 bei N 6.090.403: 231 m³ gebrochen, 27 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T13:00:00Z  Stück 92 bei N 6.090.456: hält, Kante bis 0,0 m zurück
+  2026-10-26T13:05:00Z  Stück 93 bei N 6.090.473: 473 m³ gebrochen, 33 Stücke, Kante bis 0,0 m zurück
+  2026-10-26T13:10:00Z  Stück 94 bei N 6.090.335: hält, Kante bis 0,0 m zurück
+  2026-10-26T14:10:00Z  Stück 95 bei N 6.090.308: hält, Kante bis 0,0 m zurück
+  2026-10-26T14:30:00Z  Stück 96 bei N 6.090.421: hält, Kante bis 0,0 m zurück
+  433 Stände ab 2026-10-25T06:00:00Z; Pegel bis +2,56 m NHN, Auflauf bis 4,35 m; Kehle zuletzt bis 2,21 m
+  Kliff: Kehle bis 2,2 m · 96 Stücke gerechnet, 70 Abbrüche · Kegel 4276 m³, Abtrag 685 m³ · Bilanz 1807583 = 1793974 steht + 3289 Blöcke + 0 zerfallen + 10320 ausgespült
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: Fehler 4,93e-17  [<= 1 %]
+  ok     Raster: Kegel = aufgeschüttet − abgetragen: 3591,4 gegen 3591,4 m³  [± 1 %]
+  info   Abbrüche: 70 von 96 gerechneten Stücken
+Fertig in 2,3 min. Alles in Ordnung.

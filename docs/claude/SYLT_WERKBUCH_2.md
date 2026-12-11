@@ -1430,6 +1430,30 @@ Daniel: kein Staatsakt, Claude entscheidet; am Ende ein größerer Lauf zum Nive
 - **Ausgeschlossen** (jeweils dasselbe Bild mit dem Teil aus): Front (`-Dwasser.front=aus`), Auflauf, Uferband, Brandung, Begrenzung nach der Tiefe, Normalen der Clipmap; auch der Spiegel einer Zelle, die nur in einem Stand nass ist (Probe `MESS_BENETZEN_NEU`: gleich, wieder ausgebaut).
 - **Nächster Verdacht:** der Fuß des Netzes des Seegangs (`netz_fuss.glsl`: η der Scheitel, Anteil nass je Stufe) beim Benetzen des Strands. Wird bei Claude an der Referenz auf dem Prozessor geprüft statt mit weiteren Läufen am Ryzen. Die Stufen zeigen sich nur in den Minuten, in denen der Strand bei steigendem Wasser nass wird.
 
+**U8a gebaut (11.12., 07:30–08:05; bei Claude übersetzt und geprüft, am Ryzen gebaut und gerechnet): `physics.kliff`.**
+
+- **Renderer, neues Modul** `com.dan.physics.kliff` (Version 0.1, README): `Kante` (kante.csv, örtlicher Raum x = Ost − e0, z = n0 − Nord), `Aenderung` (Raster zu 1 m), `Auflauf` (R2 % nach Stockdon, Neigung des Strands aus dem Gelände), `Kliffabbruch` (Kern aus v1.0 ohne Bild, Klang und Faden; ein Stück wird in einem Zug gerechnet), `Aufnahme` (Netz und Schlüsselbilder der Stücke, F78). `fracture` liegt als Kopie in `physics.kliff.bruch` (Schichten importieren keine Element-Packages; wie `aufbereitung.kliff` für `cliff`). `check-packages`: alle 77 Packages unabhängig, 34 Module halten den Schichtenvertrag.
+- **`KliffCheck`** (ohne Gebiet, Kliff und Sturm aus Zahlen): 15 Prüfungen, alles in Ordnung, am Ryzen wie bei Claude (bitgleiche Zahlen): Auflauf, keine Kehle ohne Auflauf, Auslösung bei 0,6 L_c, Bruch, Bilanz aufs m³ (Fehler 7e-16), Kegel = (Blöcke + zerfallen) · Auflockerung, Gelände abgesenkt = was fehlt, Aufnahme, Rückgang der Kante bis 5,5 m, Abtrag.
+- **U8b `KliffLauf`** (`lauf.demo`): rechnet die Kliffgeschichte über ein Archiv und legt sie nach `<Archiv>/kliff/` (kliff.txt, kehle.f32, aenderung.bin, stuecke.bin). Pegel am Bezugspunkt Kampen (G3), Seegang 300 m vor dem Fuß aus G3w.
+
+**Kliffgeschichte (Lauf U8f, 07:45–08:05):**
+
+| | Xaver (05.12. 06 UTC bis 06.12. 18 UTC) | Oktober (25.10. 06 UTC bis 26.10. 18 UTC) |
+|---|---|---|
+| Pegel bis / Auflauf bis | +3,29 m NHN / 4,59 m | +2,56 m NHN / 4,35 m |
+| Stücke gerechnet / gebrochen | 277 / 207 | 96 / 70 |
+| gebrochen (fest) | 18 324 m³, größtes 1 096 m³, Median 17 m³ | 3 290 m³, größtes 559 m³ |
+| ausgespült (Kehle im Körper) / Kehle ohne Abbruch | 31 829 / 15 407 m³ | 10 320 / 4 491 m³ |
+| Kegel aufgeschüttet / abgetragen | 23 822 / 1 488 m³ | 4 276 / 685 m³ |
+| Bilanz | Fehler 7,8e-16 | 4,9e-17 |
+| Rechenzeit | 8,4 min | 2,3 min |
+
+- **Wo:** fast alles zwischen N 6 090 000 und 6 090 500 (Xaver 131 von 207 Abbrüchen, 16 800 m³); dort reicht der Auflauf am weitesten über den Fuß.
+- **Auffällig, zum Nivellieren (F76):** Die Abbrüche sind klein und häufig (Median 17 m³, je Stand höchstens einer, fast jeder Stand einer); die Oberkante weicht nirgends um mehr als 0,5 m zurück – gebrochen wird der Fuß, nicht die Wand. Auch der Oktober bricht 70-mal, obwohl der Pegel nur +2,56 m erreicht: Der Auflauf (bis 4,35 m) treibt die Kehle. Zu prüfen gegen Beobachtungen nach Xaver und die Wahl des Seegangs 300 m vor dem Fuß.
+- **Ablage zu groß:** `aenderung.bin` von Xaver 1,7 GB (je Stand das ganze geänderte Rechteck; der Abtrag reicht über das ganze Kliff). Seit Lauf U8g nur die geänderten Zellen.
+- **Lauf U8g (08:07–08:22):** neu gebaut, beide Geschichten neu gerechnet (dieselben Zahlen, bitgleich). Ablage Xaver: `aenderung.bin` 0,65 MB (356 Stände mit Änderung, 80 138 Zellen), `kehle.f32` 5,3 MB, `stuecke.bin` 22 MB; Oktober 0,24 / 5,3 / 5,3 MB.
+- **Nächster Schritt U8c (App):** (1) Gelände: ein zweites Raster der Änderung zu 1 m über dem Band des Kliffs im Bild des Geländes, wie `bed.dz` des Bodens (`Gelaendebild`), zur Zeit des Bilds aus `aenderung.bin` zusammengesetzt; (2) Kliffnetz (`render.bau`, Art KLIFF): Scheitel um dieselbe Änderung gesenkt, in der Kehle um ihre Tiefe landwärts (Halbellipse über 2,6 m); (3) Stücke: aus `stuecke.bin` je Bild an ihre Lage gesetzt (zwischen den Schlüsselbildern), als ein Netz, das der Prozessor je Bild schreibt; (4) Chronik und Regiebuch in U8d.
+
 ### U4 bis U12 — Umriss
 
 | Stufe | Wo | Lieferumfang | Abnahme |

@@ -1,0 +1,22 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -cp "lib\Renderer.jar;lib\lwjgl\*" com.dan.physics.kliff.demo.KliffCheck --schnell
+KliffCheck – physics.kliff 0.1
+  Kante 200 m (N 6.089.001 bis 6.089.200) · Wand bis 22,0 m
+  ok     Auflauf R2 % bei Hs 4 m, Tp 10 s, Strand 1:30 (dissipativ): 1,07 m  [0,8 bis 4 m [G]]
+  ok     steiler Strand (1:10), größerer Auflauf: 2,31 m  [> 1,07]
+  ok     Neigung des Strands aus dem Gelände: 0,0333  [1/30]
+  ok     Pegel +1 m ohne Auflauf: keine Kehle, kein Stück: 0.0 m, 0  [0]
+  Stück 1 bei N 6.089.200: 8 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  ok     Kehle wächst, sobald der Auflauf den Fuß erreicht: nach 0.0 h  [sofort]
+  ok     ein Stück wird gerechnet, wenn die Kehle kritisch wird: Stück 1 bei 1,0 h, Kehle 1,15 m, L_c 1,49 m  [>= 0.6 L_c]
+  ok     das Stück bricht: 8 m³ in 3 Stücken, 16,0 s  [bricht [G]]
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: 4339,5 = 4260,2 + 7,7 + 0,0 + 71,6 (Fehler 6,62e-16)  [<= 1 %]
+  ok     Kegel = (Blöcke + zerfallen) · Auflockerung (im Raster): 10,0 gegen 10,0 m³  [± 2 %]
+  ok     Gelände abgesenkt = was vom Kliff fehlt (Raster): 72,0 gegen 72,0 m³  [gleich]
+  ok     Aufnahme: Stücke mit Netz und Schlüsselbildern: 3 Stücke, 382 Bilder, Dauer 16,0 s  [> 0]
+  ok     über 12 h: mehrere Abbrüche, die Kante weicht zurück: 49 Abbrüche von 49 Stücken, Kante bis 5,5 m zurück  [>= 2, > 0,5 m]
+  ok     die Flut trägt Kegel ab, nie mehr als aufgeschüttet: 508,2 von 15973,2 m³  [0 < Abtrag <= Kegel]
+  ok     Raster: Kegel im Gelände = aufgeschüttet − abgetragen: 15465,0 gegen 15465,0 m³  [± 1 %]
+  ok     Bilanz über alle Stücke: 1,65e-16  [<= 1 %]
+  Kliff: Kehle bis 2,8 m · 49 Stücke gerechnet, 49 Abbrüche · Kegel 15973 m³, Abtrag 508 m³ · Bilanz 370069 = 351434 steht + 12287 Blöcke + 0 zerfallen + 6348 ausgespült
+15 Prüfungen in 224,2 s. Alles in Ordnung.

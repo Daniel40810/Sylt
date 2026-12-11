@@ -1,0 +1,46 @@
+Lauf U8f (Sylt 2: physics.kliff, Kliffgeschichte), gestartet 11.12.2026  7:45:38,85
+[11.12.2026  7:45:38,85] Start  0a Sylt schliessen
+[11.12.2026  7:45:40,37] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  7:45:40,37] Start  0b HalligHooge schliessen
+[11.12.2026  7:45:43,86] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  7:45:43,87] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[11.12.2026  7:50:23,50] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[11.12.2026  7:50:23,51] Start  1b ant jars und ant jar (Sylt)
+[11.12.2026  7:50:30,18] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84983484 Bytes  11.12.2026 07:50
+[11.12.2026  7:50:30,20] Start  2 KliffCheck --schnell
+[11.12.2026  7:54:16,38] Ende   2 KliffCheck --schnell  - Exit 0
+[11.12.2026  7:54:16,40] Start  3 KliffLauf Xaver
+[11.12.2026  8:02:41,24] Ende   3 KliffLauf Xaver  - Exit 0
+[11.12.2026  8:02:41,24] Start  4 KliffLauf Oktober
+[11.12.2026  8:05:00,69] Ende   4 KliffLauf Oktober  - Exit 0
+--- Ergebnisse
+[Status_U8f_check]
+  ok     Auflauf R2 % bei Hs 4 m, Tp 10 s, Strand 1:30 (dissipativ): 1,07 m  [0,8 bis 4 m [G]]
+  ok     steiler Strand (1:10), größerer Auflauf: 2,31 m  [> 1,07]
+  ok     Neigung des Strands aus dem Gelände: 0,0333  [1/30]
+  ok     Pegel +1 m ohne Auflauf: keine Kehle, kein Stück: 0.0 m, 0  [0]
+  ok     Kehle wächst, sobald der Auflauf den Fuß erreicht: nach 0.0 h  [sofort]
+  ok     ein Stück wird gerechnet, wenn die Kehle kritisch wird: Stück 1 bei 1,0 h, Kehle 1,15 m, L_c 1,49 m  [>= 0.6 L_c]
+  ok     das Stück bricht: 8 m³ in 3 Stücken, 16,0 s  [bricht [G]]
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: 4339,5 = 4260,2 + 7,7 + 0,0 + 71,6 (Fehler 6,62e-16)  [<= 1 %]
+  ok     Kegel = (Blöcke + zerfallen) · Auflockerung (im Raster): 10,0 gegen 10,0 m³  [± 2 %]
+  ok     Gelände abgesenkt = was vom Kliff fehlt (Raster): 72,0 gegen 72,0 m³  [gleich]
+  ok     Aufnahme: Stücke mit Netz und Schlüsselbildern: 3 Stücke, 382 Bilder, Dauer 16,0 s  [> 0]
+  ok     über 12 h: mehrere Abbrüche, die Kante weicht zurück: 49 Abbrüche von 49 Stücken, Kante bis 5,5 m zurück  [>= 2, > 0,5 m]
+  ok     die Flut trägt Kegel ab, nie mehr als aufgeschüttet: 508,2 von 15973,2 m³  [0 < Abtrag <= Kegel]
+  ok     Raster: Kegel im Gelände = aufgeschüttet − abgetragen: 15465,0 gegen 15465,0 m³  [± 1 %]
+  ok     Bilanz über alle Stücke: 1,65e-16  [<= 1 %]
+15 Prüfungen in 224,2 s. Alles in Ordnung.
+[Status_U8f_xaver]
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: Fehler 7,80e-16  [<= 1 %]
+  ok     Raster: Kegel = aufgeschüttet − abgetragen: 22333,4 gegen 22333,4 m³  [± 1 %]
+  info   Abbrüche: 207 von 277 gerechneten Stücken
+Fertig in 8,4 min. Alles in Ordnung.
+[Status_U8f_oktober]
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: Fehler 4,93e-17  [<= 1 %]
+  ok     Raster: Kegel = aufgeschüttet − abgetragen: 3591,4 gegen 3591,4 m³  [± 1 %]
+  info   Abbrüche: 70 von 96 gerechneten Stücken
+Fertig in 2,3 min. Alles in Ordnung.
+
+ENDE 11.12.2026  8:05:00,82

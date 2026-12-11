@@ -1,0 +1,27 @@
+Lauf U8g (Sylt 2: physics.kliff, Kliffgeschichte), gestartet 11.12.2026  8:07:05,76
+[11.12.2026  8:07:05,76] Start  0a Sylt schliessen
+[11.12.2026  8:07:07,29] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  8:07:07,29] Start  0b HalligHooge schliessen
+[11.12.2026  8:07:10,76] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  8:07:10,77] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[11.12.2026  8:11:44,49] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[11.12.2026  8:11:44,51] Start  1b ant jars und ant jar (Sylt)
+[11.12.2026  8:11:50,63] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84983726 Bytes  11.12.2026 08:11
+[11.12.2026  8:11:50,66] Start  3 KliffLauf Xaver
+[11.12.2026  8:20:04,43] Ende   3 KliffLauf Xaver  - Exit 0
+[11.12.2026  8:20:04,44] Start  4 KliffLauf Oktober
+[11.12.2026  8:22:21,87] Ende   4 KliffLauf Oktober  - Exit 0
+--- Ergebnisse
+[Status_U8g_xaver]
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: Fehler 7,80e-16  [<= 1 %]
+  ok     Raster: Kegel = aufgeschüttet − abgetragen: 22333,4 gegen 22333,4 m³  [± 1 %]
+  info   Abbrüche: 207 von 277 gerechneten Stücken
+Fertig in 8,2 min. Alles in Ordnung.
+[Status_U8g_oktober]
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: Fehler 4,93e-17  [<= 1 %]
+  ok     Raster: Kegel = aufgeschüttet − abgetragen: 3591,4 gegen 3591,4 m³  [± 1 %]
+  info   Abbrüche: 70 von 96 gerechneten Stücken
+Fertig in 2,3 min. Alles in Ordnung.
+
+ENDE 11.12.2026  8:22:21,96
