@@ -1,0 +1,101 @@
+U4Lauf – Sylt 2, U4: Lauf xaver, Archiv C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\_u4\archiv_xaver
+  info   Lauf: Lauf 0.5 über daten\gebiet: Stufen G0 | G1 | G2 G3, mit Antrieb (ERA5, Windschub nach Charnock mit α aus ERA5), Start 2013-12-03T06:00:00Z, Kopplung 300 s, Anlauf 3.0 h, Mittel +0.00 m, AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler)); Aufbau 4,9 s
+  info   Hinweise beim Verdrahten: keine
+  info   Plan: 2013-12-03T06:00:00Z bis 2013-12-06T18:00:00Z (84 h), abgelegt ab 2013-12-05T06:00:00Z, Seegang ab 2013-12-04T18:00:00Z, Fenster G3 [250, 200, 400, 500]
+  2013-12-03T07:00:00Z: 0 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T08:00:00Z: 1 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T09:00:00Z: 1 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T10:00:00Z: 1 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T11:00:00Z: 1 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T12:00:00Z: 2 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T13:00:00Z: 2 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T14:00:00Z: 2 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T15:00:00Z: 2 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T16:00:00Z: 3 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T17:00:00Z: 3 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T18:00:00Z: 3 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T19:00:00Z: 4 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T20:00:00Z: 4 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T21:00:00Z: 4 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T22:00:00Z: 4 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-03T23:00:00Z: 5 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T00:00:00Z: 5 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T01:00:00Z: 5 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T02:00:00Z: 5 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T03:00:00Z: 6 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T04:00:00Z: 6 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T05:00:00Z: 6 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T06:00:00Z: 7 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T07:00:00Z: 7 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T08:00:00Z: 7 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T09:00:00Z: 7 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T10:00:00Z: 8 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T11:00:00Z: 8 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T12:00:00Z: 8 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T13:00:00Z: 9 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T14:00:00Z: 9 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T15:00:00Z: 9 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T16:00:00Z: 9 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T17:00:00Z: 10 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T18:00:00Z: 10 min gerechnet; Hs bis [0.0, 0.0] m
+  2013-12-04T19:00:00Z: 12 min gerechnet; Hs bis [2.68, 2.22] m
+  2013-12-04T20:00:00Z: 13 min gerechnet; Hs bis [2.77, 2.45] m
+  2013-12-04T21:00:00Z: 15 min gerechnet; Hs bis [2.86, 2.5] m
+  2013-12-04T22:00:00Z: 18 min gerechnet; Hs bis [2.92, 2.61] m
+  2013-12-04T23:00:00Z: 20 min gerechnet; Hs bis [3.05, 2.78] m
+  2013-12-05T00:00:00Z: 24 min gerechnet; Hs bis [3.16, 2.94] m
+  2013-12-05T01:00:00Z: 28 min gerechnet; Hs bis [3.17, 2.85] m
+  2013-12-05T02:00:00Z: 32 min gerechnet; Hs bis [3.13, 2.77] m
+  2013-12-05T03:00:00Z: 37 min gerechnet; Hs bis [3.1, 2.76] m
+  2013-12-05T04:00:00Z: 42 min gerechnet; Hs bis [3.14, 2.76] m
+  2013-12-05T05:00:00Z: 47 min gerechnet; Hs bis [3.2, 2.84] m
+  2013-12-05T06:00:00Z: 50 min gerechnet; Hs bis [3.35, 2.9] m
+  2013-12-05T07:00:00Z: 52 min gerechnet; Hs bis [3.61, 3.12] m
+  2013-12-05T08:00:00Z: 55 min gerechnet; Hs bis [3.99, 3.45] m
+  2013-12-05T09:00:00Z: 57 min gerechnet; Hs bis [4.46, 3.86] m
+  2013-12-05T10:00:00Z: 61 min gerechnet; Hs bis [4.85, 4.24] m
+  2013-12-05T11:00:00Z: 65 min gerechnet; Hs bis [5.47, 4.65] m
+  2013-12-05T12:00:00Z: 68 min gerechnet; Hs bis [6.08, 5.04] m
+  2013-12-05T13:00:00Z: 71 min gerechnet; Hs bis [6.84, 5.34] m
+  2013-12-05T14:00:00Z: 76 min gerechnet; Hs bis [7.22, 5.53] m
+  2013-12-05T15:00:00Z: 80 min gerechnet; Hs bis [7.25, 5.69] m
+  2013-12-05T16:00:00Z: 87 min gerechnet; Hs bis [7.11, 5.54] m
+  2013-12-05T17:00:00Z: 92 min gerechnet; Hs bis [6.93, 5.31] m
+  2013-12-05T18:00:00Z: 98 min gerechnet; Hs bis [6.96, 5.18] m
+  2013-12-05T19:00:00Z: 104 min gerechnet; Hs bis [7.16, 5.11] m
+  2013-12-05T20:00:00Z: 110 min gerechnet; Hs bis [7.39, 5.22] m
+  2013-12-05T21:00:00Z: 116 min gerechnet; Hs bis [7.38, 5.29] m
+  2013-12-05T22:00:00Z: 120 min gerechnet; Hs bis [7.13, 5.31] m
+  2013-12-05T23:00:00Z: 128 min gerechnet; Hs bis [6.96, 5.31] m
+  2013-12-06T00:00:00Z: 134 min gerechnet; Hs bis [6.93, 5.41] m
+  2013-12-06T01:00:00Z: 136 min gerechnet; Hs bis [6.98, 5.54] m
+  2013-12-06T02:00:00Z: 142 min gerechnet; Hs bis [7.02, 5.65] m
+  2013-12-06T03:00:00Z: 151 min gerechnet; Hs bis [7.04, 5.71] m
+  2013-12-06T04:00:00Z: 160 min gerechnet; Hs bis [7.03, 5.68] m
+  2013-12-06T05:00:00Z: 168 min gerechnet; Hs bis [7.0, 5.54] m
+  2013-12-06T06:00:00Z: 171 min gerechnet; Hs bis [6.93, 5.37] m
+  2013-12-06T07:00:00Z: 177 min gerechnet; Hs bis [6.81, 5.28] m
+  2013-12-06T08:00:00Z: 184 min gerechnet; Hs bis [6.68, 5.23] m
+  2013-12-06T09:00:00Z: 191 min gerechnet; Hs bis [6.56, 5.21] m
+  2013-12-06T10:00:00Z: 198 min gerechnet; Hs bis [6.42, 5.19] m
+  2013-12-06T11:00:00Z: 205 min gerechnet; Hs bis [6.41, 5.2] m
+  2013-12-06T12:00:00Z: 211 min gerechnet; Hs bis [6.4, 5.18] m
+  2013-12-06T13:00:00Z: 215 min gerechnet; Hs bis [6.28, 5.15] m
+  2013-12-06T14:00:00Z: 219 min gerechnet; Hs bis [6.16, 5.11] m
+  2013-12-06T15:00:00Z: 223 min gerechnet; Hs bis [6.03, 5.02] m
+  2013-12-06T16:00:00Z: 227 min gerechnet; Hs bis [5.99, 4.99] m
+  2013-12-06T17:00:00Z: 233 min gerechnet; Hs bis [6.06, 4.93] m
+  2013-12-06T18:00:00Z: 239 min gerechnet; Hs bis [6.03, 4.86] m
+  ok     Lauf: außerhalb der Stände gelesen: 0  [0]
+  info   Rechenzeit: 84,0 h Modellzeit in 238,5 min; Archiv 433 Stände des Wassers, 109 des Seegangs, 1556 MB
+  info   Archiv: 433 Stände, 2013-12-05T06:00:00Z bis 2013-12-06T18:00:00Z; {stufen=G0 | G1 | G2 G3, tide=EOT20 und Gleichgewichtstide, Anlauf 3.0 h, Mittel 0.0 m, wetter=ERA5, Windschub nach Charnock mit α aus ERA5, fenster3=250 200 400 500, seegang=28 × 36 Stützstellen, Rand aus ERA5, ab 36.0 h, Rückwirkung auf hydro über G2, G3 (Anlauf 1.0 h)}
+  info   Pegel Kampen: G3, Grund -7,98 m; 433 Stände, 433 nass; 0,01 bis 3,29 m NHN; 6 Hoch- und Niedrigwasser
+  info   Pegel List: G2, Grund -28,98 m; 433 Stände, 433 nass; 0,01 bis 3,77 m NHN; 6 Hoch- und Niedrigwasser
+  info   Pegel Hörnum: G2, Grund -10,93 m; 433 Stände, 433 nass; -0,05 bis 3,46 m NHN; 6 Hoch- und Niedrigwasser
+  info   Kampen gegen die Tafel von v1.0: Stau bis +2,75 m, im Mittel +1,83 m
+  info   List gegen die Vorhersage von PEGELONLINE: Stau bis +2,86 m, im Mittel +1,92 m
+  info   Hörnum gegen die Vorhersage von PEGELONLINE: Stau bis +2,88 m, im Mittel +1,78 m
+  ok     List: Scheitel Xaver gegen PEGELONLINE (HThw 06.12.2013): 3,77 m (2013-12-05T15:10:00Z) gegen 3,60 m  [+- 0,50 m [G]]
+  ok     Hörnum: Scheitel Xaver gegen PEGELONLINE (HThw 06.12.2013): 3,46 m (2013-12-05T15:05:00Z) gegen 3,55 m  [+- 0,50 m [G]]
+  info   Kampen: Scheitel Xaver: 3,29 m NHN (2013-12-05T14:40:00Z); Stau gegen die Tafel zur selben Zeit +2,43 m, größter Stau +2,75 m
+3 Pruefsteine. Alles in Ordnung.

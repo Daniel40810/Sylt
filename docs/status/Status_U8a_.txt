@@ -1,2 +1,10 @@
-Nachtlauf U8a (Xaver mit Nachlauf), gestartet 10.12.2026 16:46:21,08
-[10.12.2026 16:46:21,09] warte auf das Ende von U9b und auf 22 Uhr
+Nachtlauf U8a (Xaver mit Nachlauf), gestartet 11.12.2026  1:20:06,14
+[11.12.2026  1:20:06,14] ohne Warten (lauf_U8a_jetzt.cmd)
+[11.12.2026  1:20:06,14] los
+[11.12.2026  1:20:08,01] Start Lauf Xaver
+[11.12.2026  5:18:45,12] Ende Lauf Xaver - Exit 0
+[11.12.2026  5:18:45,12] Start Stroemung xaver
+[11.12.2026  5:25:43,86] Ende Stroemung xaver - Exit 0
+[11.12.2026  5:25:43,87] Start Seegang xaver
+[11.12.2026  6:18:08,38] Ende Seegang xaver - Exit 0
+ENDE 11.12.2026  6:18:08,38

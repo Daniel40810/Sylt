@@ -1,0 +1,51 @@
+StroemungLauf – com.dan.lauf.Stroemung 0.1 (Werkbuch HalligHooge Teil A, P11c1)
+
+_u4\archiv_xaver
+         Nachlauf: G3 UTM 32, O 453000–461000, N 6084000–6094000, Zelle 20 m, 400 × 500, 433 Stände zu 300 s (36,0 h), Boden fest; AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler)); Bau 3,1 s
+    1.0 h von 36.0 h, Rechnen 11 s, RMS bisher NaN cm
+    2.0 h von 36.0 h, Rechnen 21 s, RMS bisher 2.6 cm
+    3.0 h von 36.0 h, Rechnen 32 s, RMS bisher 2.6 cm
+    4.0 h von 36.0 h, Rechnen 42 s, RMS bisher 2.6 cm
+    5.0 h von 36.0 h, Rechnen 53 s, RMS bisher 2.9 cm
+    6.0 h von 36.0 h, Rechnen 64 s, RMS bisher 3.1 cm
+    7.0 h von 36.0 h, Rechnen 76 s, RMS bisher 3.2 cm
+    8.0 h von 36.0 h, Rechnen 87 s, RMS bisher 3.3 cm
+    9.0 h von 36.0 h, Rechnen 99 s, RMS bisher 3.7 cm
+   10.0 h von 36.0 h, Rechnen 112 s, RMS bisher 4.1 cm
+   11.0 h von 36.0 h, Rechnen 123 s, RMS bisher 4.3 cm
+   12.0 h von 36.0 h, Rechnen 135 s, RMS bisher 4.4 cm
+   13.0 h von 36.0 h, Rechnen 147 s, RMS bisher 4.4 cm
+   14.0 h von 36.0 h, Rechnen 159 s, RMS bisher 4.5 cm
+   15.0 h von 36.0 h, Rechnen 170 s, RMS bisher 4.5 cm
+   16.0 h von 36.0 h, Rechnen 182 s, RMS bisher 4.5 cm
+   17.0 h von 36.0 h, Rechnen 193 s, RMS bisher 4.6 cm
+   18.0 h von 36.0 h, Rechnen 205 s, RMS bisher 4.5 cm
+   19.0 h von 36.0 h, Rechnen 216 s, RMS bisher 4.5 cm
+   20.0 h von 36.0 h, Rechnen 228 s, RMS bisher 4.5 cm
+   21.0 h von 36.0 h, Rechnen 239 s, RMS bisher 4.6 cm
+   22.0 h von 36.0 h, Rechnen 251 s, RMS bisher 4.6 cm
+   23.0 h von 36.0 h, Rechnen 262 s, RMS bisher 4.6 cm
+   24.0 h von 36.0 h, Rechnen 274 s, RMS bisher 4.6 cm
+   25.0 h von 36.0 h, Rechnen 285 s, RMS bisher 4.6 cm
+   26.0 h von 36.0 h, Rechnen 296 s, RMS bisher 4.6 cm
+   27.0 h von 36.0 h, Rechnen 307 s, RMS bisher 4.6 cm
+   28.0 h von 36.0 h, Rechnen 319 s, RMS bisher 4.6 cm
+   29.0 h von 36.0 h, Rechnen 330 s, RMS bisher 4.6 cm
+   30.0 h von 36.0 h, Rechnen 341 s, RMS bisher 4.6 cm
+   31.0 h von 36.0 h, Rechnen 353 s, RMS bisher 4.6 cm
+   32.0 h von 36.0 h, Rechnen 364 s, RMS bisher 4.6 cm
+   33.0 h von 36.0 h, Rechnen 375 s, RMS bisher 4.6 cm
+   34.0 h von 36.0 h, Rechnen 386 s, RMS bisher 4.6 cm
+   35.0 h von 36.0 h, Rechnen 397 s, RMS bisher 4.6 cm
+   36.0 h von 36.0 h, Rechnen 408 s, RMS bisher 4.6 cm
+         Zeiten: Rechnen 408 s (11,3 s je Stunde Szenenzeit), Ablage 4 s, 433 Stände abgelegt, 0 Zellen mit neuem Boden
+  FEHLT  Prüfstein 15: Wasserstand gegen das Archiv (nasse Zellen, ab 2 h): RMS 4,6 cm, 95 % ≤ 7,4 cm, größte 298,2 cm, Mittel (Archiv − Nachlauf) -0,3 cm; 57581036 Vergleiche  [RMS ≤ 2 cm, 95 % ≤ 10 cm [G]]
+         Prüfstein 15 aufgeteilt: Randstreifen (10 Zellen): RMS 4,1 cm, Anteil der Vergleiche 11 %, Anteil am Quadrat 9 %; innen flach (Tiefe < 0,5 m): RMS 14,0 cm, Anteil der Vergleiche 3 %, Anteil am Quadrat 32 %; innen tief: RMS 3,8 cm, Anteil der Vergleiche 86 %, Anteil am Quadrat 60 %
+         Größte Abweichung: Zelle 110, 5 (O 455210, N 6084110), 22,42 h nach dem ersten Stand, Tiefe im Archiv 0,54 m
+  ok     Prüfstein 16: Massenbilanz des Beckens (Zellen 133–266 × 166–333): ΔV 2,524e+06 m³, Zufluss über den Rand 2,524e+06 m³, Spanne des Volumens 8,647e+06 m³: Fehler 9,8e-10  [≤ 1 % der Spanne [G]]
+         Bilanz von G3: V₀ 3,661e+08 m³, V 4,244e+08 m³, Zufluss 1,218e+10 m³, Abfluss 1,212e+10 m³, abgeschnitten 5,93e-08 m³
+         Dauer: 417 s
+
+Attest: C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8a_Stroemung_xaver.md
+
+2 Prüfsteine. 1 Verstoß.

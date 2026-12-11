@@ -1,0 +1,28 @@
+Lauf U5m (Sylt 2: Flanke und Auge als Vorgabe, dann Xaver), gestartet 11.12.2026  1:10:06,91
+[11.12.2026  1:10:06,92] Start  0a Sylt schliessen
+[11.12.2026  1:10:08,43] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  1:10:08,44] Start  0b HalligHooge schliessen
+[11.12.2026  1:10:11,93] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  1:10:11,94] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[11.12.2026  1:14:41,26] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[11.12.2026  1:14:41,28] Start  1b ant jars und ant jar (Sylt)
+[11.12.2026  1:14:48,11] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84726967 Bytes  11.12.2026 01:14
+[11.12.2026  1:14:48,14] Start  2 Sylt oktober, am_kliff (wasser.mess 0)
+[11.12.2026  1:16:51,88] Ende   2 Sylt oktober, am_kliff (wasser.mess 0)  - Exit 0
+[11.12.2026  1:16:51,89] Start  2 Sylt oktober, spuelsaum (wasser.mess 0)
+[11.12.2026  1:18:28,75] Ende   2 Sylt oktober, spuelsaum (wasser.mess 0)  - Exit 0
+[11.12.2026  1:18:28,77] Start  2 Sylt oktober, see_tief_auge (wasser.mess 0)
+[11.12.2026  1:20:05,82] Ende   2 Sylt oktober, see_tief_auge (wasser.mess 0)  - Exit 0
+--- Bilder/s
+[Status_U5m_bild_am_kliff]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 35,0 Bilder/s, 46,4 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5m_bild_am_kliff.txt.ps]
+[Status_U5m_bild_see_tief_auge]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 32,0 Bilder/s, 42,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5m_bild_see_tief_auge.txt.ps]
+[Status_U5m_bild_spuelsaum]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 30,4 Bilder/s, 40,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5m_bild_spuelsaum.txt.ps]
+
+ENDE 11.12.2026  1:20:06,09

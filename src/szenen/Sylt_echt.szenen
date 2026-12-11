@@ -25,6 +25,7 @@ ansicht.am_kliff.hoehe          = 1.7 boden
 ansicht.am_kliff.richtung       = 18                  # die Wand entlang nach Nordnordost
 ansicht.am_kliff.neigung        = 10
 ansicht.am_kliff.bildwinkel     = 55
+ansicht.am_kliff.wasser       = 0.2                 # seit U5b-3 (F72 A): Auge rund 1,5 m über dem mittleren Wasser, die Kämme ragen über die Kimm
 
 ansicht.treppe.name             = Treppe
 ansicht.treppe.ort              = 456819 6089900      # 66 m landwärts: auf halber Höhe einer Strandtreppe (die Treppe kommt mit U9)
@@ -46,6 +47,7 @@ ansicht.spuelsaum.hoehe         = 0.6 boden
 ansicht.spuelsaum.richtung      = 292                 # in die anlaufende See
 ansicht.spuelsaum.neigung       = -2
 ansicht.spuelsaum.bildwinkel    = 55
+ansicht.spuelsaum.wasser      = 0.2                 # seit U5b-3 (F72 A): Auge rund 1,5 m über dem mittleren Wasser, die Kämme ragen über die Kimm
 
 ansicht.quermarkenfeuer.name    = Quermarkenfeuer
 ansicht.quermarkenfeuer.ort     = 457603 6091134      # 40 m südlich des Turms auf dem Kiesweg (seit U9a)
@@ -159,3 +161,21 @@ ansicht.see_tief.hoehe          = 3.2 nhn
 ansicht.see_tief.richtung       = 315
 ansicht.see_tief.neigung        = 0
 ansicht.see_tief.bildwinkel     = 55
+
+# Nur für Proben (Sylt Werkbuch 2, U5b-3): dieselben Orte mit tieferem Auge. Ansicht.hebe hält das Auge bei Spiegel + Hs/2
+# + „wasser“ (Vorgabe 1,5 m); mit 0,2 steht es rund 1,5 m über dem mittleren Wasser, die Kämme (bis +2,4 m) ragen darüber.
+ansicht.see_tief_auge.name      = See, Auge tief (Probe U5b-3)
+ansicht.see_tief_auge.ort       = 456210 6089300
+ansicht.see_tief_auge.hoehe     = 3.2 nhn
+ansicht.see_tief_auge.richtung  = 315
+ansicht.see_tief_auge.neigung   = 0
+ansicht.see_tief_auge.bildwinkel = 55
+ansicht.see_tief_auge.wasser    = 0.2
+
+ansicht.spuelsaum_auge.name     = Spülsaum, Auge tief (Probe U5b-3)
+ansicht.spuelsaum_auge.ort      = 456390 6089000
+ansicht.spuelsaum_auge.hoehe    = 0.6 boden
+ansicht.spuelsaum_auge.richtung = 292
+ansicht.spuelsaum_auge.neigung  = -2
+ansicht.spuelsaum_auge.bildwinkel = 55
+ansicht.spuelsaum_auge.wasser   = 0.2

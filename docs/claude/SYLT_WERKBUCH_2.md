@@ -1,6 +1,8 @@
 # Sylt Werkbuch 2 — Umstieg auf den neuen Kern und das Steuerhaus
 
-**Stand: 10.12.2026, Entwurf 38: Einbrüche der Bildrate behoben (U5b-2). Der Bau der Seegangsfläche nimmt der Bildschleife den Prozessor nicht mehr (eigenes Becken niedriger Priorität), der Auflauf setzt sich in der Sturmflut nicht mehr jedes Bild neu, und der Bau wartet nicht mehr auf das ganze Gerät: im Zeitraffer 30 kein Bild mehr unter 16 Bilder/s (vorher 6), die erste Fläche steht in Echtzeit nach rund 41 s (vorher nach über 100 s). Die Sturmsee ist nicht zu klein: Karte und Netz tragen in der App 3 m (Kämme bis +2,4 m). Sie wirkt ruhig, weil ihre Flanken im Bild kaum Kontrast haben und die Steuerung das Auge über die Kämme hebt. Offen: die Optik der Sturmsee (U5b-3)** (Abschnitt 9, U5).
+**Stand: 11.12.2026, Entwurf 39: Befund zur Optik der Sturmsee (U5b-3) mit Bildern vorher und nachher, am Bild noch nichts gedreht. Spiegelung je Flanke (Vorschlag hinter `-Dwasser.mess=524288`) ist physikalisch richtig, ändert das Bild aber nur wenig: Die Neigung der Sturmsee steckt fast ganz in den kurzen Wellen, die keine Geometrie haben. Den größten Unterschied macht das tiefere Auge (Kämme über der Kimm), allein in Sylt einstellbar. Der Schaum ist das zweite Problem: Das Schaumfeld zeigt grauen alten Schaum und fast keine weißen Köpfe, die Statistik jenseits 1 km weiche Flecken. Entschieden nach Claudes Ermessen (Daniel, 01:07): F71 A, F72 A, F73 B; Lauf U5m baut beides ein und rechnet danach Xaver** (Abschnitt 9, U5b-3).
+
+**Entwurf 38 (10.12.2026):** Einbrüche der Bildrate behoben (U5b-2). Der Bau der Seegangsfläche nimmt der Bildschleife den Prozessor nicht mehr (eigenes Becken niedriger Priorität), der Auflauf setzt sich in der Sturmflut nicht mehr jedes Bild neu, und der Bau wartet nicht mehr auf das ganze Gerät: im Zeitraffer 30 kein Bild mehr unter 16 Bilder/s (vorher 6), die erste Fläche steht in Echtzeit nach rund 41 s (vorher nach über 100 s). Die Sturmsee ist nicht zu klein: Karte und Netz tragen in der App 3 m (Kämme bis +2,4 m). Sie wirkt ruhig, weil ihre Flanken im Bild kaum Kontrast haben und die Steuerung das Auge über die Kämme hebt. Offen: die Optik der Sturmsee (U5b-3)** (Abschnitt 9, U5).
 
 - **Bei Claude geprüft:** `U4Lauf` übersetzt gegen `Renderer.jar` (Klassen in `tools/klassen`); der Prüfteil an Hooges Archiv der Oktober-Sturmflut (`_p8c`, dieselben G0–G2): List RMSE 0,28 m, Hörnum 0,27 m gegen PEGELONLINE, Scheitel 0,32 bzw. 0,46 m zu tief (Hooges Archiv endet um 00 UTC, vor dem gemessenen Scheitel). `Sylt.szenen` liest sich mit vier Szenarien.
 - **Nicht geprüft:** die Läufe selbst, Rechenzeit und Platz, jedes Bild aus dem Archiv.
@@ -1359,6 +1361,46 @@ Weg nach F60/F61, aber einfacher als geplant: Die Wand wird beim Backen gerechne
 **U5b-3, nächster Schritt (Vorschlag Claude):** die Optik der Sturmsee im Netz, zuerst als Befund, dann als Vorschlag mit Bildern vorher und nachher: was `netz_rumpf.glsl` bei bedecktem Himmel und hohem Schwebstoff aus Spiegelung und Eigenfarbe macht, wie viel Schaum die Kämme bei 16–24 m/s tragen, und ob das Auge am Strand tiefer stehen darf. Das trifft Hooge mit; deshalb vorher fragen, bevor am Bild gedreht wird.
 
 
+**U5b-3 (11.12., 00:25–01:05, Claude; Bau und Bilder am Ryzen): die Optik der Sturmsee – Befund mit Bildern vorher und nachher.** Am Bild ist nichts gedreht: Der Vorschlag liegt hinter einem Schalter, ohne ihn ist alles bitgleich (auch Hooge).
+
+- **Gebaut (Renderer, Schalter aus):** `wasser.glsl` Bit `MESS_FLANKE_NEU` = 524288; `wasser_optik.glsl` `optikNetz` und im Zweig des Schalters Stärke der Spiegelung und Durchlass aus der Tafel `flaeche` mit cos zur Normalen der langen Wellen und nur der unaufgelösten Varianz (Rest + Kräuselung); `netz_rumpf.glsl` setzt `optikNetz`; `Wasserbild.mess` vorbelegt aus `-Dwasser.mess=<Bits>` (Vorgabe 0). Alle 196 Shader übersetzen (shaderc, bei Claude). Originale in `Renderer\_to_delete\vorU5b3`.
+- **Sylt:** `src/szenen/Sylt_echt.szenen` mit zwei Probe-Ansichten `see_tief_auge` und `spuelsaum_auge` (`wasser = 0.2`); `tools/u5l_probe.ps1` (wie `u3_probe.ps1`, dazu `-Projekt`, `-Jar`, `-Zeitraffer`); `tools/lauf_U5l.cmd` (Bau, zehn Bilder, 00:35–00:58).
+
+**Befund 1 – Spiegelung je Flanke.** Seit P10d (F103 A) gilt die Stärke der Spiegelung gegen die Senkrechte mit der ganzen Varianz der Neigung; die gezeichnete Normale wählt nur, welcher Himmel gespiegelt wird. Beide Flanken einer gezeichneten Welle spiegelten also gleich stark. Im Netz trägt die Geometrie die Wellen ihrer Normalen und verdeckt die abgewandten Flanken selbst, dort gehört die Stärke zur Flanke. Mit dem Schalter (`U5b3_Sturmsee_vorher_nachher.png`, Mitte):
+
+| Probe | vorher | je Flanke |
+|---|---|---|
+| See 300 m vor der Wasserlinie (`see_tief`), Streuung der Helligkeit je Zeile, nah | 7,4–8,4 | 9,4–10,2 |
+| dasselbe, an der Kimm | 6,1 | 6,7 |
+| Brandung vom Strand (`brandung`), Streuung der Formen | 8,2 | 8,4 |
+| HalligHooge, Brandung vor dem Japsand | 37,6 | 37,9 (gleich bis auf die Zeit) |
+| Bilder/s (`see_tief`) | 32,4 | 32,9 |
+
+Die Wirkung ist klein, weil die Sturmsee ihre Neigung fast ganz in den kurzen Wellen der Windsee trägt: Die langen Wellen im Netz (Hs 3 m, Tp 9,6 s, rund 140 m lang) neigen sich um rund 4°, der unaufgelöste Rest streut bei 16 m/s nach Cox und Munk um rund 12° je Richtung (geschätzt, nicht im Bild gemessen). Der flache Kontrast der Sturmsee ist also zum größten Teil richtig; was ihr fehlt, sind die Kämme über der Kimm und der Schaum. Hooge ändert sich sichtbar nicht.
+
+**Befund 2 – Höhe des Auges.** `Ansicht.hebe` hält das Auge bei Spiegel + Hs/2 + `wasser` (1,5 m); bei Hs 2,6 m steht es 2,8 m über dem mittleren Wasser, und kein Kamm (bis +2,4 m) ragt über die Kimm. Mit `wasser = 0.2` steht es rund 1,5 m darüber: Die Kimm wird zackig, die Dünung steht als dunkle Rücken im Bild (`U5b3_Sturmsee_vorher_nachher.png`, rechts). Das ist der deutlichste Unterschied. Es kostet Bilder/s (27,5 statt 32,9: mehr Wasser bis zur Kimm). Am Spülsaum hilft es kaum (dort ist die See flach und grau vom alten Schaum). Das Auge kann dabei in einen Kamm geraten (Abstand rund 0,2 m zu den Kämmen am Auge); in 90 s ist es nicht geschehen. Der Schlüssel `wasser` gilt je Ansicht, Hooge bleibt unberührt.
+
+**Befund 3 – Schaum auf den Kämmen** (`U5b3_Schaum_Befund.png`). Erwartet bei 15,9 m/s: Monahan 4,8 %, Callaghan 2,8 %, das Feld ist auf ihr Mittel kalibriert (rund 3,6 %, S4a-3). Im Bild (`see_tief`, Anteil heller als das 1,3-Fache der Zeile):
+
+| | hell > 1,3 | weiß > 1,6 |
+|---|---|---|
+| Schaumfeld (bis 1 km, wie in der App) | 2–3,5 % | 0–0,4 % |
+| Statistik (`-Dwasser.mess=8`, wie jenseits 1 km) | 15,6 % | 4,4 % |
+
+Das Feld trägt die Menge, aber sie liegt fast ganz als alter Schaum da: Albedo 0,1 und durchlässig (S4b-2), dazu das Wabennetz in den Flecken. Frische weiße Köpfe auf den Kämmen sind selten, weil frischer Schaum nur wenige Sekunden frisch bleibt (τ 4 s) und die Quelle der Windsee nur auf aufgelösten Kämmen sitzt. Die Statistik jenseits 1 km zeichnet weiche graue Flecken von 10–30 m statt Köpfen; das sieht man am Wechsel bei 1 km. Das ist der zweite Grund, warum die See ruhig wirkt.
+
+**Daneben:** Die Treppenkante am Schaumband und am Rand des Sands ist auch in `brandung` zu sehen (unverändert, nicht untersucht). Die Bilder für Hooge liefen im Zeitraffer 300 (die Einstellung `zeitraffer` griff dort nicht), alt und neu liegen 7 min Modellzeit auseinander. Das erste Bild nach dem Bau (`U5l_see_tief_alt.png`) stand erst bei 13:00:22, noch ohne Schaumfeld; als vorher gilt `U5k_see_tief.png` (13:01:13, gleicher Stand ohne Schalter).
+
+**Fragen zu U5b-3:**
+
+- **F71 – Spiegelung je Flanke.** A: als Vorgabe übernehmen (physikalisch richtig, wenig sichtbar, kostet nichts; Hooge sichtbar unverändert, aber nicht mehr bitgleich, dessen Prüfungen laufen mit). B: Schalter bleibt aus, nur für Vergleiche. C: wieder ausbauen.
+- **F72 – Auge.** A: in Sylt `wasser = 0.2` für die Ansichten über der See und am Wasser (Renderer unverändert, Hooge unberührt). B: die Regel in `Ansicht.hebe` ändern (ohne Hs/2, mit dem Wasser am Auge) – trifft Hooge. C: so lassen.
+- **F73 – Schaum als U5b-4.** A: Schaumfeld und Statistik nachziehen: frische Köpfe auf den Kämmen länger weiß und dichter (Anteil frischer Köpfe gegen W_A nach Callaghan messen), Statistik jenseits 1 km als Köpfe statt Flecken; zuerst Befund und Bilder, Schalter wie hier. B: zurückstellen.
+- **Entscheidung (Daniel, 01:07: „Entscheide nach deinem Ermessen“, kein Staatsakt; am Ende des Projekts ein größerer Lauf zum Nivellieren):** F71 A – Spiegelung je Flanke ist Vorgabe (Bit 524288 heißt jetzt `MESS_FLANKE_ALT` und zeichnet wie bis U5b-2); Hooge ist damit nicht mehr bitgleich, sieht aber gleich aus, seine Prüfungen sind nicht gelaufen. F72 A – `wasser = 0.2` in `Sylt.szenen` und `Sylt_echt.szenen` für Am Kliff und Spülsaum (die übrigen Ansichten liegen hoch über dem Wasser). F73 B – Schaum zurückgestellt bis zum Nivellieren: Menge und Albedo sind kalibriert (S4a-3, S4b-2, Koepke); dass gealterter Schaum unter bedecktem Himmel kaum heller ist als das spiegelnde Wasser, ist zum großen Teil Physik.
+- **Lauf U5m (ab 01:10, Claude gestartet):** Bau, drei Kontrollbilder im Oktober (Am Kliff, Spülsaum, `see_tief_auge`), danach ohne Pause `lauf_U8a_jetzt.cmd` (Xaver mit Nachlauf, rund 5–6 h, fertig gegen 7 Uhr). Während Xaver läuft, wird am Ryzen nichts gebaut (das Jar ist offen). **Ergebnis:** Bau Exit 0 (`Renderer.jar` 01:14, 84 726 967 Bytes); Bilder/s Am Kliff 35,0, Spülsaum 32,0, See mit tiefem Auge 30,4 – alle drei halten ≥ 30 (`U5b3_eingebaut.png`). Xaver läuft seit 01:20.
+- **Nachtlauf U8a (Xaver)** hat am 10.12. nicht begonnen (Status nur „warte“, kein „los“ nach 22 Uhr; vermutlich war das Fenster zu). `tools\lauf_U8a_jetzt.cmd` (ohne Warten, sonst gleich) liegt bereit; der Start per Doppelklick wurde mir hier nicht freigegeben. Rund 5–6 h.
+
+
 ### U4 bis U12 — Umriss
 
 | Stufe | Wo | Lieferumfang | Abnahme |
@@ -1390,10 +1432,12 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 
 ## 11. Offene Punkte
 
-- **U5b-3:** Optik der Sturmsee (Kontrast der Flanken, Schaum auf den Kämmen, Höhe des Auges am Strand); Befund in Abschnitt 9, U5b-2. Dazu die Treppenkante am Schaumband, das Mittel der Bilder/s an der Kliffkante (22,8) und der Zeitraffer 300 im Szenario Oktober.
+- **U5b-3:** entschieden (F71 A, F72 A, F73 B), eingebaut mit Lauf U5m. Offen in U5: die Treppenkante am Schaumband, das Mittel der Bilder/s an der Kliffkante (22,8) und der Zeitraffer 300 im Szenario Oktober.
+- **Nicht committet (U5b-3):** im Renderer `render/water/wasser.glsl`, `wasser_optik.glsl`, `netz_rumpf.glsl`, `Wasserbild.java`; in Sylt `src/szenen/Sylt_echt.szenen`, `tools/u5l_probe.ps1`, `tools/lauf_U5l.cmd`, `tools/lauf_U8a_jetzt.cmd`, Bilder und Status `U5l_*`, dieses Werkbuch.
+- **Xaver (U8a):** rechnet im Anschluss an Lauf U5m (`tools\lauf_U8a_jetzt.cmd`).
+- **Zum Nivellieren am Ende (Daniel, 11.12.):** Schaum auf den Kämmen (F73), Hooges Prüfungen mit dem Renderer ab U5b-3, Messlatte der Bilder/s.
 - **Nicht committet (U5b-2):** im Renderer `lauf/Seegangsflaeche.java`, `lauf/Auflauf.java`, `lauf/Flaechenwart.java`, `lauf/Buehne.java`, `physics/waves/gpu/NahfeldKarte.java`; in Sylt `src/szenen/Sylt_echt.szenen`, `tools/lauf_U5d.cmd` bis `lauf_U5k.cmd`, `tools/SyltSeeMass.java`, `SyltBauProbe.java`, `SyltBauProbe2.java`, die Statusdateien und Bilder `U5d` bis `U5k` und dieses Werkbuch. Die Originale der fünf Dateien des Renderers liegen bei Claude.
 - `Sylt\_transfer\cloud` (Quelle und Archivfenster für Claudes Umgebung, rund 1 GB) kann weg.
-- **Nachtlauf U8a** (22:00, Xaver) rechnet mit dem Renderer von 21:24.
 - **Läufe:** U4a läuft seit 02:09 (Oktober, dann Xaver, dann Bilder; Ende gegen 10:30), danach von selbst `lauf_U5a.cmd` (rund 25 min). Beide startet und überwacht Claude.
 - Erledigt: F49–F53 alle A (01:30).
 - Erledigt: Sichtprüfung U3b („passt“: Menüleiste, HUD, neun Ansichten), U3 abgenommen (01:27).
@@ -1462,3 +1506,4 @@ Jede Stufe ab U4 bekommt vor ihrem Beginn hier einen eigenen Abschnitt mit Liefe
 | 10.12.2026 | U4 | Befund (Archive über `Lauf.Einstellung`, zwei Tage Einschwingen, Messung nur Oktober und Xaver), Zuschnitt U4a/U4b, Fragen F49–F53 offen; nichts gebaut | unverändert | unverändert |
 | 10.12.2026 | U4a | F49–F53 alle A (01:30); gebaut: `U4Lauf` (Lauf mit Archiv, Prüfung an Kampen, List, Hörnum), vier Szenarien, `lauf_U4a.cmd`; Prüfteil an Hooges Oktober-Archiv erprobt; Lauf offen | unverändert | unverändert |
 | 10.12.2026 | U5b-2 | Einbrüche der Bildrate behoben (Becken des Baus, Auflauf, `NahfeldKarte.close`, Anlauf vom Ziel): Zeitraffer 30 kleinster Wert 16,5 statt 5,9, erste Fläche nach 41 s; Sturmsee: Karte und Netz tragen 3 m, das Bild zeigt sie kaum (Kontrast, Auge über den Kämmen); U5b-3 offen | 10.12.2026 21:24, 84 719 531 Bytes, MD5 `bd40ff54…` | im Lauf neu gebaut |
+| 11.12.2026 | U5b-3 | Befund Optik der Sturmsee mit Bildern: Spiegelung je Flanke (Schalter `wasser.mess=524288`, Vorgabe aus) wenig sichtbar; tieferes Auge deutlich; Schaumfeld zeigt kaum weiße Köpfe; F71–F73 offen | 11.12.2026 00:40, 84 727 007 Bytes | im Lauf neu gebaut |

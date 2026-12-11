@@ -1,0 +1,3 @@
+﻿Probe brandung (seegang, 90 s, Aufnahme nach 82 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\HalligHooge.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5l_bild_hooge_alt.properties" --sekunden 90
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5l_hooge_alt.png
+Exit der App: 2

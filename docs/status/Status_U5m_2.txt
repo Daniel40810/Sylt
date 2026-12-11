@@ -1,0 +1,7 @@
+Status_U5m_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u5l_probe.ps1" -Szenario oktober -Ansicht am_kliff -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5m_am_kliff.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5m_bild_am_kliff.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u5l_probe.ps1" -Szenario oktober -Ansicht spuelsaum -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5m_spuelsaum.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5m_bild_spuelsaum.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u5l_probe.ps1" -Szenario oktober -Ansicht see_tief_auge -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5m_see_tief_auge.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5m_bild_see_tief_auge.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"

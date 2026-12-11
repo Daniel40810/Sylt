@@ -1,0 +1,79 @@
+﻿# u5l_probe.ps1 - Sylt 2, U5b-3 (Sylt Werkbuch 2): wie u3_probe.ps1, dazu -Projekt und -Jar (auch fuer HalligHooge) und
+# -Zeitraffer (in die Einstellungen; gilt fuer das Szenario der Einstellungen).
+# Bisher u3_probe.ps1:
+# Schreibt eine frische Einstellungsdatei (Szenario, Ansicht, Qualitaet Mittel, Fenster maximiert, Ton aus), startet
+# dist\Sylt.jar mit --sekunden (Probe des Steuerhauses: Bilder/s im Mittel der zweiten Haelfte), nimmt nach -Aufnahme
+# Sekunden das Fenster der App als PNG auf und wartet auf das Ende. Rueckgabe: Exit der App (2 heisst bei der Probe:
+# Pruefstein 4 des Steuerhauses, 30 Bilder/s, nicht erreicht - kein Abbruch), 90: kein Fenster gefunden.
+#   powershell -File tools\u3_probe.ps1 -Ansicht am_kliff -Bild docs\status\U3a_am_kliff.png -Log docs\status\x.txt [-Weitere "--menueprobe"]
+param(
+    [Parameter(Mandatory = $true)][string]$Ansicht,
+    [Parameter(Mandatory = $true)][string]$Bild,
+    [Parameter(Mandatory = $true)][string]$Log,
+    [string]$Szenario = 'sommerabend',
+    [int]$Sekunden = 60,
+    [int]$Aufnahme = 50,
+    [string]$Weitere = '',
+    [string]$Projekt = '',
+    [string]$Jar = 'dist\Sylt.jar',
+    [string]$Zeitraffer = ''
+)
+$ErrorActionPreference = 'Stop'
+Add-Type -AssemblyName System.Drawing
+Add-Type @"
+using System;
+using System.Runtime.InteropServices;
+public static class U3Fenster {
+    [StructLayout(LayoutKind.Sequential)] public struct RECT { public int L, T, R, B; }
+    [DllImport("user32.dll")] public static extern bool SetProcessDPIAware();
+    [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
+    [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
+}
+"@
+[void][U3Fenster]::SetProcessDPIAware()
+$projekt = if ($Projekt) { $Projekt } else { Split-Path -Parent $PSScriptRoot }
+$einst = [IO.Path]::ChangeExtension($Log, '.properties')
+$z = @("szenario=$Szenario", "ansicht=$Ansicht", 'qualitaet=mittel', 'fenster.maximiert=true', 'ton=false')
+if ($Zeitraffer) { $z += "zeitraffer=$Zeitraffer" }
+[IO.File]::WriteAllLines($einst, $z, (New-Object Text.UTF8Encoding($false)))
+$argumente = @('-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8', '--enable-native-access=ALL-UNNAMED', '-Xmx12g',
+    '-Dorg.lwjgl.system.stackSize=256', '-jar', $Jar, '--einstellungen', ('"' + $einst + '"'), '--sekunden', "$Sekunden")
+if ($Weitere) { $argumente += @($Weitere -split '\s+' | Where-Object { $_ }) }
+"Probe $Ansicht ($Szenario, $Sekunden s, Aufnahme nach $Aufnahme s): java " + ($argumente -join ' ') | Out-File -FilePath "$Log.ps.txt" -Encoding utf8
+$p = Start-Process -FilePath 'java' -ArgumentList $argumente -WorkingDirectory $projekt -NoNewWindow -PassThru `
+    -RedirectStandardOutput $Log -RedirectStandardError "$Log.err"
+$null = $p.Handle          # sonst liefert ExitCode nach Start-Process -PassThru nichts
+$fenster = $false
+$bis = (Get-Date).AddSeconds($Aufnahme)
+while ((Get-Date) -lt $bis -and -not $p.HasExited) { Start-Sleep -Milliseconds 500 }
+if (-not $p.HasExited) {
+    $p.Refresh()
+    $h = $p.MainWindowHandle
+    if ($h -ne [IntPtr]::Zero) {
+        [void][U3Fenster]::SetForegroundWindow($h)
+        Start-Sleep -Milliseconds 700
+        $r = New-Object U3Fenster+RECT
+        [void][U3Fenster]::GetWindowRect($h, [ref]$r)
+        $b = [Math]::Max(1, $r.R - $r.L); $hh = [Math]::Max(1, $r.B - $r.T)
+        $bmp = New-Object Drawing.Bitmap($b, $hh)
+        $g = [Drawing.Graphics]::FromImage($bmp)
+        $g.CopyFromScreen($r.L, $r.T, 0, 0, $bmp.Size)
+        $g.Dispose()
+        $bmp.Save($Bild, [Drawing.Imaging.ImageFormat]::Png)
+        $bmp.Dispose()
+        $fenster = $true
+        "Aufnahme: Fenster $b x $hh bei $($r.L), $($r.T) -> $Bild" | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
+    } else {
+        'Aufnahme: kein Fenster der App gefunden' | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
+    }
+}
+if (-not $p.WaitForExit(($Sekunden + 180) * 1000)) {
+    Stop-Process -Id $p.Id -Force
+    'App nach der Zeit hart beendet' | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
+    exit 91
+}
+$p.WaitForExit()
+$e = $p.ExitCode
+"Exit der App: $e" | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
+if (-not $fenster -and $e -eq 0) { exit 90 }
+exit $e

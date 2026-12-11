@@ -1,0 +1,3 @@
+﻿Probe brandung (oktober, 90 s, Aufnahme nach 82 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5l_bild_brandung_alt.properties" --sekunden 90 --szenen src\szenen\Sylt_echt.szenen
+Aufnahme: Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U5l_brandung_alt.png
+Exit der App: 2

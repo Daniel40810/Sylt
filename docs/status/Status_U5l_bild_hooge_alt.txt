@@ -1,0 +1,65 @@
+Steuerhaus: Prüfstein 1: Startbild nach 1,62 s (seit Start der JVM)
+Steuerhaus: Prüfstein 7: 193 Befehle, keine Taste doppelt oder bei der Kamera
+HalligHooge: Bühne offen nach 3,1 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Einblendungen, Maß 1.25; Ortsnamen: 50 von 90 aus C:\Users\Dan40810\Documents\NetBeansProjects\HalligHooge\daten\gebiet\orte.txt
+Steuerhaus: Regie: 8 Regiebücher [Ein Tag auf Hooge, Landunter an der Hanswarft, Xaver, 5./6. Dezember 2013, Strömung, Was das Wasser trägt, Luft über dem Watt, Hooge, Seegang], 12 Fahrten, 9 Lesezeichen
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Flotte: Netz trawler.netz – 32692 Dreiecke, Atlas 3072 × 3072
+Flotte: trawler fischt (t 208800 s)
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Bühne: langes Bild 3,92 s bei 2026-10-25T10:00:00.000240088Z: vorher 0,049 s, zu 0,084 s (Stände 0,050 s, Seegang 0,012 s, Rest 0,022 s), Auflagen 0,001 s, Karte 3,783 s; Speicherbereinigung im Bild 0,06 s
+Flotte: trawler liegt vor Anker (t 208875 s)
+Steuerhaus: Prüfstein 1: erstes Bild des Szenarios 33,47 s nach dem Start der App, 34,98 s seit Start der JVM
+         25.10.2026 11:00:00 MEZ · Pegel Hooge +1,55 m NHN · Wind 14,9 m/s · Zeitraffer 300 · 0,0 Bilder/s · Archiv archiv · 1 Bilder in 2 s
+Flotte: trawler liegt vor Anker (t 208950 s)
+Bühne:   langes Bild 3,92 s bei 2026-10-25T10:00:00.000240088Z: vorher 0,049 s, zu 0,084 s (Stände 0,050 s, Seegang 0,012 s, Rest 0,022 s), Auflagen 0,001 s, Karte 3,783 s; Speicherbereinigung im Bild 0,06 s; Karte danach: Wetter, Himmel vorher 41,68 ms, Wasser 26,93 ms, Häuser, Kopf 15,78 ms, Gelände, Gestalt 10,88 ms
+         25.10.2026 11:11:52 MEZ · Pegel Hooge +1,64 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 29,4 Bilder/s · Archiv archiv · 51 Bilder in 2 s
+         25.10.2026 11:21:55 MEZ · Pegel Hooge +1,71 m NHN · Wind 15,5 m/s · Zeitraffer 300 · 26,8 Bilder/s · Archiv archiv · 55 Bilder in 2 s
+         25.10.2026 11:31:48 MEZ · Pegel Hooge +1,77 m NHN · Wind 15,7 m/s · Zeitraffer 300 · 39,4 Bilder/s · Archiv archiv · 63 Bilder in 2 s
+         25.10.2026 11:41:52 MEZ · Pegel Hooge +1,83 m NHN · Wind 16,0 m/s · Zeitraffer 300 · 18,2 Bilder/s · Archiv archiv · 37 Bilder in 2 s
+         25.10.2026 11:51:36 MEZ · Pegel Hooge +1,89 m NHN · Wind 16,2 m/s · Zeitraffer 300 · 16,3 Bilder/s · Archiv archiv · 35 Bilder in 2 s
+         25.10.2026 12:01:39 MEZ · Pegel Hooge +1,95 m NHN · Wind 16,4 m/s · Zeitraffer 300 · 15,4 Bilder/s · Archiv archiv · 39 Bilder in 2 s
+         25.10.2026 12:11:55 MEZ · Pegel Hooge +2,01 m NHN · Wind 16,3 m/s · Zeitraffer 300 · 20,0 Bilder/s · Archiv archiv · 38 Bilder in 2 s
+         25.10.2026 12:21:59 MEZ · Pegel Hooge +2,06 m NHN · Wind 16,3 m/s · Zeitraffer 300 · 25,1 Bilder/s · Archiv archiv · 49 Bilder in 2 s
+         25.10.2026 12:32:01 MEZ · Pegel Hooge +2,11 m NHN · Wind 16,2 m/s · Zeitraffer 300 · 28,7 Bilder/s · Archiv archiv · 62 Bilder in 2 s
+         25.10.2026 12:41:54 MEZ · Pegel Hooge +2,15 m NHN · Wind 16,1 m/s · Zeitraffer 300 · 35,8 Bilder/s · Archiv archiv · 71 Bilder in 2 s
+         25.10.2026 12:52:04 MEZ · Pegel Hooge +2,19 m NHN · Wind 16,0 m/s · Zeitraffer 300 · 25,9 Bilder/s · Archiv archiv · 55 Bilder in 2 s
+         25.10.2026 13:02:10 MEZ · Pegel Hooge +2,22 m NHN · Wind 15,9 m/s · Zeitraffer 300 · 28,5 Bilder/s · Archiv archiv · 60 Bilder in 2 s
+         25.10.2026 13:12:05 MEZ · Pegel Hooge +2,24 m NHN · Wind 15,9 m/s · Zeitraffer 300 · 31,0 Bilder/s · Archiv archiv · 60 Bilder in 2 s
+         25.10.2026 13:22:08 MEZ · Pegel Hooge +2,25 m NHN · Wind 15,8 m/s · Zeitraffer 300 · 32,3 Bilder/s · Archiv archiv · 72 Bilder in 2 s
+         25.10.2026 13:32:12 MEZ · Pegel Hooge +2,25 m NHN · Wind 15,7 m/s · Zeitraffer 300 · 40,8 Bilder/s · Archiv archiv · 77 Bilder in 2 s
+         25.10.2026 13:42:06 MEZ · Pegel Hooge +2,24 m NHN · Wind 15,7 m/s · Zeitraffer 300 · 17,6 Bilder/s · Archiv archiv · 57 Bilder in 2 s
+         25.10.2026 13:52:10 MEZ · Pegel Hooge +2,23 m NHN · Wind 15,6 m/s · Zeitraffer 300 · 20,6 Bilder/s · Archiv archiv · 50 Bilder in 2 s
+         25.10.2026 14:02:11 MEZ · Pegel Hooge +2,21 m NHN · Wind 15,5 m/s · Zeitraffer 300 · 23,2 Bilder/s · Archiv archiv · 53 Bilder in 2 s
+         25.10.2026 14:12:19 MEZ · Pegel Hooge +2,19 m NHN · Wind 15,2 m/s · Zeitraffer 300 · 20,7 Bilder/s · Archiv archiv · 49 Bilder in 2 s
+         25.10.2026 14:22:15 MEZ · Pegel Hooge +2,16 m NHN · Wind 14,9 m/s · Zeitraffer 300 · 19,5 Bilder/s · Archiv archiv · 44 Bilder in 2 s
+         25.10.2026 14:31:44 MEZ · Pegel Hooge +2,12 m NHN · Wind 14,6 m/s · Zeitraffer 300 · 19,5 Bilder/s · Archiv archiv · 36 Bilder in 2 s
+         25.10.2026 14:42:09 MEZ · Pegel Hooge +2,08 m NHN · Wind 14,4 m/s · Zeitraffer 300 · 11,5 Bilder/s · Archiv archiv · 28 Bilder in 2 s
+         25.10.2026 14:52:10 MEZ · Pegel Hooge +2,03 m NHN · Wind 14,1 m/s · Zeitraffer 300 · 13,3 Bilder/s · Archiv archiv · 29 Bilder in 2 s
+Flotte: trawler fischt (t 223016 s)
+         25.10.2026 15:01:59 MEZ · Pegel Hooge +1,98 m NHN · Wind 13,9 m/s · Zeitraffer 300 · 11,8 Bilder/s · Archiv archiv · 25 Bilder in 2 s
+         25.10.2026 15:12:12 MEZ · Pegel Hooge +1,92 m NHN · Wind 14,0 m/s · Zeitraffer 300 · 11,1 Bilder/s · Archiv archiv · 25 Bilder in 2 s
+Flotte: trawler liegt vor Anker (t 224306 s)
+         25.10.2026 15:22:10 MEZ · Pegel Hooge +1,85 m NHN · Wind 14,0 m/s · Zeitraffer 300 · 13,4 Bilder/s · Archiv archiv · 28 Bilder in 2 s
+         25.10.2026 15:32:05 MEZ · Pegel Hooge +1,78 m NHN · Wind 14,1 m/s · Zeitraffer 300 · 15,1 Bilder/s · Archiv archiv · 32 Bilder in 2 s
+         25.10.2026 15:42:22 MEZ · Pegel Hooge +1,71 m NHN · Wind 14,1 m/s · Zeitraffer 300 · 20,3 Bilder/s · Archiv archiv · 40 Bilder in 2 s
+         25.10.2026 15:52:23 MEZ · Pegel Hooge +1,63 m NHN · Wind 14,2 m/s · Zeitraffer 300 · 26,2 Bilder/s · Archiv archiv · 43 Bilder in 2 s
+         25.10.2026 16:02:20 MEZ · Pegel Hooge +1,55 m NHN · Wind 14,3 m/s · Zeitraffer 300 · 17,5 Bilder/s · Archiv archiv · 37 Bilder in 2 s
+  FEHLT  Prüfstein 4: Sturmflut mit Seegang, 25.10.2026, Bild 1115 × 702: 22,1 Bilder/s, 17,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Daten: die Uhr wartete 0-mal auf Stände, zusammen 0,00 s
+         Einblendungen: [UHR, KOMPASS, MASSSTAB, MINIKARTE, ORTE, LEGENDE], zuletzt 5 Kacheln im Bild, 50 Ortsnamen; Maßstab [5.0, 113.31922612044623, 0.6666666666666666, 0.5, 30.19525460531897]; Wasser der Minikarte 0.9307844606164384
+         Längstes Bild der Bildschleife: 3,92 s; langes Bild 3,92 s bei 2026-10-25T10:00:00.000240088Z: vorher 0,049 s, zu 0,084 s (Stände 0,050 s, Seegang 0,012 s, Rest 0,022 s), Auflagen 0,001 s, Karte 3,783 s; Speicherbereinigung im Bild 0,06 s; Karte danach: Wetter, Himmel vorher 41,68 ms, Wasser 26,93 ms, Häuser, Kopf 15,78 ms, Gelände, Gestalt 10,88 ms
+Steuerhaus: Einstellungen gespeichert in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U5l_bild_hooge_alt.properties

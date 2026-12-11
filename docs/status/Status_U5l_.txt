@@ -1,0 +1,63 @@
+Lauf U5l (Sylt 2: Optik der Sturmsee, vorher und nachher), gestartet 11.12.2026  0:35:54,09
+[11.12.2026  0:35:54,11] Start  0a Sylt schliessen
+[11.12.2026  0:35:55,88] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  0:35:55,89] Start  0b HalligHooge schliessen
+[11.12.2026  0:35:59,39] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  0:35:59,40] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[11.12.2026  0:40:30,50] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[11.12.2026  0:40:30,51] Start  1b ant jars und ant jar (Sylt)
+[11.12.2026  0:40:37,23] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 84727007 Bytes  11.12.2026 00:40
+[11.12.2026  0:40:37,26] Start  2 Sylt oktober, see_tief_alt (wasser.mess 0)
+[11.12.2026  0:43:07,34] Ende   2 Sylt oktober, see_tief_alt (wasser.mess 0)  - Exit 0
+[11.12.2026  0:43:07,36] Start  2 Sylt oktober, see_tief_neu (wasser.mess 524288)
+[11.12.2026  0:44:44,24] Ende   2 Sylt oktober, see_tief_neu (wasser.mess 524288)  - Exit 0
+[11.12.2026  0:44:44,27] Start  2 Sylt oktober, see_tief_auge_neu (wasser.mess 524288)
+[11.12.2026  0:46:21,18] Ende   2 Sylt oktober, see_tief_auge_neu (wasser.mess 524288)  - Exit 2
+[11.12.2026  0:46:21,20] Start  2 Sylt oktober, see_tief_feldaus (wasser.mess 8)
+[11.12.2026  0:47:57,62] Ende   2 Sylt oktober, see_tief_feldaus (wasser.mess 8)  - Exit 0
+[11.12.2026  0:47:57,64] Start  2 Sylt oktober, brandung_alt (wasser.mess 0)
+[11.12.2026  0:49:34,79] Ende   2 Sylt oktober, brandung_alt (wasser.mess 0)  - Exit 2
+[11.12.2026  0:49:34,80] Start  2 Sylt oktober, brandung_neu (wasser.mess 524288)
+[11.12.2026  0:51:21,34] Ende   2 Sylt oktober, brandung_neu (wasser.mess 524288)  - Exit 2
+[11.12.2026  0:51:21,37] Start  2 Sylt oktober, spuelsaum_alt (wasser.mess 0)
+[11.12.2026  0:52:58,35] Ende   2 Sylt oktober, spuelsaum_alt (wasser.mess 0)  - Exit 2
+[11.12.2026  0:52:58,37] Start  2 Sylt oktober, spuelsaum_auge_neu (wasser.mess 524288)
+[11.12.2026  0:54:35,27] Ende   2 Sylt oktober, spuelsaum_auge_neu (wasser.mess 524288)  - Exit 2
+[11.12.2026  0:54:35,29] Start  3 HalligHooge seegang, hooge_alt (wasser.mess 0)
+[11.12.2026  0:56:13,06] Ende   3 HalligHooge seegang, hooge_alt (wasser.mess 0)  - Exit 2
+[11.12.2026  0:56:13,07] Start  3 HalligHooge seegang, hooge_neu (wasser.mess 524288)
+[11.12.2026  0:57:50,80] Ende   3 HalligHooge seegang, hooge_neu (wasser.mess 524288)  - Exit 2
+--- Bilder/s
+[Status_U5l_bild_brandung_alt]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 24,9 Bilder/s, 33,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_brandung_alt.txt.ps]
+[Status_U5l_bild_brandung_neu]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 25,7 Bilder/s, 34,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_brandung_neu.txt.ps]
+[Status_U5l_bild_hooge_alt]
+  FEHLT  Prüfstein 4: Sturmflut mit Seegang, 25.10.2026, Bild 1115 × 702: 22,1 Bilder/s, 17,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_hooge_alt.txt.ps]
+[Status_U5l_bild_hooge_neu]
+  FEHLT  Prüfstein 4: Sturmflut mit Seegang, 25.10.2026, Bild 1115 × 702: 24,5 Bilder/s, 19,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_hooge_neu.txt.ps]
+[Status_U5l_bild_see_tief_alt]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 32,4 Bilder/s, 43,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_see_tief_alt.txt.ps]
+[Status_U5l_bild_see_tief_auge_neu]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 27,5 Bilder/s, 36,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_see_tief_auge_neu.txt.ps]
+[Status_U5l_bild_see_tief_feldaus]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 30,4 Bilder/s, 40,3 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_see_tief_feldaus.txt.ps]
+[Status_U5l_bild_see_tief_neu]
+  ok     Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 32,9 Bilder/s, 43,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_see_tief_neu.txt.ps]
+[Status_U5l_bild_spuelsaum_alt]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 26,0 Bilder/s, 34,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_spuelsaum_alt.txt.ps]
+[Status_U5l_bild_spuelsaum_auge_neu]
+  FEHLT  Prüfstein 4: Sturmflut, 25./26.10.2026, Bild 1890 × 702: 25,7 Bilder/s, 34,1 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U5l_bild_spuelsaum_auge_neu.txt.ps]
+
+ENDE 11.12.2026  0:57:51,60

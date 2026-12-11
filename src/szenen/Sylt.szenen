@@ -25,6 +25,7 @@ ansicht.am_kliff.hoehe          = 1.7 boden
 ansicht.am_kliff.richtung       = 18                  # die Wand entlang nach Nordnordost
 ansicht.am_kliff.neigung        = 10
 ansicht.am_kliff.bildwinkel     = 55
+ansicht.am_kliff.wasser       = 0.2                 # seit U5b-3 (F72 A): Auge rund 1,5 m über dem mittleren Wasser, die Kämme ragen über die Kimm
 
 ansicht.treppe.name             = Treppe
 ansicht.treppe.ort              = 456819 6089900      # 66 m landwärts: auf halber Höhe einer Strandtreppe (die Treppe kommt mit U9)
@@ -46,6 +47,7 @@ ansicht.spuelsaum.hoehe         = 0.6 boden
 ansicht.spuelsaum.richtung      = 292                 # in die anlaufende See
 ansicht.spuelsaum.neigung       = -2
 ansicht.spuelsaum.bildwinkel    = 55
+ansicht.spuelsaum.wasser      = 0.2                 # seit U5b-3 (F72 A): Auge rund 1,5 m über dem mittleren Wasser, die Kämme ragen über die Kimm
 
 ansicht.quermarkenfeuer.name    = Quermarkenfeuer
 ansicht.quermarkenfeuer.ort     = 457603 6091134      # 40 m südlich des Turms auf dem Kiesweg (seit U9a)
