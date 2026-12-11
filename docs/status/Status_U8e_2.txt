@@ -1,0 +1,7 @@
+Status_U8e_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u5l_probe.ps1" -Szenario xaver -Ansicht kliffkante -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8e_aufwaermen.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8e_bild_aufwaermen.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u5l_probe.ps1" -Szenario xaver -Ansicht kliffkante -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8e_kk_alt.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8e_bild_kk_alt.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u5l_probe.ps1" -Szenario xaver -Ansicht kliffkante -Sekunden 90 -Aufnahme 82 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8e_kk_neu.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8e_bild_kk_neu.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"

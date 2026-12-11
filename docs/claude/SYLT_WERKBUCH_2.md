@@ -1401,6 +1401,35 @@ Das Feld trägt die Menge, aber sie liegt fast ganz als alter Schaum da: Albedo 
 - **Nachtlauf U8a (Xaver)** hat am 10.12. nicht begonnen (Status nur „warte“, kein „los“ nach 22 Uhr; vermutlich war das Fenster zu). `tools\lauf_U8a_jetzt.cmd` (ohne Warten, sonst gleich) liegt bereit; der Start per Doppelklick wurde mir hier nicht freigegeben. Rund 5–6 h.
 
 
+### U8 — Kliff II (Renderer, Sylt; freigegeben 11.12.2026 06:50, „U8 los!“)
+
+Daniel: kein Staatsakt, Claude entscheidet; am Ende ein größerer Lauf zum Nivellieren. Die Fragen dieser Stufe hat Claude gesetzt (F74–F79, änderbar).
+
+**Lieferumfang:**
+
+- **U8-0 Vorarbeit:** die Treppenkante am Ufer (Befund U8b) und das Weißwasser vor dem Kliff im Sturm (F73 gezielt für die Brandung am Fuß).
+- **U8a `physics.kliff`** (Renderer, neues Package nach der Schichtregel, README, `KliffCheck`): der Kern aus v1.0 `sylt.scene.Kliffabbruch` ohne GL. Hohlkehle je Zeile der Kante (1 m) aus Pegel und Auflauf R2 % (Stockdon u. a. 2006) mit Hs und Tp am Fuß aus dem Archiv; Auslösung bei 0,6 der kritischen Tiefe des Überhangs L_c = √(f_t h / 3ρg); Abbruch mit `fracture` (Geschiebelehm über Kaolinsand, Mohr-Coulomb wie v1.0); Sturzkegel (34°), Abtrag in der nächsten Flut; Sandbilanz aufs m³.
+- **U8b Nachlauf über das Archiv** (`KliffLauf`, wie `StroemungLauf`): rechnet die Kliffgeschichte eines Szenarios einmal und legt sie ins Archiv (`kliff/`): Kehle je Zeile und Stand, die Abbrüche (Zeit, Zeilen, Volumen, Stücke mit ihren Bahnen als Schlüsselbilder), die Änderung des Geländes je Stand als Raster zu 1 m im Band um das Kliff.
+- **U8c in der App:** Die Wand weicht mit der Kehle zurück (`render.kliff` liest sie), Kliffnetz und Gelände bekommen die Änderung des Stands, die Stücke fallen als Instanzen (wie die Möwen über `render.schwimmer`), Staub beim Zerfall (`dustcloud`).
+- **U8d Regiebuch „Die Sturmflut“** (Xaver: Auflaufen, Kehle, Abbruch, der Morgen danach) und die Chronik der Abbrüche in der Oberfläche (Liste, Sprung zur Stelle).
+
+**Entscheidungen (Claude, 11.12.):**
+
+- **F74 Rechnen offline:** Der Abbruch wird nicht in der App simuliert (v1.0 rechnete `fracture` im Faden der Physik), sondern im Nachlauf über das Archiv; die App spielt ab. So bleibt das Bild ruhig (Bilder/s), Zeitraffer und Springen in der Zeit gehen, und jeder Lauf zeigt dasselbe.
+- **F75 Auflauf am Fuß:** Hs und Tp aus G3w am nächsten nassen Punkt vor dem Fuß, Böschung des Strands aus dem Gelände (wie das Uferband), R2 % nach Stockdon; kein eigenes Brandungsmodell.
+- **F76 Stoffe:** die Zahlen aus v1.0 (Lehm c' 30 kPa, φ 32°, Zug 10 kPa; Kehle K 0,38 m/h je m^1,5, Kaolinsand ×1,6) [G], am Ende beim Nivellieren gegen Beobachtungen nach Xaver.
+- **F77 Geländeänderung:** als Zusatzraster im Band (Delta zu 1 m), das Gelände und Kliffnetz lesen; der Stapel des Gebiets bleibt unberührt. Hooge hat keins und bleibt, wie es ist.
+- **F78 Stücke:** höchstens 200 je Abbruch als Instanzen, Bahnen mit 10 Schlüsselbildern je Sekunde, danach liegen sie als Kegel.
+- **F79 Szenarien:** Xaver und Oktober bekommen eine Kliffgeschichte; der Sommerabend nicht (kein Auflauf am Fuß).
+
+**Prüfsteine:** Sandbilanz geschlossen (≤ 1 % der Abbruchmenge); bei Xaver mindestens ein Abbruch, im Oktober Kehle ohne oder mit kleinem Abbruch; Bilder/s während eines Abbruchs ≥ 25; Kehle und Abbruch im Bild „Am Kliff“ und „Kliffkante“.
+
+**U8-0 Treppenkante (11.12., 06:50–07:25, Läufe U8c, U8d, U8e am Ryzen; Xaver, Kliffkante):**
+
+- **Sie hängt an der Modellzeit, nicht am Laden:** Bei 15:16:04 und 15:16:16 MEZ (Pegel um +3,2 m) läuft das helle Band über dem Strand in Stufen, dazwischen liegt Sand; bei 15:16:47 und 15:16:54 ist der Strand ganz unter Wasser und die Linie glatt – gleich, ob das Bild nach 82 s oder 110 s Uhrzeit der App aufgenommen ist (`U8d_kk_spaeter_82.png`: späterer Beginn, nach 82 s glatt). Die Stufen wandern mit der Zeit landwärts.
+- **Ausgeschlossen** (jeweils dasselbe Bild mit dem Teil aus): Front (`-Dwasser.front=aus`), Auflauf, Uferband, Brandung, Begrenzung nach der Tiefe, Normalen der Clipmap; auch der Spiegel einer Zelle, die nur in einem Stand nass ist (Probe `MESS_BENETZEN_NEU`: gleich, wieder ausgebaut).
+- **Nächster Verdacht:** der Fuß des Netzes des Seegangs (`netz_fuss.glsl`: η der Scheitel, Anteil nass je Stufe) beim Benetzen des Strands. Wird bei Claude an der Referenz auf dem Prozessor geprüft statt mit weiteren Läufen am Ryzen. Die Stufen zeigen sich nur in den Minuten, in denen der Strand bei steigendem Wasser nass wird.
+
 ### U4 bis U12 — Umriss
 
 | Stufe | Wo | Lieferumfang | Abnahme |

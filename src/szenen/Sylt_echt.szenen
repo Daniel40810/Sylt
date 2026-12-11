@@ -130,6 +130,13 @@ szenario.xaver.zeitraffer       = 1
 szenario.xaver.ansicht          = am_kliff
 szenario.xaver.wetter           = lage ORKAN
 
+szenario.xaver2.name             = Sturmflut Xaver (Probe U8-0, +31 s)
+szenario.xaver2.archiv           = ${daten}\_u4\archiv_xaver
+szenario.xaver2.beginn           = 2013-12-05T14:15:31Z      # Probe U8b: kurz vor dem Scheitel in Kampen (14:40 UTC), noch hell      # Tageslicht bis 15 UTC; der Scheitel kommt in der Nacht
+szenario.xaver2.zeitraffer       = 1
+szenario.xaver2.ansicht          = am_kliff
+szenario.xaver2.wetter           = lage ORKAN
+
 # Live (F53 A): der Lauf rechnet neben dem Bild, aus der Ruhe mit Anlauf; Wind und Seegang aus ERA5 07/2026. Die Tide
 # braucht rund zwei Tage zum Einschwingen (U3a2): in den ersten Stunden steht das Wasser. Wetter wie am Sommerabend
 # (ohne Zeile wetter nähme ein Live-Szenario das Wetter von heute an der Hallig Hooge).

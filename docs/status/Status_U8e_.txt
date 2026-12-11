@@ -1,0 +1,28 @@
+Lauf U8e (Sylt 2: Treppenkante, Benetzung), gestartet 11.12.2026  7:12:00,62
+[11.12.2026  7:12:00,63] Start  0a Sylt schliessen
+[11.12.2026  7:12:02,10] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  7:12:02,10] Start  0b HalligHooge schliessen
+[11.12.2026  7:12:05,54] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  7:12:05,55] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[11.12.2026  7:17:09,82] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[11.12.2026  7:17:09,83] Start  1b ant jars und ant jar (Sylt)
+[11.12.2026  7:17:16,74] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 86730780 Bytes  11.12.2026 07:17
+[11.12.2026  7:17:16,77] Start  2 Sylt xaver, aufwaermen (wasser.mess 0)
+[11.12.2026  7:20:04,78] Ende   2 Sylt xaver, aufwaermen (wasser.mess 0)  - Exit 2
+[11.12.2026  7:20:04,81] Start  2 Sylt xaver, kk_alt (wasser.mess 0)
+[11.12.2026  7:21:41,53] Ende   2 Sylt xaver, kk_alt (wasser.mess 0)  - Exit 2
+[11.12.2026  7:21:41,54] Start  2 Sylt xaver, kk_neu (wasser.mess 1048576)
+[11.12.2026  7:23:18,47] Ende   2 Sylt xaver, kk_neu (wasser.mess 1048576)  - Exit 2
+--- Bilder/s
+[Status_U8e_bild_aufwaermen]
+  FEHLT  Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1890 × 702: 21,5 Bilder/s, 28,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8e_bild_aufwaermen.txt.ps]
+[Status_U8e_bild_kk_alt]
+  FEHLT  Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1890 × 702: 21,4 Bilder/s, 28,4 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8e_bild_kk_alt.txt.ps]
+[Status_U8e_bild_kk_neu]
+  FEHLT  Prüfstein 4: Sturmflut Xaver, 5./6.12.2013, Bild 1890 × 702: 20,9 Bilder/s, 27,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 90 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8e_bild_kk_neu.txt.ps]
+
+ENDE 11.12.2026  7:23:18,73
