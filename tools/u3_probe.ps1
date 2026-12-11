@@ -23,6 +23,7 @@ public static class U3Fenster {
     [DllImport("user32.dll")] public static extern bool SetProcessDPIAware();
     [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
     [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
+    [DllImport("user32.dll")] public static extern bool PrintWindow(IntPtr h, IntPtr hdc, uint f);
 }
 "@
 [void][U3Fenster]::SetProcessDPIAware()
@@ -51,12 +52,17 @@ if (-not $p.HasExited) {
         $b = [Math]::Max(1, $r.R - $r.L); $hh = [Math]::Max(1, $r.B - $r.T)
         $bmp = New-Object Drawing.Bitmap($b, $hh)
         $g = [Drawing.Graphics]::FromImage($bmp)
-        $g.CopyFromScreen($r.L, $r.T, 0, 0, $bmp.Size)
+        # seit U8j: zuerst das Fenster selbst (PrintWindow, PW_RENDERFULLCONTENT), damit ein Fenster davor nicht ins Bild kommt;
+        # bleibt es schwarz, wie bisher vom Bildschirm
+        $hdc = $g.GetHdc(); $pw = [U3Fenster]::PrintWindow($h, $hdc, 2); $g.ReleaseHdc($hdc)
+        $schwarz = $true
+        foreach ($f in @(0.3, 0.5, 0.7)) { $px = $bmp.GetPixel([int]($b * $f), [int]($hh * 0.4)); if ($px.R + $px.G + $px.B -gt 6) { $schwarz = $false } }
+        if (-not $pw -or $schwarz) { $g.CopyFromScreen($r.L, $r.T, 0, 0, $bmp.Size); $wie = 'Bildschirm' } else { $wie = 'PrintWindow' }
         $g.Dispose()
         $bmp.Save($Bild, [Drawing.Imaging.ImageFormat]::Png)
         $bmp.Dispose()
         $fenster = $true
-        "Aufnahme: Fenster $b x $hh bei $($r.L), $($r.T) -> $Bild" | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
+        "Aufnahme ($wie): Fenster $b x $hh bei $($r.L), $($r.T) -> $Bild" | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
     } else {
         'Aufnahme: kein Fenster der App gefunden' | Out-File -FilePath "$Log.ps.txt" -Append -Encoding utf8
     }

@@ -1,0 +1,3 @@
+﻿Probe abbruch_nah (xaver_fall, 50 s, Aufnahme nach 30 s): java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED -Xmx12g -Dorg.lwjgl.system.stackSize=256 -jar dist\Sylt.jar --einstellungen "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8k_bild_nah1.properties" --sekunden 50 --szenen src\szenen\Sylt_echt.szenen
+Aufnahme (PrintWindow): Fenster 1920 x 1020 bei 0, 0 -> C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8k_nah1.png
+Exit der App: 2

@@ -1,0 +1,11 @@
+Status_U8k_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_nach -Ansicht abbruch -Sekunden 80 -Aufnahme 70 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8k_nach.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8k_bild_nach.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_fall -Ansicht abbruch -Sekunden 80 -Aufnahme 34 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8k_fall.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8k_bild_fall.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_fall -Ansicht abbruch_nah -Sekunden 50 -Aufnahme 30 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8k_nah1.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8k_bild_nah1.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_fall -Ansicht abbruch_nah -Sekunden 50 -Aufnahme 36 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8k_nah2.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8k_bild_nah2.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_fall -Ansicht abbruch_nah -Sekunden 50 -Aufnahme 42 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8k_nah3.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8k_bild_nah3.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"

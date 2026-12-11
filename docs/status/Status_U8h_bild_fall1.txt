@@ -1,0 +1,57 @@
+Steuerhaus: Prüfstein 1: Startbild nach 1,21 s (seit Start der JVM)
+Steuerhaus: Prüfstein 7: 107 Befehle, keine Taste doppelt oder bei der Kamera
+Möwen: 20
+Leuchtfeuer: Kampener Leuchtturm: Iso WR 7s, 62,0 m NHN, W 120–105° 20 sm · R 105–120° 16 sm (Rotes Kliff); Quermarkenfeuer Rotes Kliff (1913-1975): F WRG, 23,8 m NHN, G 30–87° 17 sm · W 87–93° 21 sm (Quermarke) · R 93–150° 16 sm (aus)
+Sylt: Bühne offen nach 2,7 s auf AMD Radeon(TM) Graphics (AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Steuerhaus: Einblendungen, Maß 1.25; Ortsnamen: 24 von 21 aus C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\daten\gebiet\orte.txt
+Steuerhaus: Regie: 0 Regiebücher [], 0 Fahrten, 0 Lesezeichen
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+         Kein Szenario · 0 Bilder in 2 s
+Bühne: langes Bild 4,48 s bei 2013-12-06T12:04:40.000002623Z: vorher 0,173 s, zu 0,127 s (Stände 0,074 s, Seegang 0,022 s, Rest 0,031 s), Auflagen 0,002 s, Karte 4,174 s; in zu: Lesen 0,04 s (36 Sätze, 7,3 MB, langsamster water.eta Stand 360 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s
+Steuerhaus: Prüfstein 1: erstes Bild des Szenarios 9,31 s nach dem Start der App, 10,42 s seit Start der JVM
+Bühne:   langes Bild 4,48 s bei 2013-12-06T12:04:40.000002623Z: vorher 0,173 s, zu 0,127 s (Stände 0,074 s, Seegang 0,022 s, Rest 0,031 s), Auflagen 0,002 s, Karte 4,174 s; in zu: Lesen 0,04 s (36 Sätze, 7,3 MB, langsamster water.eta Stand 360 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s; Karte danach: Himmel, Ansicht, Gruppe 52,15 ms, Wetter, Himmel vorher 16,15 ms, Wasser 12,92 ms, Himmel, Ansicht 4,55 ms
+         06.12.2013 13:04:41 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 26,5 Bilder/s · Archiv archiv_xaver · 42 Bilder in 2 s
+         06.12.2013 13:04:43 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 27,1 Bilder/s · Archiv archiv_xaver · 53 Bilder in 2 s
+         06.12.2013 13:04:45 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 27,8 Bilder/s · Archiv archiv_xaver · 55 Bilder in 2 s
+         06.12.2013 13:04:47 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,7 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+         06.12.2013 13:04:49 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 23,2 Bilder/s · Archiv archiv_xaver · 47 Bilder in 2 s
+         06.12.2013 13:04:51 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 29,9 Bilder/s · Archiv archiv_xaver · 58 Bilder in 2 s
+         06.12.2013 13:04:53 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 29,0 Bilder/s · Archiv archiv_xaver · 58 Bilder in 2 s
+         06.12.2013 13:04:56 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 29,7 Bilder/s · Archiv archiv_xaver · 59 Bilder in 2 s
+         06.12.2013 13:04:57 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 28,3 Bilder/s · Archiv archiv_xaver · 57 Bilder in 2 s
+         06.12.2013 13:04:59 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 29,3 Bilder/s · Archiv archiv_xaver · 57 Bilder in 2 s
+         06.12.2013 13:05:02 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 21,9 Bilder/s · Archiv archiv_xaver · 43 Bilder in 2 s
+         06.12.2013 13:05:04 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 23,3 Bilder/s · Archiv archiv_xaver · 45 Bilder in 2 s
+         06.12.2013 13:05:06 MEZ · Pegel Kampen +2,13 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 20,8 Bilder/s · Archiv archiv_xaver · 42 Bilder in 2 s
+         06.12.2013 13:05:08 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 22,2 Bilder/s · Archiv archiv_xaver · 43 Bilder in 2 s
+         06.12.2013 13:05:10 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 21,4 Bilder/s · Archiv archiv_xaver · 43 Bilder in 2 s
+         06.12.2013 13:05:12 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 21,0 Bilder/s · Archiv archiv_xaver · 41 Bilder in 2 s
+         06.12.2013 13:05:14 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 21,9 Bilder/s · Archiv archiv_xaver · 43 Bilder in 2 s
+         06.12.2013 13:05:16 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 22,8 Bilder/s · Archiv archiv_xaver · 46 Bilder in 2 s
+         06.12.2013 13:05:18 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 31,4 Bilder/s · Archiv archiv_xaver · 59 Bilder in 2 s
+         06.12.2013 13:05:20 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 24,9 Bilder/s · Archiv archiv_xaver · 45 Bilder in 2 s
+         06.12.2013 13:05:22 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,6 Bilder/s · Archiv archiv_xaver · 50 Bilder in 2 s
+         06.12.2013 13:05:24 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,3 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+         06.12.2013 13:05:26 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,0 Bilder/s · Archiv archiv_xaver · 50 Bilder in 2 s
+         06.12.2013 13:05:28 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,5 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+         06.12.2013 13:05:30 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,3 Bilder/s · Archiv archiv_xaver · 50 Bilder in 2 s
+         06.12.2013 13:05:32 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 24,8 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+         06.12.2013 13:05:34 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,2 Bilder/s · Archiv archiv_xaver · 50 Bilder in 2 s
+         06.12.2013 13:05:36 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,4 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+         06.12.2013 13:05:38 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,2 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+         06.12.2013 13:05:40 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 24,8 Bilder/s · Archiv archiv_xaver · 49 Bilder in 2 s
+         06.12.2013 13:05:42 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 24,4 Bilder/s · Archiv archiv_xaver · 50 Bilder in 2 s
+         06.12.2013 13:05:44 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 24,6 Bilder/s · Archiv archiv_xaver · 48 Bilder in 2 s
+         06.12.2013 13:05:46 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,8 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+         06.12.2013 13:05:48 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 23,2 Bilder/s · Archiv archiv_xaver · 50 Bilder in 2 s
+         06.12.2013 13:05:50 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,7 Bilder/s · Archiv archiv_xaver · 52 Bilder in 2 s
+         06.12.2013 13:05:52 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,0 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+         06.12.2013 13:05:54 MEZ · Pegel Kampen +2,14 m NHN · Wind 19,2 m/s · Zeitraffer 1 · 25,3 Bilder/s · Archiv archiv_xaver · 51 Bilder in 2 s
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 25,3 Bilder/s, 33,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+         Daten: die Uhr wartete 0-mal auf Stände, zusammen 0,00 s
+         Einblendungen: [], zuletzt 0 Kacheln im Bild, 24 Ortsnamen; Maßstab null; Wasser der Minikarte NaN
+         Längstes Bild der Bildschleife: 4,48 s; langes Bild 4,48 s bei 2013-12-06T12:04:40.000002623Z: vorher 0,173 s, zu 0,127 s (Stände 0,074 s, Seegang 0,022 s, Rest 0,031 s), Auflagen 0,002 s, Karte 4,174 s; in zu: Lesen 0,04 s (36 Sätze, 7,3 MB, langsamster water.eta Stand 360 0,01 s), Warten auf die Sperre 0,00 s; Speicherbereinigung im Bild 0,06 s; Karte danach: Himmel, Ansicht, Gruppe 52,15 ms, Wetter, Himmel vorher 16,15 ms, Wasser 12,92 ms, Himmel, Ansicht 4,55 ms
+Steuerhaus: Einstellungen gespeichert in C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8h_bild_fall1.properties

@@ -1,0 +1,36 @@
+Lauf U8l (Sylt 2: physics.kliff, Kliffgeschichte), gestartet 11.12.2026  9:38:50,61
+[11.12.2026  9:38:50,62] Start  0a Sylt schliessen
+[11.12.2026  9:38:52,08] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  9:38:52,09] Start  0b HalligHooge schliessen
+[11.12.2026  9:38:55,54] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  9:38:55,56] Start  3 App xaver_fall, ost30
+[11.12.2026  9:39:45,07] Ende   3 App xaver_fall, ost30  - Exit 2
+[11.12.2026  9:39:45,08] Start  3 App xaver_fall, ost31
+[11.12.2026  9:40:35,24] Ende   3 App xaver_fall, ost31  - Exit 2
+[11.12.2026  9:40:35,25] Start  3 App xaver_fall, ost32
+[11.12.2026  9:41:24,45] Ende   3 App xaver_fall, ost32  - Exit 2
+[11.12.2026  9:41:24,47] Start  3 App xaver_fall, ost34
+[11.12.2026  9:42:14,73] Ende   3 App xaver_fall, ost34  - Exit 2
+--- Ergebnisse
+[Status_U8l_bild_ost30]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 24,7 Bilder/s, 32,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 44 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8l_bild_ost30.txt.ps]
+[Status_U8l_bild_ost31]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 24,6 Bilder/s, 32,7 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 44 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8l_bild_ost31.txt.ps]
+[Status_U8l_bild_ost32]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 24,6 Bilder/s, 32,6 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 44 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8l_bild_ost32.txt.ps]
+[Status_U8l_bild_ost34]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 24,0 Bilder/s, 31,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 44 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8l_bild_ost34.txt.ps]
+
+ENDE 11.12.2026  9:42:14,99

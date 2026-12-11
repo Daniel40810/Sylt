@@ -1,0 +1,63 @@
+Lauf U8i (Sylt 2: physics.kliff, Kliffgeschichte), gestartet 11.12.2026  8:59:58,81
+[11.12.2026  8:59:58,82] Start  0a Sylt schliessen
+[11.12.2026  9:00:00,33] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  9:00:00,33] Start  0b HalligHooge schliessen
+[11.12.2026  9:00:03,79] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  9:00:03,79] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[11.12.2026  9:02:49,30] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[11.12.2026  9:02:49,31] Start  1b ant jars und ant jar (Sylt)
+[11.12.2026  9:02:52,69] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 85023868 Bytes  11.12.2026 09:02
+[11.12.2026  9:02:52,71] Start  2a KliffLauf Xaver
+[11.12.2026  9:07:38,61] Ende   2a KliffLauf Xaver  - Exit 0
+[11.12.2026  9:07:38,62] Start  2 KliffspielCheck Xaver
+[11.12.2026  9:07:39,31] Ende   2 KliffspielCheck Xaver  - Exit 0
+[11.12.2026  9:07:39,32] Start  3 App xaver_vor, vor
+[11.12.2026  9:09:05,84] Ende   3 App xaver_vor, vor  - Exit 0
+[11.12.2026  9:09:05,84] Start  3 App xaver_nach, nach
+[11.12.2026  9:10:32,20] Ende   3 App xaver_nach, nach  - Exit 2
+[11.12.2026  9:10:32,23] Start  3 App xaver_fall, fall1
+[11.12.2026  9:11:57,69] Ende   3 App xaver_fall, fall1  - Exit 2
+[11.12.2026  9:11:57,71] Start  3 App xaver_fall, fall2
+[11.12.2026  9:13:23,45] Ende   3 App xaver_fall, fall2  - Exit 2
+--- Ergebnisse
+[Status_U8i_kliff]
+  Kliff: Kehle bis 3,2 m · 277 Stücke gerechnet, 207 Abbrüche · Kegel 23822 m³, Abtrag 1992 m³ · Bilanz 4987853 = 4937699 steht + 18325 Blöcke + 0 zerfallen + 31829 ausgespült
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: Fehler 7,80e-16  [<= 1 %]
+  ok     Raster: Kegel = aufgeschüttet − abgetragen: 21830,2 gegen 21830,2 m³  [± 1 %]
+  info   Abbrüche: 207 von 277 gerechneten Stücken
+Fertig in 4,7 min. Alles in Ordnung.
+[Status_U8i_check]
+  ok     Geschichte lesbar: Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)  [ja]
+  ok     Raster ändert sich über die Zeit: 356 Stände mit Änderung  [> 0]
+  ok     Korrektur am Ende: Abbruch (−) und Kegel (+): -7,31 bis +5,99 m  [< −0,5 und > +0,2 m]
+  ok     außerhalb des Rechtecks 0: 0.0  [0]
+  ok     zurück vor den ersten Stand: keine Änderung: 0.0  [0]
+  ok     Abbruch spielt, wenn die Uhr über seine Zeit läuft: Nr. 273, 97 Stücke  [spielt]
+  ok     Lagen der Stücke: Drehung orthonormal: 12635 Lagen, Fehler 4,4e-16  [< 1e-4]
+  ok     Stücke am Kliff (UTM, NHN): O 457073, N 6090443, 3,9 m  [im Kliff]
+  ok     die Stücke fallen: 1,9 m tiefer, 13,3 m weit  [> 0,5 m]
+  ok     nach dem Abbruch keine Stücke mehr: keine  [keine]
+Alles in Ordnung.
+[Status_U8i_bild_fall1]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 24,9 Bilder/s, 33,0 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8i_bild_fall1.txt.ps]
+[Status_U8i_bild_fall2]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 21,7 Bilder/s, 28,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8i_bild_fall2.txt.ps]
+[Status_U8i_bild_nach]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver nach den Abbrüchen (Probe U8c), Bild 1890 × 702: 27,8 Bilder/s, 36,8 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8i_bild_nach.txt.ps]
+[Status_U8i_bild_vor]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  ok     Prüfstein 4: Xaver vor den Abbrüchen (Probe U8c), Bild 1890 × 702: 31,8 Bilder/s, 42,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8i_bild_vor.txt.ps]
+
+ENDE 11.12.2026  9:13:23,86

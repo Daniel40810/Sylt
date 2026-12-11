@@ -1,0 +1,288 @@
+
+>java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx8g -cp "lib\Renderer.jar;lib\lwjgl\*" com.dan.lauf.demo.KliffLauf --gebiet daten\gebiet --archiv daten\_u4\archiv_xaver --kante daten\kliff\kante.csv
+KliffLauf 0.1 (physics.kliff 0.1): daten\_u4\archiv_xaver
+  Kante 3074 m (N 6.087.775 bis 6.091.723) · Wand bis 35,4 m
+  Seegang aus G3w (100 m), 109 Stände; Pegel aus G3
+  2013-12-05T12:25:00Z  Stück 1 bei N 6.090.473: 5 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T12:30:00Z  Stück 2 bei N 6.090.456: hält, Kante bis 0,0 m zurück
+  2013-12-05T12:50:00Z  Stück 3 bei N 6.090.335: 11 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T12:55:00Z  Stück 4 bei N 6.090.110: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:00:00Z  Stück 5 bei N 6.090.305: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:05:00Z  Stück 6 bei N 6.090.428: 14 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:10:00Z  Stück 7 bei N 6.090.278: hält, Kante bis 0,0 m zurück
+  2013-12-05T13:15:00Z  Stück 8 bei N 6.090.409: 19 m³ gebrochen, 7 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:20:00Z  Stück 9 bei N 6.090.382: 13 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:25:00Z  Stück 10 bei N 6.090.456: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:30:00Z  Stück 11 bei N 6.090.362: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:35:00Z  Stück 12 bei N 6.090.473: 11 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:40:00Z  Stück 13 bei N 6.090.250: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:50:00Z  Stück 14 bei N 6.090.335: 31 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T13:55:00Z  Stück 15 bei N 6.090.110: 10 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:00:00Z  Stück 16 bei N 6.090.305: 12 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:05:00Z  Stück 17 bei N 6.090.220: 7 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:10:00Z  Stück 18 bei N 6.090.278: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:15:00Z  Stück 19 bei N 6.090.128: hält, Kante bis 0,0 m zurück
+  2013-12-05T14:20:00Z  Stück 20 bei N 6.090.428: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:25:00Z  Stück 21 bei N 6.090.501: 12 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:30:00Z  Stück 22 bei N 6.090.456: 7 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:35:00Z  Stück 23 bei N 6.088.600: hält, Kante bis 0,0 m zurück
+  2013-12-05T14:40:00Z  Stück 24 bei N 6.090.473: 29 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:45:00Z  Stück 25 bei N 6.090.110: 38 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:50:00Z  Stück 26 bei N 6.090.409: 29 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T14:55:00Z  Stück 27 bei N 6.090.305: 47 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:00:00Z  Stück 28 bei N 6.090.199: hält, Kante bis 0,0 m zurück
+  2013-12-05T15:05:00Z  Stück 29 bei N 6.090.382: 174 m³ gebrochen, 27 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:10:00Z  Stück 30 bei N 6.090.094: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:15:00Z  Stück 31 bei N 6.090.362: 27 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:20:00Z  Stück 32 bei N 6.090.150: 28 m³ gebrochen, 9 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:25:00Z  Stück 33 bei N 6.090.335: 196 m³ gebrochen, 30 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:30:00Z  Stück 34 bei N 6.088.626: 2 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:35:00Z  Stück 35 bei N 6.088.539: hält, Kante bis 0,0 m zurück
+  2013-12-05T15:40:00Z  Stück 36 bei N 6.090.128: hält, Kante bis 0,0 m zurück
+  2013-12-05T15:45:00Z  Stück 37 bei N 6.088.600: 12 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:50:00Z  Stück 38 bei N 6.090.110: 17 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T15:55:00Z  Stück 39 bei N 6.090.250: 9 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:00:00Z  Stück 40 bei N 6.088.856: hält, Kante bis 0,0 m zurück
+  2013-12-05T16:05:00Z  Stück 41 bei N 6.090.456: 35 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:10:00Z  Stück 42 bei N 6.090.278: hält, Kante bis 0,0 m zurück
+  2013-12-05T16:15:00Z  Stück 43 bei N 6.090.440: 42 m³ gebrochen, 7 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:20:00Z  Stück 44 bei N 6.090.473: 46 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:25:00Z  Stück 45 bei N 6.090.305: 318 m³ gebrochen, 33 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:30:00Z  Stück 46 bei N 6.090.199: 35 m³ gebrochen, 7 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:35:00Z  Stück 47 bei N 6.088.572: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:40:00Z  Stück 48 bei N 6.088.689: 5 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:45:00Z  Stück 49 bei N 6.088.556: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:50:00Z  Stück 50 bei N 6.090.220: 37 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T16:55:00Z  Stück 51 bei N 6.088.490: hält, Kante bis 0,0 m zurück
+  2013-12-05T17:00:00Z  Stück 52 bei N 6.088.521: 11 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T17:05:00Z  Stück 53 bei N 6.088.806: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T17:10:00Z  Stück 54 bei N 6.088.784: hält, Kante bis 0,0 m zurück
+  2013-12-05T17:15:00Z  Stück 55 bei N 6.090.424: 20 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T17:20:00Z  Stück 56 bei N 6.090.406: 5 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T17:25:00Z  Stück 57 bei N 6.090.076: 17 m³ gebrochen, 7 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T17:30:00Z  Stück 58 bei N 6.090.501: 13 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T17:35:00Z  Stück 59 bei N 6.090.845: hält, Kante bis 0,0 m zurück
+  2013-12-05T17:40:00Z  Stück 60 bei N 6.088.837: 3 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T17:45:00Z  Stück 61 bei N 6.088.766: hält, Kante bis 0,0 m zurück
+  2013-12-05T17:50:00Z  Stück 62 bei N 6.088.456: hält, Kante bis 0,0 m zurück
+  2013-12-05T17:55:00Z  Stück 63 bei N 6.090.382: hält, Kante bis 0,0 m zurück
+  2013-12-05T18:00:00Z  Stück 64 bei N 6.088.473: hält, Kante bis 0,0 m zurück
+  2013-12-05T18:05:00Z  Stück 65 bei N 6.090.060: hält, Kante bis 0,0 m zurück
+  2013-12-05T18:10:00Z  Stück 66 bei N 6.089.305: 7 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:15:00Z  Stück 67 bei N 6.090.335: 33 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:20:00Z  Stück 68 bei N 6.090.183: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:25:00Z  Stück 69 bei N 6.090.362: 93 m³ gebrochen, 14 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:30:00Z  Stück 70 bei N 6.089.029: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:35:00Z  Stück 71 bei N 6.090.018: 8 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:40:00Z  Stück 72 bei N 6.090.044: 9 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:45:00Z  Stück 73 bei N 6.089.358: 2 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:50:00Z  Stück 74 bei N 6.089.046: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T18:55:00Z  Stück 75 bei N 6.090.456: 148 m³ gebrochen, 12 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T19:00:00Z  Stück 76 bei N 6.089.912: 17 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T19:05:00Z  Stück 77 bei N 6.089.332: 9 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T19:10:00Z  Stück 78 bei N 6.090.473: 5 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T19:15:00Z  Stück 79 bei N 6.089.693: 1 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T20:00:00Z  Stück 80 bei N 6.090.440: hält, Kante bis 0,0 m zurück
+  2013-12-05T20:25:00Z  Stück 81 bei N 6.090.110: 54 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T21:45:00Z  Stück 82 bei N 6.090.278: 383 m³ gebrochen, 23 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T21:50:00Z  Stück 83 bei N 6.090.308: hält, Kante bis 0,0 m zurück
+  2013-12-05T22:05:00Z  Stück 84 bei N 6.090.424: 51 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T22:10:00Z  Stück 85 bei N 6.090.473: 202 m³ gebrochen, 12 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T22:20:00Z  Stück 86 bei N 6.090.456: hält, Kante bis 0,0 m zurück
+  2013-12-05T23:05:00Z  Stück 87 bei N 6.090.440: hält, Kante bis 0,0 m zurück
+  2013-12-05T23:15:00Z  Stück 88 bei N 6.090.250: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T23:20:00Z  Stück 89 bei N 6.090.335: 96 m³ gebrochen, 14 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T23:35:00Z  Stück 90 bei N 6.090.406: 44 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-05T23:45:00Z  Stück 91 bei N 6.090.094: hält, Kante bis 0,0 m zurück
+  2013-12-05T23:55:00Z  Stück 92 bei N 6.090.473: 182 m³ gebrochen, 12 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:00:00Z  Stück 93 bei N 6.090.110: 22 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:05:00Z  Stück 94 bei N 6.090.382: 98 m³ gebrochen, 15 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:10:00Z  Stück 95 bei N 6.090.456: 44 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:15:00Z  Stück 96 bei N 6.090.362: 14 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:20:00Z  Stück 97 bei N 6.090.308: 287 m³ gebrochen, 26 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:25:00Z  Stück 98 bei N 6.090.424: hält, Kante bis 0,0 m zurück
+  2013-12-06T00:30:00Z  Stück 99 bei N 6.090.278: hält, Kante bis 0,0 m zurück
+  2013-12-06T00:35:00Z  Stück 100 bei N 6.090.150: 8 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:40:00Z  Stück 101 bei N 6.090.440: 84 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:45:00Z  Stück 102 bei N 6.089.989: 8 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T00:50:00Z  Stück 103 bei N 6.089.973: hält, Kante bis 0,0 m zurück
+  2013-12-06T00:55:00Z  Stück 104 bei N 6.090.335: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:00:00Z  Stück 105 bei N 6.090.473: 119 m³ gebrochen, 12 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:05:00Z  Stück 106 bei N 6.089.432: 6 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:10:00Z  Stück 107 bei N 6.090.199: hält, Kante bis 0,0 m zurück
+  2013-12-06T01:15:00Z  Stück 108 bei N 6.090.406: 111 m³ gebrochen, 9 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:20:00Z  Stück 109 bei N 6.090.110: hält, Kante bis 0,0 m zurück
+  2013-12-06T01:25:00Z  Stück 110 bei N 6.090.456: 38 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:30:00Z  Stück 111 bei N 6.090.224: 19 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:35:00Z  Stück 112 bei N 6.090.424: 59 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:40:00Z  Stück 113 bei N 6.090.278: 13 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:45:00Z  Stück 114 bei N 6.090.128: 22 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:50:00Z  Stück 115 bei N 6.088.539: 11 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T01:55:00Z  Stück 116 bei N 6.090.305: 488 m³ gebrochen, 34 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:00:00Z  Stück 117 bei N 6.090.094: hält, Kante bis 0,0 m zurück
+  2013-12-06T02:05:00Z  Stück 118 bei N 6.090.250: 5 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:10:00Z  Stück 119 bei N 6.090.440: 60 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:15:00Z  Stück 120 bei N 6.090.382: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:20:00Z  Stück 121 bei N 6.090.110: 104 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:25:00Z  Stück 122 bei N 6.088.856: hält, Kante bis 0,0 m zurück
+  2013-12-06T02:30:00Z  Stück 123 bei N 6.088.784: 29 m³ gebrochen, 9 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:35:00Z  Stück 124 bei N 6.088.490: hält, Kante bis 0,0 m zurück
+  2013-12-06T02:40:00Z  Stück 125 bei N 6.090.473: 23 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:45:00Z  Stück 126 bei N 6.090.199: 35 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:50:00Z  Stück 127 bei N 6.088.766: 125 m³ gebrochen, 23 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T02:55:00Z  Stück 128 bei N 6.090.362: 497 m³ gebrochen, 36 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:00:00Z  Stück 129 bei N 6.090.501: 15 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:05:00Z  Stück 130 bei N 6.088.456: 104 m³ gebrochen, 13 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:10:00Z  Stück 131 bei N 6.090.335: 503 m³ gebrochen, 39 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:15:00Z  Stück 132 bei N 6.088.600: 344 m³ gebrochen, 35 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:20:00Z  Stück 133 bei N 6.090.094: 45 m³ gebrochen, 13 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:25:00Z  Stück 134 bei N 6.090.456: 199 m³ gebrochen, 11 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:30:00Z  Stück 135 bei N 6.090.846: hält, Kante bis 0,0 m zurück
+  2013-12-06T03:35:00Z  Stück 136 bei N 6.090.305: 593 m³ gebrochen, 30 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:40:00Z  Stück 137 bei N 6.090.110: hält, Kante bis 0,0 m zurück
+  2013-12-06T03:45:00Z  Stück 138 bei N 6.090.406: 344 m³ gebrochen, 30 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:50:00Z  Stück 139 bei N 6.088.856: 8 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T03:55:00Z  Stück 140 bei N 6.088.473: 10 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:00:00Z  Stück 141 bei N 6.088.626: 23 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:05:00Z  Stück 142 bei N 6.088.490: 205 m³ gebrochen, 23 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:10:00Z  Stück 143 bei N 6.090.424: 146 m³ gebrochen, 11 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:15:00Z  Stück 144 bei N 6.090.128: 99 m³ gebrochen, 10 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:20:00Z  Stück 145 bei N 6.090.278: 765 m³ gebrochen, 34 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:25:00Z  Stück 146 bei N 6.090.440: 6 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:30:00Z  Stück 147 bei N 6.090.060: 59 m³ gebrochen, 16 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:35:00Z  Stück 148 bei N 6.090.220: 80 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:40:00Z  Stück 149 bei N 6.090.110: hält, Kante bis 0,0 m zurück
+  2013-12-06T04:45:00Z  Stück 150 bei N 6.090.473: 580 m³ gebrochen, 40 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:50:00Z  Stück 151 bei N 6.090.150: 127 m³ gebrochen, 27 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T04:55:00Z  Stück 152 bei N 6.090.382: 165 m³ gebrochen, 17 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:00:00Z  Stück 153 bei N 6.088.572: 61 m³ gebrochen, 15 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:05:00Z  Stück 154 bei N 6.088.689: 6 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:10:00Z  Stück 155 bei N 6.090.250: 351 m³ gebrochen, 29 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:15:00Z  Stück 156 bei N 6.088.556: 17 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:20:00Z  Stück 157 bei N 6.088.806: 2 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:25:00Z  Stück 158 bei N 6.090.305: 100 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:30:00Z  Stück 159 bei N 6.088.521: 30 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:35:00Z  Stück 160 bei N 6.090.456: 282 m³ gebrochen, 26 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:40:00Z  Stück 161 bei N 6.089.973: 28 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:45:00Z  Stück 162 bei N 6.090.335: 741 m³ gebrochen, 44 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:50:00Z  Stück 163 bei N 6.090.362: 268 m³ gebrochen, 21 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T05:55:00Z  Stück 164 bei N 6.090.077: 13 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:00:00Z  Stück 165 bei N 6.088.718: hält, Kante bis 0,0 m zurück
+  2013-12-06T06:05:00Z  Stück 166 bei N 6.089.943: 2 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:10:00Z  Stück 167 bei N 6.088.539: 19 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:15:00Z  Stück 168 bei N 6.090.199: 7 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:20:00Z  Stück 169 bei N 6.089.062: 6 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:25:00Z  Stück 170 bei N 6.089.377: 16 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:30:00Z  Stück 171 bei N 6.090.829: 23 m³ gebrochen, 9 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:35:00Z  Stück 172 bei N 6.090.110: 519 m³ gebrochen, 30 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:40:00Z  Stück 173 bei N 6.090.501: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:45:00Z  Stück 174 bei N 6.088.837: 21 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T06:50:00Z  Stück 175 bei N 6.090.167: hält, Kante bis 0,0 m zurück
+  2013-12-06T06:55:00Z  Stück 176 bei N 6.090.406: 49 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:00:00Z  Stück 177 bei N 6.089.494: 6 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:05:00Z  Stück 178 bei N 6.089.675: 8 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:10:00Z  Stück 179 bei N 6.089.397: 4 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:15:00Z  Stück 180 bei N 6.090.424: 202 m³ gebrochen, 19 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:20:00Z  Stück 181 bei N 6.089.650: 8 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:25:00Z  Stück 182 bei N 6.089.079: 4 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:30:00Z  Stück 183 bei N 6.090.440: 14 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:35:00Z  Stück 184 bei N 6.090.473: hält, Kante bis 0,0 m zurück
+  2013-12-06T07:40:00Z  Stück 185 bei N 6.089.574: 1 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:45:00Z  Stück 186 bei N 6.089.844: hält, Kante bis 0,0 m zurück
+  2013-12-06T07:50:00Z  Stück 187 bei N 6.089.305: 11 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T07:55:00Z  Stück 188 bei N 6.090.018: 27 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:00:00Z  Stück 189 bei N 6.089.817: 15 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:05:00Z  Stück 190 bei N 6.089.727: 8 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:10:00Z  Stück 191 bei N 6.090.043: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:15:00Z  Stück 192 bei N 6.090.278: hält, Kante bis 0,0 m zurück
+  2013-12-06T08:20:00Z  Stück 193 bei N 6.089.029: 7 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:25:00Z  Stück 194 bei N 6.089.630: 17 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:30:00Z  Stück 195 bei N 6.089.415: 5 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:35:00Z  Stück 196 bei N 6.089.608: 7 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:40:00Z  Stück 197 bei N 6.090.813: 5 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:45:00Z  Stück 198 bei N 6.089.454: 5 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:50:00Z  Stück 199 bei N 6.089.710: 4 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T08:55:00Z  Stück 200 bei N 6.089.275: hält, Kante bis 0,0 m zurück
+  2013-12-06T09:00:00Z  Stück 201 bei N 6.089.477: hält, Kante bis 0,0 m zurück
+  2013-12-06T09:05:00Z  Stück 202 bei N 6.090.183: hält, Kante bis 0,0 m zurück
+  2013-12-06T09:10:00Z  Stück 203 bei N 6.088.784: 12 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T09:15:00Z  Stück 204 bei N 6.089.989: 15 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T09:20:00Z  Stück 205 bei N 6.090.456: 9 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T09:25:00Z  Stück 206 bei N 6.090.305: hält, Kante bis 0,0 m zurück
+  2013-12-06T09:30:00Z  Stück 207 bei N 6.088.600: 33 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T09:35:00Z  Stück 208 bei N 6.089.046: hält, Kante bis 0,0 m zurück
+  2013-12-06T09:40:00Z  Stück 209 bei N 6.089.787: 2 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T09:45:00Z  Stück 210 bei N 6.090.094: hält, Kante bis 0,0 m zurück
+  2013-12-06T09:50:00Z  Stück 211 bei N 6.089.769: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T09:55:00Z  Stück 212 bei N 6.089.358: 15 m³ gebrochen, 6 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:00:00Z  Stück 213 bei N 6.089.218: 4 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:05:00Z  Stück 214 bei N 6.089.147: 2 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:10:00Z  Stück 215 bei N 6.090.473: 499 m³ gebrochen, 34 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:15:00Z  Stück 216 bei N 6.089.155: 1 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:20:00Z  Stück 217 bei N 6.090.382: 18 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:25:00Z  Stück 218 bei N 6.089.801: hält, Kante bis 0,0 m zurück
+  2013-12-06T10:30:00Z  Stück 219 bei N 6.090.335: 7 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:35:00Z  Stück 220 bei N 6.089.912: 41 m³ gebrochen, 13 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:40:00Z  Stück 221 bei N 6.089.240: 11 m³ gebrochen, 4 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:45:00Z  Stück 222 bei N 6.089.259: hält, Kante bis 0,0 m zurück
+  2013-12-06T10:50:00Z  Stück 223 bei N 6.089.332: 21 m³ gebrochen, 9 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T10:55:00Z  Stück 224 bei N 6.090.110: 21 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:00:00Z  Stück 225 bei N 6.089.893: 6 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:05:00Z  Stück 226 bei N 6.090.424: 62 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:10:00Z  Stück 227 bei N 6.089.099: 16 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:15:00Z  Stück 228 bei N 6.090.440: hält, Kante bis 0,0 m zurück
+  2013-12-06T11:20:00Z  Stück 229 bei N 6.089.592: 2 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:25:00Z  Stück 230 bei N 6.089.172: 3 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:30:00Z  Stück 231 bei N 6.090.362: 11 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:35:00Z  Stück 232 bei N 6.090.250: hält, Kante bis 0,0 m zurück
+  2013-12-06T11:40:00Z  Stück 233 bei N 6.089.693: hält, Kante bis 0,0 m zurück
+  2013-12-06T11:45:00Z  Stück 234 bei N 6.090.456: 6 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:50:00Z  Stück 235 bei N 6.090.278: 378 m³ gebrochen, 18 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T11:55:00Z  Stück 236 bei N 6.090.406: hält, Kante bis 0,0 m zurück
+  2013-12-06T12:00:00Z  Stück 237 bei N 6.089.194: 8 m³ gebrochen, 3 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T12:05:00Z  Stück 238 bei N 6.090.308: 868 m³ gebrochen, 58 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T12:10:00Z  Stück 239 bei N 6.090.473: hält, Kante bis 0,0 m zurück
+  2013-12-06T12:15:00Z  Stück 240 bei N 6.090.224: 7 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T12:20:00Z  Stück 241 bei N 6.088.757: hält, Kante bis 0,0 m zurück
+  2013-12-06T12:25:00Z  Stück 242 bei N 6.089.118: 13 m³ gebrochen, 5 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T12:40:00Z  Stück 243 bei N 6.090.335: hält, Kante bis 0,0 m zurück
+  2013-12-06T12:55:00Z  Stück 244 bei N 6.090.440: hält, Kante bis 0,0 m zurück
+  2013-12-06T13:00:00Z  Stück 245 bei N 6.090.382: 15 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T13:05:00Z  Stück 246 bei N 6.090.110: hält, Kante bis 0,0 m zurück
+  2013-12-06T13:10:00Z  Stück 247 bei N 6.090.424: 83 m³ gebrochen, 7 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T13:15:00Z  Stück 248 bei N 6.090.456: hält, Kante bis 0,0 m zurück
+  2013-12-06T13:25:00Z  Stück 249 bei N 6.090.473: 275 m³ gebrochen, 20 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T13:30:00Z  Stück 250 bei N 6.090.150: hält, Kante bis 0,0 m zurück
+  2013-12-06T13:40:00Z  Stück 251 bei N 6.090.199: 1 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T13:45:00Z  Stück 252 bei N 6.090.362: 22 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T13:50:00Z  Stück 253 bei N 6.090.406: 65 m³ gebrochen, 8 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T13:55:00Z  Stück 254 bei N 6.090.278: 8 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T14:00:00Z  Stück 255 bei N 6.090.305: hält, Kante bis 0,0 m zurück
+  2013-12-06T14:05:00Z  Stück 256 bei N 6.090.250: hält, Kante bis 0,0 m zurück
+  2013-12-06T14:10:00Z  Stück 257 bei N 6.090.501: hält, Kante bis 0,0 m zurück
+  2013-12-06T14:15:00Z  Stück 258 bei N 6.089.432: hält, Kante bis 0,0 m zurück
+  2013-12-06T14:20:00Z  Stück 259 bei N 6.090.440: 235 m³ gebrochen, 21 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T14:25:00Z  Stück 260 bei N 6.090.335: hält, Kante bis 0,0 m zurück
+  2013-12-06T14:35:00Z  Stück 261 bei N 6.090.456: 323 m³ gebrochen, 35 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T14:40:00Z  Stück 262 bei N 6.090.128: hält, Kante bis 0,0 m zurück
+  2013-12-06T14:45:00Z  Stück 263 bei N 6.090.473: 135 m³ gebrochen, 9 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T14:55:00Z  Stück 264 bei N 6.090.110: 161 m³ gebrochen, 10 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T15:00:00Z  Stück 265 bei N 6.090.094: 64 m³ gebrochen, 11 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T15:05:00Z  Stück 266 bei N 6.090.424: hält, Kante bis 0,0 m zurück
+  2013-12-06T15:10:00Z  Stück 267 bei N 6.090.382: hält, Kante bis 0,0 m zurück
+  2013-12-06T15:20:00Z  Stück 268 bei N 6.088.626: hält, Kante bis 0,0 m zurück
+  2013-12-06T15:45:00Z  Stück 269 bei N 6.090.224: hält, Kante bis 0,0 m zurück
+  2013-12-06T15:55:00Z  Stück 270 bei N 6.090.308: 28 m³ gebrochen, 2 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T16:00:00Z  Stück 271 bei N 6.090.406: 9 m³ gebrochen, 1 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T16:05:00Z  Stück 272 bei N 6.090.278: hält, Kante bis 0,0 m zurück
+  2013-12-06T16:10:00Z  Stück 273 bei N 6.090.440: 1096 m³ gebrochen, 97 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T16:15:00Z  Stück 274 bei N 6.090.456: 280 m³ gebrochen, 23 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T16:20:00Z  Stück 275 bei N 6.090.335: 998 m³ gebrochen, 67 Stücke, Kante bis 0,0 m zurück
+  2013-12-06T16:25:00Z  Stück 276 bei N 6.090.473: hält, Kante bis 0,0 m zurück
+  2013-12-06T16:30:00Z  Stück 277 bei N 6.090.362: hält, Kante bis 0,0 m zurück
+  433 Stände ab 2013-12-05T06:00:00Z; Pegel bis +3,29 m NHN, Auflauf bis 4,59 m; Kehle zuletzt bis 3,21 m
+  Kliff: Kehle bis 3,2 m · 277 Stücke gerechnet, 207 Abbrüche · Kegel 23822 m³, Abtrag 1992 m³ · Bilanz 4987853 = 4937699 steht + 18325 Blöcke + 0 zerfallen + 31829 ausgespült
+  ok     Bilanz: Kliff vorher = steht + Blöcke + zerfallen + ausgespült: Fehler 7,80e-16  [<= 1 %]
+  ok     Raster: Kegel = aufgeschüttet − abgetragen: 21830,2 gegen 21830,2 m³  [± 1 %]
+  info   Abbrüche: 207 von 277 gerechneten Stücken
+Fertig in 4,7 min. Alles in Ordnung.

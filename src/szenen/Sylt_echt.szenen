@@ -130,6 +130,27 @@ szenario.xaver.zeitraffer       = 1
 szenario.xaver.ansicht          = am_kliff
 szenario.xaver.wetter           = lage ORKAN
 
+szenario.xaver_vor.name             = Xaver vor den Abbrüchen (Probe U8c)
+szenario.xaver_vor.archiv           = ${daten}\_u4\archiv_xaver
+szenario.xaver_vor.beginn           = 2013-12-05T10:00:00Z
+szenario.xaver_vor.zeitraffer       = 1
+szenario.xaver_vor.ansicht          = abbruch
+szenario.xaver_vor.wetter           = lage ORKAN
+
+szenario.xaver_nach.name             = Xaver nach den Abbrüchen (Probe U8c)
+szenario.xaver_nach.archiv           = ${daten}\_u4\archiv_xaver
+szenario.xaver_nach.beginn           = 2013-12-06T14:45:00Z
+szenario.xaver_nach.zeitraffer       = 1
+szenario.xaver_nach.ansicht          = abbruch
+szenario.xaver_nach.wetter           = lage ORKAN
+
+szenario.xaver_fall.name             = Xaver, Abbruch 12:05 UTC (Probe U8c)
+szenario.xaver_fall.archiv           = ${daten}\_u4\archiv_xaver
+szenario.xaver_fall.beginn           = 2013-12-06T12:04:40Z
+szenario.xaver_fall.zeitraffer       = 1
+szenario.xaver_fall.ansicht          = abbruch
+szenario.xaver_fall.wetter           = lage ORKAN
+
 szenario.xaver2.name             = Sturmflut Xaver (Probe U8-0, +31 s)
 szenario.xaver2.archiv           = ${daten}\_u4\archiv_xaver
 szenario.xaver2.beginn           = 2013-12-05T14:15:31Z      # Probe U8b: kurz vor dem Scheitel in Kampen (14:40 UTC), noch hell      # Tageslicht bis 15 UTC; der Scheitel kommt in der Nacht
@@ -186,3 +207,32 @@ ansicht.spuelsaum_auge.richtung = 292
 ansicht.spuelsaum_auge.neigung  = -2
 ansicht.spuelsaum_auge.bildwinkel = 55
 ansicht.spuelsaum_auge.wasser   = 0.2
+
+# Nur für Proben (Sylt Werkbuch 2, U8c): Blick vom Strand auf das Kliff bei N 6 090 307 (Abbruch Xaver 06.12.2013 12:05 UTC)
+ansicht.abbruch.name           = Abbruch (Probe U8c)
+ansicht.abbruch.ort            = 456845 6090240
+ansicht.abbruch.hoehe          = 14 nhn
+ansicht.abbruch.richtung       = 64
+ansicht.abbruch.neigung        = 4
+ansicht.abbruch.bildwinkel     = 55
+
+ansicht.abbruch_nah.name       = Abbruch nah (Probe U8c, Abbruch 238 um 12:05 UTC)
+ansicht.abbruch_nah.ort        = 456920 6090260
+ansicht.abbruch_nah.hoehe      = 8 nhn
+ansicht.abbruch_nah.richtung   = 55
+ansicht.abbruch_nah.neigung    = 6
+ansicht.abbruch_nah.bildwinkel = 50
+
+ansicht.abbruch_ost.name       = Abbruch von West (Probe U8c, Abbruch 238 um 12:05 UTC)
+ansicht.abbruch_ost.ort        = 456900 6090307
+ansicht.abbruch_ost.hoehe      = 6 nhn
+ansicht.abbruch_ost.richtung   = 90
+ansicht.abbruch_ost.neigung    = 8
+ansicht.abbruch_ost.bildwinkel = 50
+
+ansicht.abbruch_tele.name      = Abbruch im Fernrohr (Probe U8c, Abbruch 238)
+ansicht.abbruch_tele.ort       = 456900 6090307
+ansicht.abbruch_tele.hoehe     = 6 nhn
+ansicht.abbruch_tele.richtung  = 90
+ansicht.abbruch_tele.neigung   = 3
+ansicht.abbruch_tele.bildwinkel = 18

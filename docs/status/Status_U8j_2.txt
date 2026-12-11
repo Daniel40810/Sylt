@@ -1,0 +1,9 @@
+Status_U8j_2
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_nach -Ansicht abbruch -Sekunden 80 -Aufnahme 70 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8j_nach.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8j_bild_nach.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_fall -Ansicht abbruch -Sekunden 80 -Aufnahme 34 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8j_fall.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8j_bild_fall.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_fall -Ansicht abbruch -Sekunden 80 -Aufnahme 34 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8j_fall_gelaende.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8j_bild_fall_gelaende.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"
+
+>powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\tools\u3_probe.ps1" -Szenario xaver_fall -Ansicht abbruch -Sekunden 80 -Aufnahme 34 -Bild "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\U8j_fall_wand.png" -Log "C:\Users\Dan40810\Documents\NetBeansProjects\Sylt\docs\status\Status_U8j_bild_fall_wand.txt" -Weitere "--szenen src\szenen\Sylt_echt.szenen"

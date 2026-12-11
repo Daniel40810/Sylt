@@ -1,0 +1,41 @@
+Lauf U8j (Sylt 2: physics.kliff, Kliffgeschichte), gestartet 11.12.2026  9:15:37,55
+[11.12.2026  9:15:37,56] Start  0a Sylt schliessen
+[11.12.2026  9:15:39,07] Ende   0a Sylt schliessen  - Exit 0
+[11.12.2026  9:15:39,07] Start  0b HalligHooge schliessen
+[11.12.2026  9:15:42,57] Ende   0b HalligHooge schliessen  - Exit 0
+[11.12.2026  9:15:42,57] Start  1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)
+[11.12.2026  9:18:27,98] Ende   1a bauen.cmd (Renderer, Steuerhaus, HalligHooge, Abbild)  - Exit 0
+[11.12.2026  9:18:27,98] Start  1b ant jars und ant jar (Sylt)
+[11.12.2026  9:18:31,37] Ende   1b ant jars und ant jar (Sylt)  - Exit 0
+lib\Renderer.jar: 85024113 Bytes  11.12.2026 09:18
+[11.12.2026  9:18:31,40] Start  3 App xaver_nach, nach
+[11.12.2026  9:19:58,00] Ende   3 App xaver_nach, nach  - Exit 2
+[11.12.2026  9:19:58,02] Start  3 App xaver_fall, fall
+[11.12.2026  9:21:24,48] Ende   3 App xaver_fall, fall  - Exit 2
+[11.12.2026  9:21:24,49] Start  3 App xaver_fall, fall_gelaende
+[11.12.2026  9:22:50,87] Ende   3 App xaver_fall, fall_gelaende  - Exit 2
+[11.12.2026  9:22:50,88] Start  3 App xaver_fall, fall_wand
+[11.12.2026  9:24:16,20] Ende   3 App xaver_fall, fall_wand  - Exit 2
+--- Ergebnisse
+[Status_U8j_bild_fall]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 24,6 Bilder/s, 32,6 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8j_bild_fall.txt.ps]
+[Status_U8j_bild_fall_gelaende]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 24,0 Bilder/s, 31,9 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8j_bild_fall_gelaende.txt.ps]
+[Status_U8j_bild_fall_wand]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver, Abbruch 12:05 UTC (Probe U8c), Bild 1890 × 702: 22,2 Bilder/s, 29,5 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8j_bild_fall_wand.txt.ps]
+[Status_U8j_bild_nach]
+Steuerhaus: Prüfstein 7: ok, 12 Schritte [Schritt[name=Gebiet, anteil=0.0], Schritt[name=Gerät, anteil=0.02], Schritt[name=Fläche, anteil=0.1], Schritt[name=Rahmen, anteil=0.16], Schritt[name=Himmel, anteil=0.2], Schritt[name=Gelände, anteil=0.24], Schritt[name=Häuser, anteil=0.55], Schritt[name=Bewuchs, anteil=0.62], Schritt[name=Wasser, anteil=0.8], Schritt[name=Brandung, anteil=0.86], Schritt[name=Kimmung, anteil=0.92], Schritt[name=Fertig, anteil=1.0]]
+Kliff: 3074 Zeilen, 433 Stände der Kehle, 356 der Änderung, 207 Abbrüche mit 1792 Stücken (213.648 Scheitel)
+  FEHLT  Prüfstein 4: Xaver nach den Abbrüchen (Probe U8c), Bild 1890 × 702: 27,3 Bilder/s, 36,2 Mio. Bildpunkte/s im Mittel der zweiten Hälfte von 80 s  [≥ 30 Bilder/s [G]; Vergleich mit der alten App im Lauf]
+[Status_U8j_bild_nach.txt.ps]
+
+ENDE 11.12.2026  9:24:16,50
